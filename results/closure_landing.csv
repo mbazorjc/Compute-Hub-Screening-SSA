@@ -1,0 +1,393 @@
+d_max_km,cluster,cc,lambda_ms,stranded_nodes,pairs_stranded,pairs_served_before
+25,Duynefontein / Melkbosstrand / Cape Town,ZA,50,Cape Town,0,0
+25,Duynefontein / Melkbosstrand / Cape Town,ZA,100,Cape Town,0,0
+25,Duynefontein / Melkbosstrand / Cape Town,ZA,150,Cape Town,4,8
+25,Duynefontein / Melkbosstrand / Cape Town,ZA,200,Cape Town,4,12
+25,Duynefontein / Melkbosstrand / Cape Town,ZA,250,Cape Town,5,14
+25,Duynefontein / Melkbosstrand / Cape Town,ZA,400,Cape Town,5,15
+25,Duynefontein / Melkbosstrand / Cape Town,ZA,800,Cape Town,5,15
+25,Mombasa / Nyali / Mtwapa,KE,50,,0,0
+25,Mombasa / Nyali / Mtwapa,KE,100,,0,0
+25,Mombasa / Nyali / Mtwapa,KE,150,,0,8
+25,Mombasa / Nyali / Mtwapa,KE,200,,0,12
+25,Mombasa / Nyali / Mtwapa,KE,250,,0,14
+25,Mombasa / Nyali / Mtwapa,KE,400,,0,15
+25,Mombasa / Nyali / Mtwapa,KE,800,,0,15
+25,Lagos,NG,50,Lagos,0,0
+25,Lagos,NG,100,Lagos,0,0
+25,Lagos,NG,150,Lagos,4,8
+25,Lagos,NG,200,Lagos,4,12
+25,Lagos,NG,250,Lagos,5,14
+25,Lagos,NG,400,Lagos,5,15
+25,Lagos,NG,800,Lagos,5,15
+25,Mtunzini,ZA,50,,0,0
+25,Mtunzini,ZA,100,,0,0
+25,Mtunzini,ZA,150,,0,8
+25,Mtunzini,ZA,200,,0,12
+25,Mtunzini,ZA,250,,0,14
+25,Mtunzini,ZA,400,,0,15
+25,Mtunzini,ZA,800,,0,15
+25,Yzerfontein,ZA,50,,0,0
+25,Yzerfontein,ZA,100,,0,0
+25,Yzerfontein,ZA,150,,0,8
+25,Yzerfontein,ZA,200,,0,12
+25,Yzerfontein,ZA,250,,0,14
+25,Yzerfontein,ZA,400,,0,15
+25,Yzerfontein,ZA,800,,0,15
+25,Umbogintwini / Amanzimtoti,ZA,50,,0,0
+25,Umbogintwini / Amanzimtoti,ZA,100,,0,0
+25,Umbogintwini / Amanzimtoti,ZA,150,,0,8
+25,Umbogintwini / Amanzimtoti,ZA,200,,0,12
+25,Umbogintwini / Amanzimtoti,ZA,250,,0,14
+25,Umbogintwini / Amanzimtoti,ZA,400,,0,15
+25,Umbogintwini / Amanzimtoti,ZA,800,,0,15
+25,Gqeberha,ZA,50,Gqeberha,0,0
+25,Gqeberha,ZA,100,Gqeberha,0,0
+25,Gqeberha,ZA,150,Gqeberha,0,8
+25,Gqeberha,ZA,200,Gqeberha,4,12
+25,Gqeberha,ZA,250,Gqeberha,4,14
+25,Gqeberha,ZA,400,Gqeberha,5,15
+25,Gqeberha,ZA,800,Gqeberha,5,15
+25,Kwa Ibo,NG,50,,0,0
+25,Kwa Ibo,NG,100,,0,0
+25,Kwa Ibo,NG,150,,0,8
+25,Kwa Ibo,NG,200,,0,12
+25,Kwa Ibo,NG,250,,0,14
+25,Kwa Ibo,NG,400,,0,15
+25,Kwa Ibo,NG,800,,0,15
+50,Duynefontein / Melkbosstrand / Cape Town,ZA,50,Cape Town,0,0
+50,Duynefontein / Melkbosstrand / Cape Town,ZA,100,Cape Town,0,0
+50,Duynefontein / Melkbosstrand / Cape Town,ZA,150,Cape Town,4,8
+50,Duynefontein / Melkbosstrand / Cape Town,ZA,200,Cape Town,4,15
+50,Duynefontein / Melkbosstrand / Cape Town,ZA,250,Cape Town,5,18
+50,Duynefontein / Melkbosstrand / Cape Town,ZA,400,Cape Town,5,20
+50,Duynefontein / Melkbosstrand / Cape Town,ZA,800,Cape Town,5,20
+50,Mombasa / Nyali / Mtwapa,KE,50,,0,0
+50,Mombasa / Nyali / Mtwapa,KE,100,,0,0
+50,Mombasa / Nyali / Mtwapa,KE,150,,0,8
+50,Mombasa / Nyali / Mtwapa,KE,200,,0,15
+50,Mombasa / Nyali / Mtwapa,KE,250,,0,18
+50,Mombasa / Nyali / Mtwapa,KE,400,,0,20
+50,Mombasa / Nyali / Mtwapa,KE,800,,0,20
+50,Lagos,NG,50,Lagos,0,0
+50,Lagos,NG,100,Lagos,0,0
+50,Lagos,NG,150,Lagos,4,8
+50,Lagos,NG,200,Lagos,4,15
+50,Lagos,NG,250,Lagos,5,18
+50,Lagos,NG,400,Lagos,5,20
+50,Lagos,NG,800,Lagos,5,20
+50,Mtunzini,ZA,50,,0,0
+50,Mtunzini,ZA,100,,0,0
+50,Mtunzini,ZA,150,,0,8
+50,Mtunzini,ZA,200,,0,15
+50,Mtunzini,ZA,250,,0,18
+50,Mtunzini,ZA,400,,0,20
+50,Mtunzini,ZA,800,,0,20
+50,Yzerfontein,ZA,50,,0,0
+50,Yzerfontein,ZA,100,,0,0
+50,Yzerfontein,ZA,150,,0,8
+50,Yzerfontein,ZA,200,,0,15
+50,Yzerfontein,ZA,250,,0,18
+50,Yzerfontein,ZA,400,,0,20
+50,Yzerfontein,ZA,800,,0,20
+50,Umbogintwini / Amanzimtoti,ZA,50,Durban,0,0
+50,Umbogintwini / Amanzimtoti,ZA,100,Durban,0,0
+50,Umbogintwini / Amanzimtoti,ZA,150,Durban,0,8
+50,Umbogintwini / Amanzimtoti,ZA,200,Durban,3,15
+50,Umbogintwini / Amanzimtoti,ZA,250,Durban,4,18
+50,Umbogintwini / Amanzimtoti,ZA,400,Durban,5,20
+50,Umbogintwini / Amanzimtoti,ZA,800,Durban,5,20
+50,Gqeberha,ZA,50,Gqeberha,0,0
+50,Gqeberha,ZA,100,Gqeberha,0,0
+50,Gqeberha,ZA,150,Gqeberha,0,8
+50,Gqeberha,ZA,200,Gqeberha,4,15
+50,Gqeberha,ZA,250,Gqeberha,4,18
+50,Gqeberha,ZA,400,Gqeberha,5,20
+50,Gqeberha,ZA,800,Gqeberha,5,20
+50,Kwa Ibo,NG,50,,0,0
+50,Kwa Ibo,NG,100,,0,0
+50,Kwa Ibo,NG,150,,0,8
+50,Kwa Ibo,NG,200,,0,15
+50,Kwa Ibo,NG,250,,0,18
+50,Kwa Ibo,NG,400,,0,20
+50,Kwa Ibo,NG,800,,0,20
+100,Duynefontein / Melkbosstrand / Cape Town,ZA,50,,0,0
+100,Duynefontein / Melkbosstrand / Cape Town,ZA,100,,0,0
+100,Duynefontein / Melkbosstrand / Cape Town,ZA,150,,0,8
+100,Duynefontein / Melkbosstrand / Cape Town,ZA,200,,0,15
+100,Duynefontein / Melkbosstrand / Cape Town,ZA,250,,0,18
+100,Duynefontein / Melkbosstrand / Cape Town,ZA,400,,0,20
+100,Duynefontein / Melkbosstrand / Cape Town,ZA,800,,0,20
+100,Mombasa / Nyali / Mtwapa,KE,50,,0,0
+100,Mombasa / Nyali / Mtwapa,KE,100,,0,0
+100,Mombasa / Nyali / Mtwapa,KE,150,,0,8
+100,Mombasa / Nyali / Mtwapa,KE,200,,0,15
+100,Mombasa / Nyali / Mtwapa,KE,250,,0,18
+100,Mombasa / Nyali / Mtwapa,KE,400,,0,20
+100,Mombasa / Nyali / Mtwapa,KE,800,,0,20
+100,Lagos,NG,50,Lagos,0,0
+100,Lagos,NG,100,Lagos,0,0
+100,Lagos,NG,150,Lagos,4,8
+100,Lagos,NG,200,Lagos,4,15
+100,Lagos,NG,250,Lagos,5,18
+100,Lagos,NG,400,Lagos,5,20
+100,Lagos,NG,800,Lagos,5,20
+100,Mtunzini,ZA,50,,0,0
+100,Mtunzini,ZA,100,,0,0
+100,Mtunzini,ZA,150,,0,8
+100,Mtunzini,ZA,200,,0,15
+100,Mtunzini,ZA,250,,0,18
+100,Mtunzini,ZA,400,,0,20
+100,Mtunzini,ZA,800,,0,20
+100,Yzerfontein,ZA,50,,0,0
+100,Yzerfontein,ZA,100,,0,0
+100,Yzerfontein,ZA,150,,0,8
+100,Yzerfontein,ZA,200,,0,15
+100,Yzerfontein,ZA,250,,0,18
+100,Yzerfontein,ZA,400,,0,20
+100,Yzerfontein,ZA,800,,0,20
+100,Umbogintwini / Amanzimtoti,ZA,50,Durban,0,0
+100,Umbogintwini / Amanzimtoti,ZA,100,Durban,0,0
+100,Umbogintwini / Amanzimtoti,ZA,150,Durban,0,8
+100,Umbogintwini / Amanzimtoti,ZA,200,Durban,3,15
+100,Umbogintwini / Amanzimtoti,ZA,250,Durban,4,18
+100,Umbogintwini / Amanzimtoti,ZA,400,Durban,5,20
+100,Umbogintwini / Amanzimtoti,ZA,800,Durban,5,20
+100,Gqeberha,ZA,50,Gqeberha,0,0
+100,Gqeberha,ZA,100,Gqeberha,0,0
+100,Gqeberha,ZA,150,Gqeberha,0,8
+100,Gqeberha,ZA,200,Gqeberha,4,15
+100,Gqeberha,ZA,250,Gqeberha,4,18
+100,Gqeberha,ZA,400,Gqeberha,5,20
+100,Gqeberha,ZA,800,Gqeberha,5,20
+100,Kwa Ibo,NG,50,,0,0
+100,Kwa Ibo,NG,100,,0,0
+100,Kwa Ibo,NG,150,,0,8
+100,Kwa Ibo,NG,200,,0,15
+100,Kwa Ibo,NG,250,,0,18
+100,Kwa Ibo,NG,400,,0,20
+100,Kwa Ibo,NG,800,,0,20
+250,Duynefontein / Melkbosstrand / Cape Town,ZA,50,,0,0
+250,Duynefontein / Melkbosstrand / Cape Town,ZA,100,,0,0
+250,Duynefontein / Melkbosstrand / Cape Town,ZA,150,,0,8
+250,Duynefontein / Melkbosstrand / Cape Town,ZA,200,,0,15
+250,Duynefontein / Melkbosstrand / Cape Town,ZA,250,,0,18
+250,Duynefontein / Melkbosstrand / Cape Town,ZA,400,,0,20
+250,Duynefontein / Melkbosstrand / Cape Town,ZA,800,,0,20
+250,Mombasa / Nyali / Mtwapa,KE,50,,0,0
+250,Mombasa / Nyali / Mtwapa,KE,100,,0,0
+250,Mombasa / Nyali / Mtwapa,KE,150,,0,8
+250,Mombasa / Nyali / Mtwapa,KE,200,,0,15
+250,Mombasa / Nyali / Mtwapa,KE,250,,0,18
+250,Mombasa / Nyali / Mtwapa,KE,400,,0,20
+250,Mombasa / Nyali / Mtwapa,KE,800,,0,20
+250,Lagos,NG,50,Lagos,0,0
+250,Lagos,NG,100,Lagos,0,0
+250,Lagos,NG,150,Lagos,4,8
+250,Lagos,NG,200,Lagos,4,15
+250,Lagos,NG,250,Lagos,5,18
+250,Lagos,NG,400,Lagos,5,20
+250,Lagos,NG,800,Lagos,5,20
+250,Mtunzini,ZA,50,,0,0
+250,Mtunzini,ZA,100,,0,0
+250,Mtunzini,ZA,150,,0,8
+250,Mtunzini,ZA,200,,0,15
+250,Mtunzini,ZA,250,,0,18
+250,Mtunzini,ZA,400,,0,20
+250,Mtunzini,ZA,800,,0,20
+250,Yzerfontein,ZA,50,,0,0
+250,Yzerfontein,ZA,100,,0,0
+250,Yzerfontein,ZA,150,,0,8
+250,Yzerfontein,ZA,200,,0,15
+250,Yzerfontein,ZA,250,,0,18
+250,Yzerfontein,ZA,400,,0,20
+250,Yzerfontein,ZA,800,,0,20
+250,Umbogintwini / Amanzimtoti,ZA,50,,0,0
+250,Umbogintwini / Amanzimtoti,ZA,100,,0,0
+250,Umbogintwini / Amanzimtoti,ZA,150,,0,8
+250,Umbogintwini / Amanzimtoti,ZA,200,,0,15
+250,Umbogintwini / Amanzimtoti,ZA,250,,0,18
+250,Umbogintwini / Amanzimtoti,ZA,400,,0,20
+250,Umbogintwini / Amanzimtoti,ZA,800,,0,20
+250,Gqeberha,ZA,50,Gqeberha,0,0
+250,Gqeberha,ZA,100,Gqeberha,0,0
+250,Gqeberha,ZA,150,Gqeberha,0,8
+250,Gqeberha,ZA,200,Gqeberha,4,15
+250,Gqeberha,ZA,250,Gqeberha,4,18
+250,Gqeberha,ZA,400,Gqeberha,5,20
+250,Gqeberha,ZA,800,Gqeberha,5,20
+250,Kwa Ibo,NG,50,,0,0
+250,Kwa Ibo,NG,100,,0,0
+250,Kwa Ibo,NG,150,,0,8
+250,Kwa Ibo,NG,200,,0,15
+250,Kwa Ibo,NG,250,,0,18
+250,Kwa Ibo,NG,400,,0,20
+250,Kwa Ibo,NG,800,,0,20
+500,Duynefontein / Melkbosstrand / Cape Town,ZA,50,,0,0
+500,Duynefontein / Melkbosstrand / Cape Town,ZA,100,,0,0
+500,Duynefontein / Melkbosstrand / Cape Town,ZA,150,,0,16
+500,Duynefontein / Melkbosstrand / Cape Town,ZA,200,,0,31
+500,Duynefontein / Melkbosstrand / Cape Town,ZA,250,,0,34
+500,Duynefontein / Melkbosstrand / Cape Town,ZA,400,,0,40
+500,Duynefontein / Melkbosstrand / Cape Town,ZA,800,,0,40
+500,Mombasa / Nyali / Mtwapa,KE,50,Chuka; Nairobi,0,0
+500,Mombasa / Nyali / Mtwapa,KE,100,Chuka; Nairobi,0,0
+500,Mombasa / Nyali / Mtwapa,KE,150,Chuka; Nairobi,4,16
+500,Mombasa / Nyali / Mtwapa,KE,200,Chuka; Nairobi,8,31
+500,Mombasa / Nyali / Mtwapa,KE,250,Chuka; Nairobi,8,34
+500,Mombasa / Nyali / Mtwapa,KE,400,Chuka; Nairobi,10,40
+500,Mombasa / Nyali / Mtwapa,KE,800,Chuka; Nairobi,10,40
+500,Lagos,NG,50,Lagos,0,0
+500,Lagos,NG,100,Lagos,0,0
+500,Lagos,NG,150,Lagos,4,16
+500,Lagos,NG,200,Lagos,4,31
+500,Lagos,NG,250,Lagos,5,34
+500,Lagos,NG,400,Lagos,5,40
+500,Lagos,NG,800,Lagos,5,40
+500,Mtunzini,ZA,50,Johannesburg; Pretoria,0,0
+500,Mtunzini,ZA,100,Johannesburg; Pretoria,0,0
+500,Mtunzini,ZA,150,Johannesburg; Pretoria,4,16
+500,Mtunzini,ZA,200,Johannesburg; Pretoria,8,31
+500,Mtunzini,ZA,250,Johannesburg; Pretoria,8,34
+500,Mtunzini,ZA,400,Johannesburg; Pretoria,10,40
+500,Mtunzini,ZA,800,Johannesburg; Pretoria,10,40
+500,Yzerfontein,ZA,50,,0,0
+500,Yzerfontein,ZA,100,,0,0
+500,Yzerfontein,ZA,150,,0,16
+500,Yzerfontein,ZA,200,,0,31
+500,Yzerfontein,ZA,250,,0,34
+500,Yzerfontein,ZA,400,,0,40
+500,Yzerfontein,ZA,800,,0,40
+500,Umbogintwini / Amanzimtoti,ZA,50,,0,0
+500,Umbogintwini / Amanzimtoti,ZA,100,,0,0
+500,Umbogintwini / Amanzimtoti,ZA,150,,0,16
+500,Umbogintwini / Amanzimtoti,ZA,200,,0,31
+500,Umbogintwini / Amanzimtoti,ZA,250,,0,34
+500,Umbogintwini / Amanzimtoti,ZA,400,,0,40
+500,Umbogintwini / Amanzimtoti,ZA,800,,0,40
+500,Gqeberha,ZA,50,Gqeberha,0,0
+500,Gqeberha,ZA,100,Gqeberha,0,0
+500,Gqeberha,ZA,150,Gqeberha,0,16
+500,Gqeberha,ZA,200,Gqeberha,4,31
+500,Gqeberha,ZA,250,Gqeberha,4,34
+500,Gqeberha,ZA,400,Gqeberha,5,40
+500,Gqeberha,ZA,800,Gqeberha,5,40
+500,Kwa Ibo,NG,50,,0,0
+500,Kwa Ibo,NG,100,,0,0
+500,Kwa Ibo,NG,150,,0,16
+500,Kwa Ibo,NG,200,,0,31
+500,Kwa Ibo,NG,250,,0,34
+500,Kwa Ibo,NG,400,,0,40
+500,Kwa Ibo,NG,800,,0,40
+750,Duynefontein / Melkbosstrand / Cape Town,ZA,50,,0,0
+750,Duynefontein / Melkbosstrand / Cape Town,ZA,100,,0,2
+750,Duynefontein / Melkbosstrand / Cape Town,ZA,150,,0,20
+750,Duynefontein / Melkbosstrand / Cape Town,ZA,200,,0,35
+750,Duynefontein / Melkbosstrand / Cape Town,ZA,250,,0,39
+750,Duynefontein / Melkbosstrand / Cape Town,ZA,400,,0,45
+750,Duynefontein / Melkbosstrand / Cape Town,ZA,800,,0,45
+750,Mombasa / Nyali / Mtwapa,KE,50,Chuka; Nairobi,0,0
+750,Mombasa / Nyali / Mtwapa,KE,100,Chuka; Nairobi,0,2
+750,Mombasa / Nyali / Mtwapa,KE,150,Chuka; Nairobi,4,20
+750,Mombasa / Nyali / Mtwapa,KE,200,Chuka; Nairobi,8,35
+750,Mombasa / Nyali / Mtwapa,KE,250,Chuka; Nairobi,8,39
+750,Mombasa / Nyali / Mtwapa,KE,400,Chuka; Nairobi,10,45
+750,Mombasa / Nyali / Mtwapa,KE,800,Chuka; Nairobi,10,45
+750,Lagos,NG,50,,0,0
+750,Lagos,NG,100,,0,2
+750,Lagos,NG,150,,0,20
+750,Lagos,NG,200,,0,35
+750,Lagos,NG,250,,0,39
+750,Lagos,NG,400,,0,45
+750,Lagos,NG,800,,0,45
+750,Mtunzini,ZA,50,,0,0
+750,Mtunzini,ZA,100,,0,2
+750,Mtunzini,ZA,150,,0,20
+750,Mtunzini,ZA,200,,0,35
+750,Mtunzini,ZA,250,,0,39
+750,Mtunzini,ZA,400,,0,45
+750,Mtunzini,ZA,800,,0,45
+750,Yzerfontein,ZA,50,,0,0
+750,Yzerfontein,ZA,100,,0,2
+750,Yzerfontein,ZA,150,,0,20
+750,Yzerfontein,ZA,200,,0,35
+750,Yzerfontein,ZA,250,,0,39
+750,Yzerfontein,ZA,400,,0,45
+750,Yzerfontein,ZA,800,,0,45
+750,Umbogintwini / Amanzimtoti,ZA,50,,0,0
+750,Umbogintwini / Amanzimtoti,ZA,100,,0,2
+750,Umbogintwini / Amanzimtoti,ZA,150,,0,20
+750,Umbogintwini / Amanzimtoti,ZA,200,,0,35
+750,Umbogintwini / Amanzimtoti,ZA,250,,0,39
+750,Umbogintwini / Amanzimtoti,ZA,400,,0,45
+750,Umbogintwini / Amanzimtoti,ZA,800,,0,45
+750,Gqeberha,ZA,50,,0,0
+750,Gqeberha,ZA,100,,0,2
+750,Gqeberha,ZA,150,,0,20
+750,Gqeberha,ZA,200,,0,35
+750,Gqeberha,ZA,250,,0,39
+750,Gqeberha,ZA,400,,0,45
+750,Gqeberha,ZA,800,,0,45
+750,Kwa Ibo,NG,50,,0,0
+750,Kwa Ibo,NG,100,,0,2
+750,Kwa Ibo,NG,150,,0,20
+750,Kwa Ibo,NG,200,,0,35
+750,Kwa Ibo,NG,250,,0,39
+750,Kwa Ibo,NG,400,,0,45
+750,Kwa Ibo,NG,800,,0,45
+1000,Duynefontein / Melkbosstrand / Cape Town,ZA,50,,0,0
+1000,Duynefontein / Melkbosstrand / Cape Town,ZA,100,,0,2
+1000,Duynefontein / Melkbosstrand / Cape Town,ZA,150,,0,22
+1000,Duynefontein / Melkbosstrand / Cape Town,ZA,200,,0,39
+1000,Duynefontein / Melkbosstrand / Cape Town,ZA,250,,0,44
+1000,Duynefontein / Melkbosstrand / Cape Town,ZA,400,,0,50
+1000,Duynefontein / Melkbosstrand / Cape Town,ZA,800,,0,50
+1000,Mombasa / Nyali / Mtwapa,KE,50,Chuka; Nairobi,0,0
+1000,Mombasa / Nyali / Mtwapa,KE,100,Chuka; Nairobi,0,2
+1000,Mombasa / Nyali / Mtwapa,KE,150,Chuka; Nairobi,4,22
+1000,Mombasa / Nyali / Mtwapa,KE,200,Chuka; Nairobi,8,39
+1000,Mombasa / Nyali / Mtwapa,KE,250,Chuka; Nairobi,8,44
+1000,Mombasa / Nyali / Mtwapa,KE,400,Chuka; Nairobi,10,50
+1000,Mombasa / Nyali / Mtwapa,KE,800,Chuka; Nairobi,10,50
+1000,Lagos,NG,50,,0,0
+1000,Lagos,NG,100,,0,2
+1000,Lagos,NG,150,,0,22
+1000,Lagos,NG,200,,0,39
+1000,Lagos,NG,250,,0,44
+1000,Lagos,NG,400,,0,50
+1000,Lagos,NG,800,,0,50
+1000,Mtunzini,ZA,50,,0,0
+1000,Mtunzini,ZA,100,,0,2
+1000,Mtunzini,ZA,150,,0,22
+1000,Mtunzini,ZA,200,,0,39
+1000,Mtunzini,ZA,250,,0,44
+1000,Mtunzini,ZA,400,,0,50
+1000,Mtunzini,ZA,800,,0,50
+1000,Yzerfontein,ZA,50,,0,0
+1000,Yzerfontein,ZA,100,,0,2
+1000,Yzerfontein,ZA,150,,0,22
+1000,Yzerfontein,ZA,200,,0,39
+1000,Yzerfontein,ZA,250,,0,44
+1000,Yzerfontein,ZA,400,,0,50
+1000,Yzerfontein,ZA,800,,0,50
+1000,Umbogintwini / Amanzimtoti,ZA,50,,0,0
+1000,Umbogintwini / Amanzimtoti,ZA,100,,0,2
+1000,Umbogintwini / Amanzimtoti,ZA,150,,0,22
+1000,Umbogintwini / Amanzimtoti,ZA,200,,0,39
+1000,Umbogintwini / Amanzimtoti,ZA,250,,0,44
+1000,Umbogintwini / Amanzimtoti,ZA,400,,0,50
+1000,Umbogintwini / Amanzimtoti,ZA,800,,0,50
+1000,Gqeberha,ZA,50,,0,0
+1000,Gqeberha,ZA,100,,0,2
+1000,Gqeberha,ZA,150,,0,22
+1000,Gqeberha,ZA,200,,0,39
+1000,Gqeberha,ZA,250,,0,44
+1000,Gqeberha,ZA,400,,0,50
+1000,Gqeberha,ZA,800,,0,50
+1000,Kwa Ibo,NG,50,,0,0
+1000,Kwa Ibo,NG,100,,0,2
+1000,Kwa Ibo,NG,150,,0,22
+1000,Kwa Ibo,NG,200,,0,39
+1000,Kwa Ibo,NG,250,,0,44
+1000,Kwa Ibo,NG,400,,0,50
+1000,Kwa Ibo,NG,800,,0,50

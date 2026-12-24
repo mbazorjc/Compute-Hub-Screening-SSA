@@ -1,0 +1,112 @@
+line,facility_id,country,adc_city,city,adc_mw,adc_note,status,low_mw,base_mw,high_mw,action,source
+2,DC_Lagos_RC_LGS1,Nigeria,Lagos,Lagos,1.5,,live,1.5,1.5,1.5,confirmed,https://www.lineserve.net/blog/datacenters-in-nigeria
+3,DC_Lagos_LKK2,Nigeria,Lagos,Lagos,2.0,,live,2.0,2.0,2.0,confirmed; second copy of the row removed,https://insights.techcabal.com/can-nigerias-data-centres-power-africas-ai-future/
+4,DC_Lagos_LKK2,Nigeria,Lagos,Lagos,2.0,,duplicate,0.0,0.0,0.0,repeat of an earlier row,
+5,DC_Lagos_DR_LOS2,Nigeria,Lagos,Lagos,1.0,,live,0.0,1.0,1.0,only ADC.csv gives a figure,https://www.lineserve.net/blog/datacenters-in-nigeria
+6,DC_Lagos_ADC_LOS1,Nigeria,Lagos,Lagos,20.65,,"live, partly built",10.0,10.0,20.65,20.65 is the full design; 10 MW reported as current,https://insights.techcabal.com/can-nigerias-data-centres-power-africas-ai-future/
+7,DC_Lagos_MTN_Ojota,Nigeria,Lagos,Lagos,10.0,,not confirmed,0.0,0.0,10.0,only a Tier III design certificate found,https://www.lineserve.net/blog/datacenters-in-nigeria
+8,DC_Lagos_Equinix_LG1,Nigeria,Lagos,Lagos,7.5,,live,7.5,7.5,7.5,"consistent: Equinix Lagos reported at 8.8 MW, LG1+LG2 here 8.7",https://safeguard.sh/resources/blog/africa-data-centre-growth-2026-south-africa-nigeria-kenya-egypt
+9,DC_Lagos_DR_LOS1,Nigeria,Lagos,Lagos,0.2,,live,0.0,0.2,0.2,only ADC.csv gives a figure,https://www.lineserve.net/blog/datacenters-in-nigeria
+10,DC_Lagos_INQ_Digital,Nigeria,Lagos,Lagos,4.0,,live,4.0,4.0,4.0,confirmed,https://insights.techcabal.com/can-nigerias-data-centres-power-africas-ai-future/
+11,DC_Lagos_RC_LGS2,Nigeria,Lagos,Lagos,12.0,,live,12.0,12.0,12.0,confirmed,https://www.lineserve.net/blog/datacenters-in-nigeria
+12,DC_Lagos_Nxtra,Nigeria,Lagos,Lagos,34.0,,under construction,0.0,0.0,0.0,not live; 34 or 38 MW planned,https://www.lineserve.net/blog/datacenters-in-nigeria
+13,DC_Lagos_MTN_Sifiso,Nigeria,Lagos,Lagos,20.0,,"live, partly built",4.5,4.5,4.5,"phase 1 is 4.5 MW, 9 MW at full build",https://www.lineserve.net/blog/datacenters-in-nigeria
+14,DC_Lagos_NTT_VI,Nigeria,Lagos,Lagos,0.2,not specified,not confirmed,0.0,0.2,0.2,assumed value in ADC.csv,
+15,DC_Lagos_Equinix_LG3,Nigeria,Lagos,Lagos,1.22,not specified(610sq.m * 2kW/sq.m),announced for 2026,0.0,0.0,1.22,opening not confirmed; area-based estimate,https://www.lineserve.net/blog/datacenters-in-nigeria
+16,DC_Lagos_Kasi_LOS1,Nigeria,Lagos,Lagos,100.0,,"live, partly built",0.0,5.5,5.5,100 MW is the campus design; first phase reported at 5.5 MW,https://www.datacentermap.com/nigeria/lagos/kasi-cloud-los1/
+17,DC_Lagos_Equinix_LG2,Nigeria,Lagos,Lagos,1.228,not specified(644sq.m * 2kW/sq.m),live,1.228,1.228,1.228,"area-based estimate, consistent with the Equinix total",https://safeguard.sh/resources/blog/africa-data-centre-growth-2026-south-africa-nigeria-kenya-egypt
+18,DC_Lagos_Fringe_Africa,Nigeria,Lagos,Lagos,1.0,,not confirmed,0.0,1.0,1.0,only ADC.csv gives a figure,
+19,DC_Lagos_Excelsimo_gbagada,Nigeria,Lagos,Lagos,0.2,not specified,not confirmed,0.0,0.2,0.2,assumed value in ADC.csv,
+20,DC_Lagos_MTN_Ikoyi,Nigeria,Lagos,Lagos,0.0,not specified,live,,,,no published load,
+21,DC_Lagos_ipNX,Nigeria,Lagos,Lagos,0.0,not specified,live,,,,no published load,https://www.lineserve.net/blog/datacenters-in-nigeria
+22,DC_Lagos_OADC_LOS1,Nigeria,Lagos,Lagos,26.0,,"live, partly built",1.5,1.5,1.5,24 MW is the design; about 1.5 MW live in March 2025,https://www.lineserve.net/blog/datacenters-in-nigeria
+23,DC_IjebuOde_Tetracore_,Nigeria,outside study cities,outside study cities,20.0,,announced,0.0,0.0,0.0,"announced March 2026 in Ogun State, 10 to 12 month build",https://businessday.ng/news/article/tetracore-leads-400m-data-centre-push-with-huawei-inspirive/
+24,DC_Abuja_OADC_LOS1,Nigeria,Abuja,Abuja,26.0,,likely copy of the Lagos row,0.0,0.0,0.0,"LOS1 is in Lekki, Lagos; no OADC site found in Abuja",https://www.lineserve.net/blog/datacenters-in-nigeria
+25,DC_Abuja_GalaxyBB_FCT,Nigeria,Abuja,Abuja,2.0,,"live, partly built",0.825,0.825,0.825,"0.825 MW now, scalable to 2.0",https://www.lineserve.net/blog/datacenters-in-nigeria
+26,DC_Abuja_Layer3_FCT,Nigeria,Abuja,Abuja,0.0,not specified,live,,,,no published load,https://www.lineserve.net/blog/datacenters-in-nigeria
+27,DC_Kano_GalaxyBB_KAN,Nigeria,Kano,Kano,0.0,not specified,live,,,,no published load; 46 to 72 racks reported,https://www.thecable.ng/national-tier-iv-data-centre-and-nigerias-digitalization/
+28,DC_Joburg_GDC_NTT,South Africa,Johannesburg,Johannesburg,12.0,,live,6.0,12.0,12.0,12 MW is full build-out; 6 MW was the 2023 phase,https://mybroadband.co.za/news/cloud-hosting/529485-biggest-data-centre-providers-in-south-africa.html ; https://africadca.org/wp-content/uploads/2023/07/Title_Africas-Key-Data-Centre-Markets.pdf
+29,DC_Joburg_Equinix_JN1,South Africa,Johannesburg,Johannesburg,4.0,,"live, partly built",2.7,4.0,4.0,trackers give 2.7 and 4,https://www.mordorintelligence.com/dci/south-africa-data-center-list ; https://dcatlas.io/en/data-centers/south-africa
+30,DC_Joburg_ADC_,South Africa,Johannesburg,Johannesburg,20.0,,live,20.0,20.0,20.0,confirmed (JHB1 Midrand),https://www.dcmarketinsights.com/data/data-centers/south-africa
+31,DC_Joburg_ADC_JHB2,South Africa,Johannesburg,Pretoria,10.0,,"live, partly built",10.0,10.0,35.0,"moved: the site is in Samrand, Centurion; figures from 10 to 35 MW",https://africadca.org/wp-content/uploads/2023/07/Title_Africas-Key-Data-Centre-Markets.pdf ; https://www.dcmarketinsights.com/data/data-centers/south-africa
+32,DC_Joburg_BCX_,South Africa,Johannesburg,Johannesburg,1.0,,not confirmed,0.0,1.0,1.0,only ADC.csv gives a figure,
+33,DC_Joburg_Teraco_JB3,South Africa,Johannesburg,Johannesburg,19.4,,live,40.0,40.0,40.0,JB1 and JB3 together: Isando campus 70 MW less JB5 at 30 (ADC.csv: 29.9),https://www.itweb.co.za/article/teraco-completes-significant-jb4-hyperscale-data-centre-expansion-incorporating-new-sustainability-designs/KPNG878NlPaq4mwD
+34,DC_Joburg_Teraco_JB2,South Africa,Johannesburg,Johannesburg,12.9,,live,14.0,14.0,14.0,Bredell campus 64 MW less JB4 at 50,https://www.itweb.co.za/article/teraco-completes-significant-jb4-hyperscale-data-centre-expansion-incorporating-new-sustainability-designs/KPNG878NlPaq4mwD
+35,DC_Joburg_Telkom_BCX,South Africa,Johannesburg,Johannesburg,0.48,,not confirmed,0.0,0.48,0.48,only ADC.csv gives a figure,
+36,DC_Joburg_Telkom_BCXcenturion,South Africa,Johannesburg,Pretoria,1.8,,duplicate,0.0,0.0,0.0,same site and value as DC_Pretoria_Telkom_Centurion,
+37,DC_Joburg_BCX_NDC2,South Africa,Johannesburg,Johannesburg,1.4,,not confirmed,0.0,1.4,1.4,only ADC.csv gives a figure,
+38,DC_Joburg_Tetraco_JB1,South Africa,Johannesburg,Johannesburg,10.5,,live,,,,counted in the JB3 row (campus figure),https://www.itweb.co.za/article/teraco-completes-significant-jb4-hyperscale-data-centre-expansion-incorporating-new-sustainability-designs/KPNG878NlPaq4mwD
+39,DC_Joburg_Xneelo_Samrand,South Africa,Johannesburg,Pretoria,0.0,not specified,live,0.9,0.9,0.9,"zero in ADC.csv; moved to Samrand, Centurion",https://www.mordorintelligence.com/dci/south-africa-data-center-list
+40,DC_Joburg_NewTelco_Midrand,South Africa,Johannesburg,Johannesburg,1.05,not specified (150sq.m * 7kW/sq.m),not confirmed,0.0,1.05,1.05,area-based estimate in ADC.csv,
+41,DC_Joburg_Tetraco_JB5,South Africa,Johannesburg,Johannesburg,30.0,,live,30.0,30.0,30.0,confirmed,https://www.itweb.co.za/article/teraco-completes-significant-jb4-hyperscale-data-centre-expansion-incorporating-new-sustainability-designs/KPNG878NlPaq4mwD
+42,DC_Joburg_Vantage_JNB2,South Africa,Johannesburg,Johannesburg,20.0,,sources conflict,0.0,0.0,20.0,"two trackers say under construction, one says operating",https://www.dcmarketinsights.com/data/data-centers/south-africa ; https://dcatlas.io/en/data-centers/south-africa ; https://www.mordorintelligence.com/dci/south-africa-data-center-list
+43,DC_Joburg_Vantage_JNB1,South Africa,Johannesburg,Johannesburg,80.0,,"live, partly built",16.0,32.0,80.0,80 MW is the campus design; two 16 MW buildings operating,https://www.mordorintelligence.com/dci/south-africa-data-center-list ; https://dcatlas.io/en/data-centers/south-africa
+44,DC_Joburg_Imagine_IPS,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+45,DC_Joburg_OADC_JNB1,South Africa,Johannesburg,Johannesburg,0.0,not specified,duplicate,0.0,0.0,0.0,"JNB1 is the Isando site, listed separately",https://www.dcmarketinsights.com/data/data-centers/south-africa
+46,DC_Joburg_Reflex_Kent,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+47,DC_Joburg_Tetraco_JB4,South Africa,Johannesburg,Johannesburg,80.0,,live,50.0,50.0,50.0,80 MW is the utility supply; critical IT load is 50 MW,https://techmoran.com/2025/08/11/teraco-boosts-jb4-hyperscale-data-centre-to-50mw/
+48,DC_Joburg_Xneelo_Samrand2,South Africa,Johannesburg,Pretoria,0.0,not specified,under construction,0.0,0.0,0.0,1.5 MW due 2026,https://www.mordorintelligence.com/dci/south-africa-data-center-list
+49,DC_Joburg_MTN_Fairlands,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+50,DC_Joburg_MTN_Randburg,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+51,DC_Joburg_MTN_Doornforntein,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+52,DC_Joburg_Eskom_Simmerpan,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+53,DC_Joburg_BCX_CrownMines,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+54,DC_Joburg_Eskom_Sandton,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+55,DC_Joburg_MTN_Newlands,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+56,DC_Joburg_Cosmas_Samrand,South Africa,Johannesburg,Pretoria,200.0,,announced,0.0,0.0,0.0,"proposed campus, no build confirmed",https://www.datacenterdynamics.com/en/news/south-african-real-estate-firm-cavaleros-group-launches-data-center-unit-plans-two-campuses/
+57,DC_Joburg_Telemedia_Rivonia,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+58,DC_Joburg_Vodacom_Midrand,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+59,DC_Joburg_NTT_Rosebank,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+60,DC_Joburg_OADC_Isando,South Africa,Johannesburg,Johannesburg,7.0,,live,7.0,7.0,12.0,"another source gives 12 MW total, not IT",https://www.dcmarketinsights.com/data/data-centers/south-africa
+61,DC_Joburg_Vox_Waverley,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+62,DC_Joburg_Liquid_Midrand,South Africa,Johannesburg,Johannesburg,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+63,DC_Joburg_OADC_Bryanston,South Africa,Johannesburg,Johannesburg,0.0,not specified,live,1.33,1.33,3.0,zero in ADC.csv; 1.33 MW IT or 3 MW total,https://www.mordorintelligence.com/dci/south-africa-data-center-list ; https://www.dcmarketinsights.com/data/data-centers/south-africa
+64,DC_Pretoria_DP_Centurion,South Africa,Pretoria,Pretoria,23.1,not specified (1540sq.m * 15kW/sq.m),live,18.0,23.1,24.0,area-based estimate falls inside the published 18 to 24,https://www.mordorintelligence.com/dci/south-africa-data-center-list ; https://dcatlas.io/en/data-centers/south-africa
+65,DC_Pretoria_Telkom_Centurion,South Africa,Pretoria,Pretoria,1.8,,not confirmed,0.0,1.8,1.8,only ADC.csv gives a figure,
+66,DC_Pretoria_MTN_Centurion,South Africa,Pretoria,Pretoria,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+67,DC_Pretoria_ICTglobe_Centurion,South Africa,Pretoria,Pretoria,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+68,DC_Cpt_ADC_Center,South Africa,Cape Town,Cape Town,10.0,,live,5.5,9.0,10.0,published 5.5 and 9,https://www.dcmarketinsights.com/data/data-centers/south-africa ; https://www.mordorintelligence.com/dci/south-africa-data-center-list
+69,DC_Cpt_Tetraco_CT1,South Africa,Cape Town,Cape Town,2.6,,live,3.0,3.0,3.0,operator gives 3 MW,https://www.teraco.co.za/news/teraco-announces-ct1-data-centre-expansion-in-rondebosch-cape-town/
+70,DC_Cpt_Vodacom_Foreshore,South Africa,Cape Town,Cape Town,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+71,DC_Cpt_AWS_Atlantic,South Africa,Cape Town,Cape Town,0.0,not specified,live,0.0,0.0,50.0,50 MW is a tracker estimate; AWS publishes none,https://www.mordorintelligence.com/dci/africa-data-center-list
+72,DC_Cpt_OADC_Bree,South Africa,Cape Town,Cape Town,0.0,not specified,live,0.0,2.0,2.0,"zero in ADC.csv; 2 MW total, not IT",https://www.dcmarketinsights.com/data/data-centers/south-africa
+73,DC_Cpt_RSAWEB_DC2,South Africa,Cape Town,Cape Town,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+74,DC_Cpt_Cosmas_Cpt,South Africa,Cape Town,Cape Town,360.0,,announced,0.0,0.0,0.0,"proposed campus, no build confirmed",https://www.datacentermap.com/south-africa/cape-town/cosmas-data-city-cape-town/
+75,DC_Cpt_OADC_Rondebosch,South Africa,Cape Town,Cape Town,3.0,,live,3.0,3.0,3.0,"confirmed as total MW, not IT",https://www.dcmarketinsights.com/data/data-centers/south-africa
+76,DC_Cpt_Vox_Newlands,South Africa,Cape Town,Cape Town,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+77,DC_Durban_BCX_DHF1,South Africa,Durban,Durban,0.09,,not confirmed,0.0,0.09,0.09,only ADC.csv gives a figure,
+78,DC_Durban_Tetraco_DB1,South Africa,Durban,Durban,1.0,,live,2.2,2.2,2.2,doubled to 2.2 MW in 2023,https://www.teraco.co.za/news/teraco-completes-durban-data-centre-expansion-to-double-existing-facility-capacity/
+79,DC_Durban_Vodacom_Marshall,South Africa,Durban,Durban,0.8,,live,0.0,0.8,0.8,only ADC.csv gives a figure,
+80,DC_Durban_eThekwini_Kingsburgh,South Africa,Durban,Durban,400.0,,feasibility study,0.0,0.0,0.0,memorandum only; the city says the MW is unconfirmed,https://www.durban.gov.za/press-statement/Clarity+On+Proposed+Korean+AI+Data+Centre+Engagement
+81,DC_Durban_OADC_Umhlanga,South Africa,Durban,Durban,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+82,DC_Durban_OADC_Durban,South Africa,Durban,Durban,4.0,,live,4.0,4.0,8.0,"another source gives 8 MW total, not IT",https://www.dcmarketinsights.com/data/data-centers/south-africa
+83,DC_Durban_Seacom_Mtunzini,South Africa,Durban,outside study cities,0.0,not specified,cable station,,,,"Mtunzini, not Durban",
+84,DC_Stellenbosch_Technopark_Neutron,South Africa,outside study cities,outside study cities,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+85,DC_Bloemfontein_OADC_Blmftn,South Africa,outside study cities,outside study cities,0.0,not specified,live,1.0,1.0,1.0,zero in ADC.csv; 1 MW site load,https://www.dcmarketinsights.com/data/data-centers/south-africa
+86,DC_Elondon_OADC_Elondon,South Africa,outside study cities,outside study cities,0.0,not specified,live,1.0,1.0,1.0,zero in ADC.csv; 1 MW site load,https://www.dcmarketinsights.com/data/data-centers/south-africa
+87,DC_PElizabeth_OADC_Gqerberha,South Africa,Gqeberha,Gqeberha,0.0,not specified,live,1.0,1.0,1.0,zero in ADC.csv; operator states 1 MW site load,https://www.dcmarketinsights.com/data/data-centers/south-africa
+88,DC_Nairobi_DR_NBO1,Kenya,Nairobi,Nairobi,0.9,,live,0.825,0.825,0.9,0.825 MW of UPS published,https://entelligencia.report/kenya-morocco-nigeria
+89,DC_Nairobi_DR_NBO2,Kenya,Nairobi,Nairobi,0.0,not specified,live,6.4,6.4,6.4,zero in ADC.csv; opened September 2026,https://entelligencia.report/kenya-morocco-nigeria
+90,DC_Nairobi_ADC_NB,Kenya,Nairobi,Nairobi,7.5,,live,3.6,7.5,7.5,"7.5 MW site capacity, 3.6 reported as built",https://www.dcmarketinsights.com/data/data-centers/kenya ; https://entelligencia.report/kenya-morocco-nigeria
+91,DC_Nairobi_iXAfrica_NBOX1,Kenya,Nairobi,Nairobi,4.5,,live,4.5,4.5,4.5,confirmed,https://www.lineserve.net/blog/datacenters-in-kenya
+92,DC_Nairobi_PAIX_NBO,Kenya,Nairobi,Nairobi,2.0,,live,0.0,0.0,1.5,"published figure is 1.5 MVA for the whole site, so 2.0 MW IT cannot hold",https://www.lineserve.net/blog/datacenters-in-kenya
+93,DC_Nairobi_Telkom_NBO,Kenya,Nairobi,Nairobi,0.9,not specified,live,0.0,0.9,0.9,assumed value in ADC.csv,https://www.lineserve.net/blog/datacenters-in-kenya
+94,DC_Nairobi_Cloudoon_Machakos,Kenya,Nairobi,Nairobi,10.0,,planned,0.0,0.0,0.0,not commissioned,https://datacenterhawk.com/marketplace/providers/cloudoon/embu-siakago-road/mas101
+95,DC_Nairobi_Safaricom_Thika,Kenya,Nairobi,Nairobi,0.9,not specified,live,0.0,0.9,0.9,assumed value in ADC.csv,https://www.lineserve.net/blog/datacenters-in-kenya
+96,DC_Nairobi_Nxtra_Tatu,Kenya,Nairobi,Nairobi,44.0,,under construction,0.0,0.0,0.0,"two 22 MW phases, due 2027",https://www.mordorintelligence.com/dci/africa-data-center-list
+97,DC_Nairobi_Safaricom_NBO,Kenya,Nairobi,Nairobi,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+98,DC_Nairobi_Safaricom_Limuru,Kenya,Nairobi,Nairobi,2.8,,"live, partly built",0.0,0.0,2.8,"2.8 MW belongs to phase 2, completion not confirmed",https://www.lineserve.net/blog/datacenters-in-kenya
+99,DC_Nairobi_MTN_NBO,Kenya,Nairobi,Nairobi,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+100,DC_Nairobi_Sybyl_NBO,Kenya,Nairobi,Nairobi,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+101,DC_Nairobi_Safaricom_Kisumu,Kenya,Nairobi,outside study cities,0.0,not specified,live,,,,"Kisumu, not Nairobi",
+102,DC_Nairobi_CloudPap_NBO,Kenya,Nairobi,Nairobi,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+103,DC_Mombasa_icolo_MBA1,Kenya,outside study cities,outside study cities,0.2,,live,0.2,0.9,0.9,published 0.9,https://www.lineserve.net/blog/datacenters-in-kenya
+104,DC_Mombasa_icolo_MBA2,Kenya,outside study cities,outside study cities,2.5,,live,1.7,1.75,2.5,published 1.7 to 1.75,https://www.lineserve.net/blog/datacenters-in-kenya
+105,DC_Mombasa_Telkom_MBA1,Kenya,outside study cities,outside study cities,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+106,DC_Mombasa_SEACOM_MBA,Kenya,outside study cities,outside study cities,0.0,not specified,load not published,,,,zero in ADC.csv means not specified,
+,Teraco CT2 (missing from ADC.csv),South Africa,,Cape Town,,,live,50.0,50.0,50.0,largest omission,https://www.dcmarketinsights.com/data/data-centers/south-africa ; https://www.itweb.co.za/article/teraco-completes-significant-jb4-hyperscale-data-centre-expansion-incorporating-new-sustainability-designs/KPNG878NlPaq4mwD
+,OADC Brackenfell CPT2 (missing),South Africa,,Cape Town,,,live,0.0,5.0,5.0,"5 MW total, not IT",https://www.dcmarketinsights.com/data/data-centers/south-africa
+,OADC Parklands JNB3 (missing),South Africa,,Johannesburg,,,live,0.0,6.0,6.0,"6 MW total, not IT",https://www.dcmarketinsights.com/data/data-centers/south-africa
+,Microsoft JNB1 (missing),South Africa,,Johannesburg,,,live,0.0,0.0,12.0,one tracker; may sit in a counted colocation site,https://dcatlas.io/en/data-centers/south-africa
+,Kyndryl (missing),South Africa,,Johannesburg,,,live,0.0,0.0,12.0,one tracker,https://dcatlas.io/en/data-centers/south-africa
+,Digital Realty ABV1 (missing),Nigeria,,Abuja,,,live,,,,no published load,https://www.lineserve.net/blog/datacenters-in-nigeria

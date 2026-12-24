@@ -1,0 +1,232 @@
+day,variant,cc,lambda_ms,pairs,latency,nu2_opt,nu2_con,untested,dubai_latency,dubai_nu2_opt,dubai_nu2_con,nu2_opt_pairs,nu2_con_pairs
+2026-12-02,single,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-02,single,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-02,single,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-02,single,NG,200,15,12,0,0,9,0,0,0,,
+2026-12-02,single,NG,250,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-02,single,NG,400,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-02,single,NG,800,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-02,single,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-02,single,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-02,single,KE,150,10,4,0,0,4,0,0,0,,
+2026-12-02,single,KE,200,10,8,1,1,7,0,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-02,single,KE,250,10,8,1,1,7,0,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-02,single,KE,400,10,10,1,1,8,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-02,single,KE,800,10,10,1,1,8,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-02,single,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-02,single,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-02,single,ZA,150,25,8,1,1,2,0,0,0,Cape Town>NL_Amsterdam,Cape Town>NL_Amsterdam
+2026-12-02,single,ZA,200,25,19,8,4,8,0,0,0,Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon
+2026-12-02,single,ZA,250,25,21,8,4,9,1,0,0,Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon
+2026-12-02,single,ZA,400,25,25,10,6,10,5,2,2,Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Cape Town>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Cape Town>Dubai; Johannesburg>Dubai
+2026-12-02,single,ZA,800,25,25,10,6,10,5,2,2,Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Cape Town>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Cape Town>Dubai; Johannesburg>Dubai
+2026-12-02,asn,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-02,asn,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-02,asn,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-02,asn,NG,200,15,12,0,0,9,0,0,0,,
+2026-12-02,asn,NG,250,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-02,asn,NG,400,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-02,asn,NG,800,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-02,asn,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-02,asn,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-02,asn,KE,150,10,4,0,0,4,0,0,0,,
+2026-12-02,asn,KE,200,10,9,1,1,8,1,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-02,asn,KE,250,10,10,1,1,8,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-02,asn,KE,400,10,10,1,1,8,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-02,asn,KE,800,10,10,1,1,8,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-02,asn,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-02,asn,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-02,asn,ZA,150,25,9,1,1,2,1,0,0,Cape Town>NL_Amsterdam,Cape Town>NL_Amsterdam
+2026-12-02,asn,ZA,200,25,20,8,4,8,1,0,0,Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon
+2026-12-02,asn,ZA,250,25,22,8,4,9,2,0,0,Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon
+2026-12-02,asn,ZA,400,25,25,10,6,10,5,2,2,Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Cape Town>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Cape Town>Dubai; Johannesburg>Dubai
+2026-12-02,asn,ZA,800,25,25,10,6,10,5,2,2,Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Cape Town>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Cape Town>Dubai; Johannesburg>Dubai
+2026-12-10,single,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-10,single,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-10,single,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-10,single,NG,200,15,12,0,0,9,0,0,0,,
+2026-12-10,single,NG,250,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-10,single,NG,400,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-10,single,NG,800,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-10,single,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-10,single,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-10,single,KE,150,10,4,0,0,3,0,0,0,,
+2026-12-10,single,KE,200,10,8,1,0,6,0,0,0,Nairobi>PT_Lisbon,
+2026-12-10,single,KE,250,10,8,1,0,6,0,0,0,Nairobi>PT_Lisbon,
+2026-12-10,single,KE,400,10,10,1,0,7,2,0,0,Nairobi>PT_Lisbon,
+2026-12-10,single,KE,800,10,10,1,0,7,2,0,0,Nairobi>PT_Lisbon,
+2026-12-10,single,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-10,single,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-10,single,ZA,150,25,8,1,0,2,0,0,0,Cape Town>NL_Amsterdam,
+2026-12-10,single,ZA,200,25,20,7,2,9,0,0,0,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Johannesburg>NL_Amsterdam
+2026-12-10,single,ZA,250,25,21,8,3,9,1,0,0,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam
+2026-12-10,single,ZA,400,25,25,10,5,10,5,2,2,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Johannesburg>Dubai
+2026-12-10,single,ZA,800,25,25,10,5,10,5,2,2,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Johannesburg>Dubai
+2026-12-10,asn,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-10,asn,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-10,asn,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-10,asn,NG,200,15,12,0,0,9,0,0,0,,
+2026-12-10,asn,NG,250,15,15,1,0,11,3,0,0,Lagos>NL_Amsterdam,
+2026-12-10,asn,NG,400,15,15,2,1,11,3,1,1,Lagos>NL_Amsterdam; Lagos>Dubai,Lagos>Dubai
+2026-12-10,asn,NG,800,15,15,2,1,11,3,1,1,Lagos>NL_Amsterdam; Lagos>Dubai,Lagos>Dubai
+2026-12-10,asn,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-10,asn,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-10,asn,KE,150,10,4,0,0,3,0,0,0,,
+2026-12-10,asn,KE,200,10,9,1,0,7,1,0,0,Nairobi>PT_Lisbon,
+2026-12-10,asn,KE,250,10,10,1,0,7,2,0,0,Nairobi>PT_Lisbon,
+2026-12-10,asn,KE,400,10,10,2,1,7,2,1,1,Nairobi>PT_Lisbon; Nairobi>Dubai,Nairobi>Dubai
+2026-12-10,asn,KE,800,10,10,2,1,7,2,1,1,Nairobi>PT_Lisbon; Nairobi>Dubai,Nairobi>Dubai
+2026-12-10,asn,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-10,asn,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-10,asn,ZA,150,25,9,1,0,2,1,0,0,Cape Town>NL_Amsterdam,
+2026-12-10,asn,ZA,200,25,21,7,2,9,1,0,0,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Johannesburg>NL_Amsterdam
+2026-12-10,asn,ZA,250,25,22,9,4,9,2,1,1,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Cape Town>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai
+2026-12-10,asn,ZA,400,25,25,11,6,10,5,3,3,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai
+2026-12-10,asn,ZA,800,25,25,11,6,10,5,3,3,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai
+2026-12-10,asn_ext,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-10,asn_ext,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-10,asn_ext,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-10,asn_ext,NG,200,15,12,0,0,9,0,0,0,,
+2026-12-10,asn_ext,NG,250,15,15,1,0,11,3,0,0,Lagos>NL_Amsterdam,
+2026-12-10,asn_ext,NG,400,15,15,2,1,11,3,1,1,Lagos>NL_Amsterdam; Lagos>Dubai,Lagos>Dubai
+2026-12-10,asn_ext,NG,800,15,15,2,1,11,3,1,1,Lagos>NL_Amsterdam; Lagos>Dubai,Lagos>Dubai
+2026-12-10,asn_ext,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-10,asn_ext,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-10,asn_ext,KE,150,10,4,0,0,3,0,0,0,,
+2026-12-10,asn_ext,KE,200,10,10,1,0,7,2,0,0,Nairobi>PT_Lisbon,
+2026-12-10,asn_ext,KE,250,10,10,1,0,7,2,0,0,Nairobi>PT_Lisbon,
+2026-12-10,asn_ext,KE,400,10,10,2,1,7,2,1,1,Nairobi>PT_Lisbon; Nairobi>Dubai,Nairobi>Dubai
+2026-12-10,asn_ext,KE,800,10,10,2,1,7,2,1,1,Nairobi>PT_Lisbon; Nairobi>Dubai,Nairobi>Dubai
+2026-12-10,asn_ext,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-10,asn_ext,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-10,asn_ext,ZA,150,25,9,1,0,2,1,0,0,Cape Town>NL_Amsterdam,
+2026-12-10,asn_ext,ZA,200,25,21,7,2,9,1,0,0,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Johannesburg>NL_Amsterdam
+2026-12-10,asn_ext,ZA,250,25,22,9,4,9,2,1,1,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Cape Town>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai
+2026-12-10,asn_ext,ZA,400,25,25,11,6,10,5,3,3,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai
+2026-12-10,asn_ext,ZA,800,25,25,11,6,10,5,3,3,Cape Town>PT_Lisbon; Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai
+2026-12-13,single,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-13,single,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-13,single,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-13,single,NG,200,15,12,1,0,9,0,0,0,Lagos>NL_Amsterdam,
+2026-12-13,single,NG,250,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-13,single,NG,400,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-13,single,NG,800,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-13,single,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-13,single,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-13,single,KE,150,10,4,0,0,2,0,0,0,,
+2026-12-13,single,KE,200,10,8,1,1,5,0,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,single,KE,250,10,8,1,1,5,0,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,single,KE,400,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,single,KE,800,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,single,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-13,single,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-13,single,ZA,150,25,8,1,0,2,0,0,0,Cape Town>NL_Amsterdam,
+2026-12-13,single,ZA,200,25,20,5,2,9,0,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Johannesburg>NL_Amsterdam
+2026-12-13,single,ZA,250,25,21,6,3,10,1,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam
+2026-12-13,single,ZA,400,25,25,6,3,12,5,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam
+2026-12-13,single,ZA,800,25,25,6,3,12,5,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam
+2026-12-13,asn,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-13,asn,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-13,asn,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-13,asn,NG,200,15,12,1,0,9,0,0,0,Lagos>NL_Amsterdam,
+2026-12-13,asn,NG,250,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-13,asn,NG,400,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-13,asn,NG,800,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-13,asn,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-13,asn,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-13,asn,KE,150,10,4,0,0,2,0,0,0,,
+2026-12-13,asn,KE,200,10,9,1,1,6,1,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,asn,KE,250,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,asn,KE,400,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,asn,KE,800,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,asn,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-13,asn,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-13,asn,ZA,150,25,9,1,0,2,1,0,0,Cape Town>NL_Amsterdam,
+2026-12-13,asn,ZA,200,25,21,5,2,9,1,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Johannesburg>NL_Amsterdam
+2026-12-13,asn,ZA,250,25,22,7,4,9,2,1,1,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai
+2026-12-13,asn,ZA,400,25,25,8,5,11,5,2,2,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai
+2026-12-13,asn,ZA,800,25,25,8,5,11,5,2,2,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai
+2026-12-13,asn_ext,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-13,asn_ext,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-13,asn_ext,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-13,asn_ext,NG,200,15,12,1,0,9,0,0,0,Lagos>NL_Amsterdam,
+2026-12-13,asn_ext,NG,250,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-13,asn_ext,NG,400,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-13,asn_ext,NG,800,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-13,asn_ext,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-13,asn_ext,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-13,asn_ext,KE,150,10,4,0,0,2,0,0,0,,
+2026-12-13,asn_ext,KE,200,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,asn_ext,KE,250,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,asn_ext,KE,400,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,asn_ext,KE,800,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-13,asn_ext,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-13,asn_ext,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-13,asn_ext,ZA,150,25,9,1,0,2,1,0,0,Cape Town>NL_Amsterdam,
+2026-12-13,asn_ext,ZA,200,25,21,5,2,9,1,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Johannesburg>NL_Amsterdam
+2026-12-13,asn_ext,ZA,250,25,22,7,4,9,2,1,1,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai
+2026-12-13,asn_ext,ZA,400,25,25,9,6,11,5,3,3,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai
+2026-12-13,asn_ext,ZA,800,25,25,9,6,11,5,3,3,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai
+2026-12-16,single,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-16,single,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-16,single,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-16,single,NG,200,15,12,0,0,9,0,0,0,,
+2026-12-16,single,NG,250,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-16,single,NG,400,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-16,single,NG,800,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-16,single,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-16,single,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-16,single,KE,150,10,4,0,0,2,0,0,0,,
+2026-12-16,single,KE,200,10,8,1,1,5,0,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,single,KE,250,10,8,1,1,5,0,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,single,KE,400,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,single,KE,800,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,single,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-16,single,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-16,single,ZA,150,25,8,0,0,2,0,0,0,,
+2026-12-16,single,ZA,200,25,20,5,1,9,0,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam
+2026-12-16,single,ZA,250,25,21,6,2,10,1,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Durban>PT_Lisbon
+2026-12-16,single,ZA,400,25,25,6,2,12,5,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Durban>PT_Lisbon
+2026-12-16,single,ZA,800,25,25,6,2,12,5,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam; Durban>PT_Lisbon
+2026-12-16,asn,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-16,asn,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-16,asn,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-16,asn,NG,200,15,12,0,0,9,0,0,0,,
+2026-12-16,asn,NG,250,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-16,asn,NG,400,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-16,asn,NG,800,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-16,asn,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-16,asn,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-16,asn,KE,150,10,4,0,0,2,0,0,0,,
+2026-12-16,asn,KE,200,10,8,1,1,5,0,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,asn,KE,250,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,asn,KE,400,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,asn,KE,800,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,asn,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-16,asn,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-16,asn,ZA,150,25,9,0,0,2,1,0,0,,
+2026-12-16,asn,ZA,200,25,21,5,1,9,1,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam
+2026-12-16,asn,ZA,250,25,22,7,3,9,2,1,1,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Cape Town>Dubai
+2026-12-16,asn,ZA,400,25,25,9,5,11,5,3,3,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai
+2026-12-16,asn,ZA,800,25,25,9,5,11,5,3,3,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai
+2026-12-16,asn_ext,NG,50,15,0,0,0,0,0,0,0,,
+2026-12-16,asn_ext,NG,100,15,2,0,0,2,0,0,0,,
+2026-12-16,asn_ext,NG,150,15,10,0,0,7,0,0,0,,
+2026-12-16,asn_ext,NG,200,15,12,0,0,9,0,0,0,,
+2026-12-16,asn_ext,NG,250,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-16,asn_ext,NG,400,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-16,asn_ext,NG,800,15,15,1,0,12,3,0,0,Lagos>NL_Amsterdam,
+2026-12-16,asn_ext,KE,50,10,0,0,0,0,0,0,0,,
+2026-12-16,asn_ext,KE,100,10,0,0,0,0,0,0,0,,
+2026-12-16,asn_ext,KE,150,10,4,0,0,2,0,0,0,,
+2026-12-16,asn_ext,KE,200,10,9,1,1,5,1,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,asn_ext,KE,250,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,asn_ext,KE,400,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,asn_ext,KE,800,10,10,1,1,6,2,0,0,Nairobi>PT_Lisbon,Nairobi>PT_Lisbon
+2026-12-16,asn_ext,ZA,50,25,0,0,0,0,0,0,0,,
+2026-12-16,asn_ext,ZA,100,25,0,0,0,0,0,0,0,,
+2026-12-16,asn_ext,ZA,150,25,9,0,0,2,1,0,0,,
+2026-12-16,asn_ext,ZA,200,25,21,5,1,9,1,0,0,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam,Cape Town>NL_Amsterdam
+2026-12-16,asn_ext,ZA,250,25,23,7,3,10,3,1,1,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Cape Town>Dubai
+2026-12-16,asn_ext,ZA,400,25,25,9,5,11,5,3,3,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai
+2026-12-16,asn_ext,ZA,800,25,25,9,5,11,5,3,3,Cape Town>PT_Lisbon; Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>PT_Lisbon; Johannesburg>NL_Amsterdam; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Cape Town>Dubai; Durban>Dubai; Johannesburg>Dubai

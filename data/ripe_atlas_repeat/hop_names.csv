@@ -1,0 +1,1105 @@
+ip,netname,descr
+196.49.15.253,UIXP-Mgmt,Uganda Internet Exchange Point
+41.191.77.205,ROKE-GPON-PREMIUM,ROKE Telkom Uganda
+129.205.30.45,RT-NETBLOCK-FIXED-2,ROKE Telkom Fixed Wireless and Fiber
+212.88.110.33,MTN-Broadband-Wireless-Network,IP address space for MTN BWA Network Infrastructure.
+41.181.247.38,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+41.181.189.177,MTNBS-CUST-41-181-176-0-20,MTN Business SA Customer
+41.181.190.187,MTNBS-CUST-41-181-176-0-20,MTN Business SA Customer
+41.181.245.174,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+185.1.131.29,DE-CIX-LIS-IXP-IPv4,DE-CIX Lisbon IPv4 Peering LAN
+204.27.68.227,,
+204.27.68.165,,
+204.27.68.152,,
+196.49.14.1,Ghana-IX-mgmnt,Ghana Internet Exchange Point Management Prefix
+197.221.70.89,IS-70-112,Internet Solutions Ghana
+196.14.240.4,NET-ISNET-01,Dimension Data
+168.209.252.113,NEDNET2,Dimension Data
+168.209.252.112,NEDNET2,Dimension Data
+168.209.138.131,NEDNET2,Dimension Data
+168.209.90.101,NEDNET2,Dimension Data
+83.231.214.194,VERIO-DE-INFRA,NTTEO DE frankfurt facility
+129.250.7.43,,
+129.250.5.33,,
+129.250.2.61,,
+129.250.2.205,,
+204.27.68.236,,
+204.27.68.251,,
+188.172.217.85,ANX-NET-1881722178430,powered by ANX
+213.227.178.33,ANX-NET-213227178025,powered by ANX
+102.211.153.33,TEL-CABLES-SA,TEL CABLES SA
+102.130.68.112,ANGONAP_LUANDA_ROUTERS_PE_NETWORK_2,Internal Network
+102.130.68.69,BRIDGE_ANG_PE_NETWORK_2,Internal Network
+204.27.68.229,,
+41.221.208.93,GW-AFRICA-PREMIUM,WLL Gateway Mozambique
+63.218.12.46,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+80.239.193.134,PL-ARELION,Provider
+62.115.122.188,EU-ARELION-20140617,Arelion Sweden AB
+62.115.135.25,EU-ARELION-20130924,Arelion Sweden AB
+62.115.123.219,EU-ARELION-20140617,Arelion Sweden AB
+62.115.137.208,EU-ARELION-20130924,Arelion Sweden AB
+62.115.136.180,EU-ARELION-20130924,Arelion Sweden AB
+62.115.188.55,EU-ARELION-20170914,Arelion Sweden AB
+204.27.68.235,,
+102.130.49.21,MISAKA-ZA-IPV4-01,Misaka.io Johannesburg
+100.92.253.4,IANA-BLK,The whole IPv4 address space
+199.119.64.250,,
+37.19.193.192,CDN77-int,
+79.127.192.92,CDN77-int,
+102.130.70.57,RESVD_CUSTOMER_NETWORK_6,RESVD_CUSTOMER_NETWORK_6
+102.222.105.1,CLOUDMU,CLOUDMU
+169.255.161.112,Client,client
+172.30.1.1,IANA-BLK,The whole IPv4 address space
+212.96.23.6,VBA-GROUP-ZA,Assigned to VBA South Africa
+10.118.46.166,IANA-BLK,The whole IPv4 address space
+195.2.30.173,CW-CWINTERN-NET,Cable &amp; Wireless
+195.2.24.125,CW-CWINTERN-NET,Cable &amp; Wireless
+129.250.66.41,,
+129.250.5.8,,
+129.250.4.5,,
+129.250.4.149,,
+204.27.68.237,,
+102.130.68.146,ANGOLA-CABLES,Angola Cables
+102.212.60.152,lnx-cpt-core-network,LNX Cape Town core network ranges
+102.212.60.6,lnx-cpt-core-network,LNX Cape Town core network ranges
+102.212.60.2,lnx-cpt-core-network,LNX Cape Town core network ranges
+172.31.70.14,IANA-BLK,The whole IPv4 address space
+102.130.69.5,RESVD_CUSTOMER_NETWORK_5,RESVD_CUSTOMER_NETWORK_5
+102.217.253.201,Insight-AS,Insight Network Solutions
+102.217.253.3,Insight-AS,Insight Network Solutions
+102.130.66.77,RESVD_CUSTOMER_NETWORK_4,RESVD_CUSTOMER_NETWORK_4
+196.49.5.97,TIXP-mgmnt,TIX Management IP prefix
+41.175.46.57,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.44.10,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.45.86,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.227.80,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.60.138.137,RTA1-20100513,Real Time Technologies Alliance - Africa
+41.175.222.146,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+5.11.13.108,LIQUIDTELECOM,
+5.11.12.130,LIQUID-VSAT-ZW,Liquid Telecom VSAT ZW
+129.250.8.182,,
+204.27.68.234,,
+41.223.244.129,EdgeConnectHosting,EDGECONNECT HOSTING
+102.176.238.155,EdgeconnectInternal,EdgeconnectInternal
+197.157.66.157,WOLCOMM-NAGGR-EDGE,Workonline Non-aggregatable Edge Subnets
+41.78.188.58,WOLCOMM-CR,Workonline Network Core
+41.78.188.135,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+212.119.4.176,MARUBENI-NTTE,Marubeni
+129.250.6.112,,
+41.216.196.94,rain,rain
+102.130.67.249,RESVD_CUSTOMER_NETWORK_2,RESVD_CUSTOMER_NETWORK_2
+102.208.239.122,Atomic-IPv4-3-4,Atomic
+102.216.76.20,Atomic-IPv4-2-1,Atomic
+102.211.153.17,TEL-CABLES-SA,TEL CABLES SA
+197.155.3.1,Vanilla,Vanilla customers
+197.155.0.186,Vanilla,Vanilla customers
+197.155.1.18,Vanilla,Vanilla customers
+197.155.1.101,Vanilla,Vanilla customers
+105.233.31.195,Cybersmart_Networks,Cybersmart Lightspeed loopbacks and networks
+83.231.146.216,VERIOUK-NET,Verio UK london facility
+196.49.9.51,MIXP-mgmnt,Mauritius Internet Exchange Point
+196.223.0.8,MIXP,---------------------------------
+41.76.47.125,EMTEL-IPCORE,EMTEL IPCore IP address
+154.71.24.184,Airbox-Service-2,Airbox Service FTTA
+172.31.60.9,IANA-BLK,The whole IPv4 address space
+100.64.192.56,IANA-BLK,The whole IPv4 address space
+204.27.68.224,,
+102.205.240.4,HEVIS_CO_SYSTEMS_PTY_LTD,HEVIS CO SYSTEMS (PTY) LTD
+102.205.240.1,HEVIS_CO_SYSTEMS_PTY_LTD,HEVIS CO SYSTEMS (PTY) LTD
+102.221.178.196,Agile-Solutions-CPT1,v4 Agile Solutions Provider (PTY) Ltd CPT Region 1 Sub 1
+100.67.0.172,IANA-BLK,The whole IPv4 address space
+100.67.0.170,IANA-BLK,The whole IPv4 address space
+100.69.0.44,IANA-BLK,The whole IPv4 address space
+212.119.4.248,NTTEUROPE-NTTE,NTTE LON2
+155.232.195.254,UNINET-ZA,UNINET
+155.232.1.121,UNINET-ZA,UNINET
+155.232.1.208,UNINET-ZA,UNINET
+149.11.39.1,,
+130.117.1.9,,
+130.117.15.102,,
+62.115.143.180,EU-ARELION-20130924,Arelion Sweden AB
+62.115.137.5,EU-ARELION-20130924,Arelion Sweden AB
+62.115.123.221,EU-ARELION-20140617,Arelion Sweden AB
+102.23.166.241,Megamore,Megamore 166
+172.20.20.1,IANA-BLK,The whole IPv4 address space
+105.114.16.13,Airtel-Nigeria,Airtel Networks Limited
+192.168.47.125,IANA-BLK,The whole IPv4 address space
+192.168.26.245,IANA-BLK,The whole IPv4 address space
+192.168.64.13,IANA-BLK,The whole IPv4 address space
+192.168.252.90,IANA-BLK,The whole IPv4 address space
+192.168.29.217,IANA-BLK,The whole IPv4 address space
+192.168.32.13,IANA-BLK,The whole IPv4 address space
+192.168.32.9,IANA-BLK,The whole IPv4 address space
+192.168.70.10,IANA-BLK,The whole IPv4 address space
+192.168.70.9,IANA-BLK,The whole IPv4 address space
+192.168.70.2,IANA-BLK,The whole IPv4 address space
+83.231.181.219,NTTEOUK-NET,NTT Europe Online UK
+83.231.181.218,NTTEOUK-NET,NTT Europe Online UK
+129.250.4.251,,
+129.250.3.252,,
+204.27.68.225,,
+102.206.164.254,Wofbit-Networks,Wofbit Networks
+102.206.164.14,Wofbit-Networks,Wofbit Networks
+102.206.164.10,Wofbit-Networks,Wofbit Networks
+105.177.13.13,MTN-DOT-NET,MTN-DOT-NET
+41.181.105.142,MTNBS-CUST-41-181-104-0-22,MTN Business SA Customer
+41.181.105.41,MTNBS-CUST-41-181-104-0-22,MTN Business SA Customer
+41.181.105.123,MTNBS-CUST-41-181-104-0-22,MTN Business SA Customer
+41.181.190.128,MTNBS-CUST-41-181-176-0-20,MTN Business SA Customer
+41.181.245.11,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+102.216.193.65,MM_193,193
+100.64.1.25,IANA-BLK,The whole IPv4 address space
+100.64.0.1,IANA-BLK,The whole IPv4 address space
+102.134.17.117,WIOCC-NIGERIA,WIOCC-NIGERIA-102.134.17.0
+154.66.247.72,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.154,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.136,WIOCC-v4-I,Lo &amp; p2p addresses
+184.104.204.93,,
+102.222.103.97,ZANOG,ZANOG
+102.222.103.14,ZANOG,ZANOG
+154.0.0.200,CISP-Internal1,CISP Internal
+154.0.0.234,CISP-Internal1,CISP Internal
+154.0.0.141,CISP-Internal1,CISP Internal
+204.27.68.226,,
+102.215.224.254,bonus-rp1,assigned to project reverse pro. id32331
+197.157.72.193,WOLCOMM-M-CPT-AGGR-EDGE-1,Workonline CPT Metro Aggr Edge Subnets
+41.78.188.211,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+196.10.53.2,ISPA_SA,ISPA SA
+197.96.177.161,TIS-20101130,Dimension Data
+196.26.0.66,ISNET-03,Dimension Data
+168.209.1.201,NEDNET2,Dimension Data
+168.209.129.146,NEDNET2,Dimension Data
+168.209.90.96,NEDNET2,Dimension Data
+168.209.132.128,NEDNET2,Dimension Data
+168.209.90.69,NEDNET2,Dimension Data
+168.209.139.133,NEDNET2,Dimension Data
+196.10.54.130,ISPA_SA,ISPA SA
+102.221.178.70,Agile-Solutions-CPT1,v4 Agile Solutions Provider (PTY) Ltd CPT Region 1 Sub 1
+196.10.55.130,ISPA_SA,ISPA SA
+102.221.179.34,Agile-Solutions-DBN1,v4 Agile Solutions Provider (PTY) Ltd DBN Region 1 Sub 1
+100.68.0.71,IANA-BLK,The whole IPv4 address space
+100.66.0.34,IANA-BLK,The whole IPv4 address space
+100.66.0.31,IANA-BLK,The whole IPv4 address space
+197.157.72.225,WOLCOMM-M-CPT-AGGR-EDGE-1,Workonline CPT Metro Aggr Edge Subnets
+41.78.188.226,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+41.78.188.197,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+197.157.75.65,WOLCOMM-M-LDN-AGGR-EDGE-1,Workonline LDN Metro Aggr Edge Subnets
+41.78.188.61,WOLCOMM-CR,Workonline Network Core
+81.25.193.94,VERIO-FR,VERIO FR paris facility
+129.250.3.156,,
+197.157.75.25,WOLCOMM-M-LDN-AGGR-EDGE-1,Workonline LDN Metro Aggr Edge Subnets
+41.78.188.178,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+197.157.75.241,WOLCOMM-M-LDN-AGGR-EDGE-1,Workonline LDN Metro Aggr Edge Subnets
+41.78.188.28,WOLCOMM-CR,Workonline Network Core
+41.78.188.12,WOLCOMM-CR,Workonline Network Core
+197.157.75.33,WOLCOMM-M-LDN-AGGR-EDGE-1,Workonline LDN Metro Aggr Edge Subnets
+41.78.188.147,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+196.49.12.73,TISPA-AIXP-MNGNT,TISPA - Tanzania Internet Service Providers Association - ARUSHA
+196.223.6.8,AIXP-NET,AIXP IXP Network
+41.220.140.114,Habari-Node-e,Habari Node Ltd
+41.75.211.201,AIRTEL_TZ_ENTERPRISE,Airtel Tanzania
+102.134.23.28,WIOCC-KENYA,WIOCC-Kenya-102.134.23.0
+154.66.247.112,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.88,WIOCC-v4-I,Lo &amp; p2p addresses
+213.248.104.34,ARELION,Arelion Sweden AB
+62.115.136.215,EU-ARELION-20130924,Arelion Sweden AB
+62.115.136.216,EU-ARELION-20130924,Arelion Sweden AB
+41.216.194.94,rain,rain
+41.216.207.65,rain,rain
+102.130.67.57,RESVD_CUSTOMER_NETWORK_2,RESVD_CUSTOMER_NETWORK_2
+102.220.96.97,Access-net,Access and Content Ltd
+10.10.10.1,IANA-BLK,The whole IPv4 address space
+102.220.98.17,Access-net,Access and Content Ltd
+102.134.17.84,WIOCC-NIGERIA,WIOCC-NIGERIA-102.134.17.0
+41.79.249.226,gateway,Gateway Communications (Pty) Limited
+204.27.68.166,,
+196.6.220.1,KIXP-NBO-MGMNT,TESPOK
+41.217.222.1,MyISP,Base Stations / MPLS network
+102.204.17.112,WIOCC_KENYA_LIMITED,WIOCC KENYA LIMITED
+154.66.247.228,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.80,WIOCC-v4-I,Lo &amp; p2p addresses
+156.154.135.253,,
+76.74.41.137,,
+89.149.187.90,NACNET-EU,Tinet Spa
+154.14.35.166,GTT-EU,GTT
+195.2.28.118,CW-CWINTERN-NET,Cable &amp; Wireless
+195.2.19.86,CW-CWINTERN-NET,Cable &amp; Wireless
+102.217.156.153,Wavex_Internet_Service_Provider_LTD,Wavex_Internet_Service_Provider_LTD
+102.217.157.29,Wavex_Internet_Service_Provider_LTD,Wavex_Internet_Service_Provider_LTD
+102.217.156.21,Wavex_Internet_Service_Provider_LTD,Wavex_Internet_Service_Provider_LTD
+41.181.105.19,MTNBS-CUST-41-181-104-0-22,MTN Business SA Customer
+41.78.188.163,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+196.49.32.249,IXPN-MGMT-KANO,Internet Exchange of Nigeria Ltd - KANO
+41.84.151.60,SOHO-POOL,SOHO-POOL
+41.173.241.192,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+5.11.10.217,Liquid-London,Liquid Core London
+5.11.10.212,Liquid-London,Liquid Core London
+212.133.107.17,Colt_Technology_Services,UK-CUSTOMER-LINKS
+196.49.100.131,NMBIX-MGMT,NMBIX-MGMT
+196.34.85.157,ISNET-06,Dimension Data
+168.209.28.45,NEDNET2,Dimension Data
+168.209.2.17,NEDNET2,Dimension Data
+168.209.6.200,NEDNET2,Dimension Data
+168.209.135.144,NEDNET2,Dimension Data
+168.209.90.82,NEDNET2,Dimension Data
+168.209.90.104,NEDNET2,Dimension Data
+41.217.220.1,MyISP,MyISP Core Network
+105.21.8.109,SEACOM-ASSIGNMENTS-CUSTOMERS,Assignment made to SEACOM customer point-to-point links in Kenya.
+105.16.16.1,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.160.161,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.163.93,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.35.254,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+62.115.151.146,EU-ARELION-20150914,Arelion Sweden AB
+62.115.120.74,EU-ARELION-20140617,Arelion Sweden AB
+62.115.137.85,EU-ARELION-20130924,Arelion Sweden AB
+62.115.137.248,EU-ARELION-20130924,Arelion Sweden AB
+62.115.136.133,EU-ARELION-20130924,Arelion Sweden AB
+62.115.188.54,EU-ARELION-20170914,Arelion Sweden AB
+105.16.17.2,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.162.94,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.8.206,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.34.254,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+62.115.143.178,EU-ARELION-20130924,Arelion Sweden AB
+62.115.134.97,EU-ARELION-20130924,Arelion Sweden AB
+41.181.245.122,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+195.66.236.146,LINX-PEER-LON2,London Internet Exchange (LINX)
+85.95.25.126,UK-FLAG-20050107,
+85.95.26.254,UK-FLAG-20050107,
+62.216.130.82,FLAG-INFRASTRUCTURE,FLAG Telecom Limited
+80.77.4.60,FLAG-TRG-7219,Flag Customer Assignment
+195.66.224.21,LINX-PEER-LON1,London Internet Exchange (LINX)
+195.66.224.146,LINX-PEER-LON1,London Internet Exchange (LINX)
+85.95.25.13,UK-FLAG-20050107,
+85.95.25.125,UK-FLAG-20050107,
+85.95.26.146,UK-FLAG-20050107,
+85.95.25.93,UK-FLAG-20050107,
+100.64.192.116,IANA-BLK,The whole IPv4 address space
+80.249.208.72,NL-AMSIX-PEERINGLAN1,
+62.216.128.49,UK-FLAG-20000627,
+62.216.131.153,FLAG-INFRASTRUCTURE,FLAG Telecom Limited
+63.223.48.142,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+63.218.151.2,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+154.54.172.166,,
+154.54.38.157,,
+154.54.72.226,,
+149.11.241.50,,
+197.157.64.21,WOLCOMM-AGGR-EDGE,Workonline Aggregatable Edge Subnets
+41.78.188.164,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.128,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.239,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+100.92.252.4,IANA-BLK,The whole IPv4 address space
+37.19.193.190,CDN77-int,
+185.156.45.193,CDN77-PEERLINKS,
+79.127.192.212,CDN77-int,
+84.17.32.155,CDN77-int,
+197.157.64.28,WOLCOMM-AGGR-EDGE,Workonline Aggregatable Edge Subnets
+10.118.46.170,IANA-BLK,The whole IPv4 address space
+62.216.128.130,UK-FLAG-20000627,
+102.217.253.5,Insight-AS,Insight Network Solutions
+203.82.19.25,CTHKI-HK,Chinatelecom Next Carrying Network backbone
+5.154.154.121,CTE-NET,China Telecom (Europe) Ltd.
+184.105.213.206,,
+184.105.213.207,,
+72.52.92.158,,
+184.104.188.53,,
+184.104.204.213,,
+41.181.245.177,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+197.155.94.194,LIQUID-OPS-EA-BBONE,East Africa Backbone P2P / Loopbacks
+41.175.221.181,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.22,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.60.159.44,LITBW_Customers,Botswana Customer IPs
+41.175.222.240,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+5.11.8.87,UK-ESS-20120502,
+80.231.20.61,London-TATAC,Customers access -30 and BB internal use
+64.86.26.36,,
+180.87.151.29,TATA-COMMUNICATIONS-LTD,Tata Communications (CANADA) Ltd.
+209.58.61.35,,
+209.58.61.98,,
+180.87.181.34,JAP-TV2-TATAC,Customers access -30 and BB internal use
+85.95.27.65,UK-FLAG-20050107,
+62.216.130.29,FLAG-INFRASTRUCTURE,FLAG Telecom Limited
+62.216.128.9,UK-FLAG-20000627,
+62.216.128.154,UK-FLAG-20000627,
+85.95.27.61,UK-FLAG-20050107,
+41.78.188.38,WOLCOMM-CR,Workonline Network Core
+41.78.188.199,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+102.216.76.16,Atomic-IPv4-2-1,Atomic
+197.157.79.49,WOLCOMM-AGGR-EDGE,Router Aggregatable Edge Subnets
+216.66.88.58,,
+197.155.0.133,Vanilla,Vanilla customers
+154.71.30.1,Airbox-Service-2,Airbox Service FTTA
+82.150.153.202,NL-OPEN-PEERING,Open Peering
+217.170.0.241,NL-OPEN-PEERING,Open Peering
+129.250.3.157,,
+81.25.193.98,VERIO-FR,VERIO FR paris facility
+155.232.1.81,UNINET-ZA,UNINET
+155.232.208.11,UNINET-ZA,UNINET
+41.175.222.236,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+64.86.143.82,,
+63.243.218.17,,
+184.104.193.149,,
+184.104.199.110,,
+184.104.196.231,,
+62.216.128.210,UK-FLAG-20000627,
+62.115.206.254,SE-TWELVE99-20010809,
+62.115.137.209,EU-ARELION-20130924,Arelion Sweden AB
+62.115.136.217,EU-ARELION-20130924,Arelion Sweden AB
+62.115.136.214,EU-ARELION-20130924,Arelion Sweden AB
+62.115.187.125,EU-ARELION-20170914,Arelion Sweden AB
+197.96.177.162,TIS-20101130,Dimension Data
+196.26.0.201,ISNET-03,Dimension Data
+168.209.132.130,NEDNET2,Dimension Data
+168.209.28.41,NEDNET2,Dimension Data
+168.209.6.17,NEDNET2,Dimension Data
+168.209.2.201,NEDNET2,Dimension Data
+168.209.135.138,NEDNET2,Dimension Data
+168.209.90.90,NEDNET2,Dimension Data
+105.21.216.9,SEACOM-ASSIGNMENTS-CUSTOMERS-KE,"Assignment made to SEACOM Customers point-to-point links in Mombasa, Kenya."
+105.25.163.14,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.8.202,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.9.14,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.242.145.220,Vodacom_ENS,Vodacom_ENS
+62.216.131.29,FLAG-INFRASTRUCTURE,FLAG Telecom Limited
+62.216.128.214,UK-FLAG-20000627,
+63.243.218.8,,
+64.86.26.39,,
+62.115.137.249,EU-ARELION-20130924,Arelion Sweden AB
+62.115.136.132,EU-ARELION-20130924,Arelion Sweden AB
+212.133.115.249,Colt_Technology_Services,UK-CUSTOMER-LINKS
+212.113.9.142,LONDON-E3-CUST1,E3 customer links (bank 1)
+2.120.11.154,BSKYB-BROADBAND,Sky UK Limited
+90.223.193.3,SKY-BROADBAND,Sky UK Limited
+168.209.138.133,NEDNET2,Dimension Data
+83.231.146.194,VERIOUK-NET,Verio UK london facility
+128.241.10.185,,
+2.120.11.156,BSKYB-BROADBAND,Sky UK Limited
+197.157.73.97,WOLCOMM-M-JHB-AGGR-EDGE-1,Workonline JHB Metro Aggr Edge Subnets
+41.78.188.181,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+195.66.224.193,LINX-PEER-LON1,London Internet Exchange (LINX)
+87.245.234.31,UK-RETN-20050824,
+2.120.5.105,BSKYB-BROADBAND,Sky UK Limited
+62.115.120.238,EU-ARELION-20140617,Arelion Sweden AB
+62.115.184.173,EU-ARELION-20170914,Arelion Sweden AB
+2.120.11.90,BSKYB-BROADBAND,Sky UK Limited
+62.115.124.54,EU-ARELION-20140617,Arelion Sweden AB
+62.115.135.24,EU-ARELION-20130924,Arelion Sweden AB
+62.115.134.107,EU-ARELION-20130924,Arelion Sweden AB
+185.156.45.104,CDN77-PEERLINKS,
+79.127.192.191,CDN77-int,
+79.127.193.163,CDN77-P2P,
+217.163.129.133,LONDON-CUSTOMER-LINKS,CenturyLink Communications
+2.120.11.152,BSKYB-BROADBAND,Sky UK Limited
+80.249.209.216,NL-AMSIX-PEERINGLAN1,
+87.245.234.139,UK-RETN-20050824,
+5.154.154.157,CTE-NET,China Telecom (Europe) Ltd.
+5.154.154.58,CTE-NET,China Telecom (Europe) Ltd.
+195.66.225.234,LINX-PEER-LON1,London Internet Exchange (LINX)
+2.120.11.158,BSKYB-BROADBAND,Sky UK Limited
+102.217.156.177,Wavex_Internet_Service_Provider_LTD,Wavex_Internet_Service_Provider_LTD
+102.217.156.230,Wavex_Internet_Service_Provider_LTD,Wavex_Internet_Service_Provider_LTD
+102.217.156.45,Wavex_Internet_Service_Provider_LTD,Wavex_Internet_Service_Provider_LTD
+105.21.41.21,SEACOM-ASSIGNMENTS-CUSTOMERS,Assignment made to SEACOM customer point-to-point links in Kenya.
+105.16.18.2,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.162.74,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.35.8,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+197.155.90.197,Metro,Metro P2P
+197.155.90.200,Metro,Metro P2P
+196.250.236.238,WIOCC-SA,WIOCC-196.250.233.0
+154.66.247.67,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.106,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.99,WIOCC-v4-I,Lo &amp; p2p addresses
+184.104.192.54,,
+197.155.1.5,Vanilla,Vanilla customers
+217.170.0.250,NL-OPEN-PEERING,Open Peering
+5.57.81.128,LONAP-PEERING,
+154.54.39.185,,
+5.11.12.34,LIQUID-VSAT-ZW,Liquid Telecom VSAT ZW
+192.168.32.1,IANA-BLK,The whole IPv4 address space
+185.84.17.10,VERIO-UK-INFRA,Verio UK london01
+2.120.11.92,BSKYB-BROADBAND,Sky UK Limited
+102.219.210.96,VijijiConnect,Vijiji Connect FTTH
+10.219.213.45,IANA-BLK,The whole IPv4 address space
+223.119.38.53,CMI-INT-AS-AP,China Mobile International Limited
+223.118.19.157,CMI-INT-AS-AP,China Mobile International Limited
+223.118.19.141,CMI-INT-AS-AP,China Mobile International Limited
+223.118.18.161,CMI-INT-AS-AP,China Mobile International Limited
+223.120.11.10,CMI-INT-HK,"Unit 09-18, Level 12, Tower 1"
+223.120.11.49,CMI-INT-HK,"Unit 09-18, Level 12, Tower 1"
+184.104.193.175,,
+62.115.123.218,EU-ARELION-20140617,Arelion Sweden AB
+80.84.20.149,BICS,Belgacom International Carrier Services
+10.246.116.17,IANA-BLK,The whole IPv4 address space
+10.246.112.223,IANA-BLK,The whole IPv4 address space
+41.78.188.21,WOLCOMM-CR,Workonline Network Core
+41.78.188.18,WOLCOMM-CR,Workonline Network Core
+168.209.6.201,NEDNET2,Dimension Data
+105.25.162.213,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.13.133,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.34.8,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+62.115.112.63,EU-ARELION-20140617,Arelion Sweden AB
+41.60.134.174,LZA-OPS,Assigned to Liquid South African operations
+41.60.135.92,LZA-OPS,Assigned to Liquid South African operations
+41.175.222.91,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+5.11.12.211,LIQUID-VSAT-ZW,Liquid Telecom VSAT ZW
+171.75.9.161,UK-LVLT-19940225,
+41.78.188.192,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+80.84.21.118,BICS_Cust_and_Peer_IP,
+168.209.1.165,NEDNET2,Dimension Data
+212.162.18.237,HAMBURG-CUSTOMER-LINKS,Level (3) Communications International
+171.75.9.63,UK-LVLT-19940225,
+10.246.113.32,IANA-BLK,The whole IPv4 address space
+41.78.188.159,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+184.104.195.97,,
+10.246.116.27,,
+62.115.137.84,EU-ARELION-20130924,Arelion Sweden AB
+105.21.216.10,SEACOM-ASSIGNMENTS-CUSTOMERS-KE,"Assignment made to SEACOM Customers point-to-point links in Mombasa, Kenya."
+41.175.222.123,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+62.115.137.252,EU-ARELION-20130924,Arelion Sweden AB
+62.115.133.238,EU-ARELION-20130924,Arelion Sweden AB
+62.115.134.109,EU-ARELION-20130924,Arelion Sweden AB
+185.1.131.36,DE-CIX-LIS-IXP-IPv4,DE-CIX Lisbon IPv4 Peering LAN
+185.222.11.27,PT-PTSERVIDOR,"Sampling Line, Lda - PTServidor"
+185.32.189.249,PT-PTSERVIDOR,"Sampling Line, Lda - PTServidor"
+69.194.170.78,CTGI-HK,China Telecom Global Limited
+183.91.36.13,CTGL-AP,CHINANET HongKong region network
+183.91.36.26,CTGL-AP,CHINANET HongKong region network
+180.87.66.158,TATA-COMMUNICATIONS-LTD,Tata Communications (CANADA) Ltd.
+180.87.67.160,GSVWTCR1-TATAC,"Customer access /30 /31 BB, XC, CUST"
+195.219.213.129,MERCF1-TATAC,"GB, London"
+195.219.32.222,TATA-C-195-219-32-222-31,"GB, Highbridge"
+195.219.32.178,TATA-C-195-219-32-176-29,"GB, Highbridge"
+195.219.65.8,TATA-R-195-219-65-0-24,"FR, Paris"
+195.219.91.3,TATA-C-195-219-91-0-24,"GB, London"
+195.22.9.5,ESOTERICA,Claranet Portugal
+195.22.9.189,ESOTERICA,Claranet Portugal
+80.172.209.96,Claranet-BACKBONE-ISPSERVICES-1,Claranet's Backbone Services
+80.172.218.14,Claranet,Claranet's WAN VPN:ng
+102.217.159.78,Wavex_Internet_Service_Provider_LTD,Wavex_Internet_Service_Provider_LTD
+193.163.151.209,PT-EDGOO-20210113,
+193.109.188.7,PT-EDGOO,
+155.232.216.7,UNINET-ZA,UNINET
+212.61.142.45,CLARANET-6538,Claranet Benelux B.V.
+212.6.201.192,DE-CLARANET-980428,
+212.6.200.250,EVOSYS-BACKBONE-INTERFACES-NET,Claranet Deutschland GmbH
+212.6.201.195,DE-CLARANET-980428,
+80.67.106.159,CLARANET-ES-NETS,Claranet Spain Network
+213.253.63.213,CLARANET-NETS-UKCORE3,Claranet PT Infrastructure
+213.253.63.223,CLARANET-NETS-UKCORE3,Claranet PT Infrastructure
+195.22.9.7,ESOTERICA,Claranet Portugal
+5.11.10.96,Liquid-London,Liquid Core London
+195.66.224.76,LINX-PEER-LON1,London Internet Exchange (LINX)
+64.125.28.194,,
+64.125.26.253,,
+64.125.20.113,,
+64.125.30.214,,
+213.161.78.70,Net-Edgoo-Networks-Unipessoal-LDA,IDIA/386943/007/ZYO
+5.57.80.201,LONAP-PEERING,
+64.125.24.68,,
+41.78.188.195,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+80.81.194.26,DE-CIX-FRA-IXP,DE-CIX Frankfurt IPv4 Peering LAN
+64.125.30.254,,
+64.125.18.106,,
+193.109.190.178,PT-EDGOO,
+193.109.190.48,PT-EDGOO,
+63.218.230.57,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+63.218.231.14,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+129.250.4.138,,
+83.231.247.143,NTTE-ES-INFRA,NTTE ES madrid facility
+63.218.230.66,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+193.239.119.37,NL-ix,
+79.127.192.129,CDN77-int,
+169.150.195.105,CDN77-P2P,
+41.175.222.109,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+10.118.30.74,IANA-BLK,The whole IPv4 address space
+80.81.196.28,DE-CIX-FRA-IXP,DE-CIX Frankfurt IPv4 Peering LAN
+193.109.190.114,PT-EDGOO,
+102.176.238.195,EdgeconnectInternal,EdgeconnectInternal
+102.176.238.162,EdgeconnectInternal,EdgeconnectInternal
+185.1.160.26,Frys-IX-PEERINGLAN-IPV4,Frys-IX Peering LAN - check http://www.frys-ix.net
+100.69.0.47,IANA-BLK,The whole IPv4 address space
+154.0.0.201,CISP-Internal1,CISP Internal
+41.78.188.48,WOLCOMM-CR,Workonline Network Core
+168.209.129.138,NEDNET2,Dimension Data
+168.209.90.37,NEDNET2,Dimension Data
+168.209.2.18,NEDNET2,Dimension Data
+193.136.250.75,PTSERVIDOR-AT-GIGAPIX-1,PTServidor
+195.219.16.204,BARClays,"GB, London"
+195.219.213.138,MERCF1-TATAC,"GB, London"
+10.255.213.185,IANA-BLK,The whole IPv4 address space
+41.175.222.89,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+193.109.190.74,PT-EDGOO,
+195.8.68.120,CLARANET-NETS-UKCORE1,Claranet UK Network infrastructure Assignment
+213.253.63.246,CLARANET-NETS-UKCORE3,Claranet PT Infrastructure
+213.253.63.221,CLARANET-NETS-UKCORE3,Claranet PT Infrastructure
+41.181.189.0,MTNBS-CUST-41-181-176-0-20,MTN Business SA Customer
+80.249.210.65,NL-AMSIX-PEERINGLAN1,
+192.12.54.185,IP-EEND-192-12-54,IP-EEND-192-12-54
+145.220.0.55,NETSURF-NET,
+195.66.225.146,LINX-PEER-LON1,London Internet Exchange (LINX)
+109.200.218.228,i3dnet-linknets-global-k135850,Infra Vlans k135850
+109.200.218.73,i3dnet-linknets-global-k135850,Infra Vlans k135850
+5.200.30.91,NL-I3DNET-20120829,
+204.2.64.9,,
+63.223.51.62,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+63.218.65.138,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+10.118.30.78,IANA-BLK,The whole IPv4 address space
+80.81.194.107,DE-CIX-FRA-IXP,DE-CIX Frankfurt IPv4 Peering LAN
+109.200.218.76,i3dnet-linknets-global-k135850,Infra Vlans k135850
+41.181.190.184,MTNBS-CUST-41-181-176-0-20,MTN Business SA Customer
+41.181.244.241,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+41.175.222.144,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+5.11.14.134,LIQUID-VSAT,Liquid Telecom VSAT Network
+193.239.119.114,NL-ix,
+155.232.1.51,UNINET-ZA,UNINET
+155.232.220.5,UNINET-ZA,UNINET
+145.145.177.145,SURFNET8,SURFnet8 Network
+145.145.191.211,SURFNET8,SURFnet8 Network
+145.145.166.101,SURFNET8,SURFnet8 Network
+41.84.151.62,SOHO-POOL,SOHO-POOL
+5.11.13.174,LIQUIDTELECOM,
+41.175.222.110,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.182,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+5.11.12.113,LIQUID-VSAT-ZW,Liquid Telecom VSAT ZW
+154.66.247.158,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.146,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.71,WIOCC-v4-I,Lo &amp; p2p addresses
+109.200.218.152,i3dnet-linknets-global-k135850,Infra Vlans k135850
+109.200.218.85,i3dnet-linknets-global-k135850,Infra Vlans k135850
+168.209.6.18,NEDNET2,Dimension Data
+168.209.135.136,NEDNET2,Dimension Data
+105.25.160.190,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.163.78,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+41.175.242.4,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+185.1.160.169,Frys-IX-PEERINGLAN-IPV4,Frys-IX Peering LAN - check http://www.frys-ix.net
+154.66.247.166,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.83,WIOCC-v4-I,Lo &amp; p2p addresses
+129.250.3.56,,
+129.250.3.249,,
+129.250.5.150,,
+129.250.6.13,,
+199.245.16.90,,
+185.1.192.213,DE-CIX-MAD-IXP-IPV4,
+109.200.218.252,i3dnet-linknets-global-k135850,Infra Vlans k135850
+109.200.218.162,i3dnet-linknets-global-k135850,Infra Vlans k135850
+196.26.0.65,ISNET-03,Dimension Data
+168.209.1.200,NEDNET2,Dimension Data
+168.209.129.136,NEDNET2,Dimension Data
+10.118.24.46,IANA-BLK,The whole IPv4 address space
+10.119.20.153,IANA-BLK,The whole IPv4 address space
+10.229.0.106,IANA-BLK,The whole IPv4 address space
+10.229.0.146,IANA-BLK,The whole IPv4 address space
+10.246.114.4,IANA-BLK,The whole IPv4 address space
+10.246.114.41,IANA-BLK,The whole IPv4 address space
+10.246.115.112,IANA-BLK,The whole IPv4 address space
+10.246.115.114,IANA-BLK,The whole IPv4 address space
+10.246.115.62,IANA-BLK,The whole IPv4 address space
+10.246.116.10,IANA-BLK,The whole IPv4 address space
+10.254.36.138,IANA-BLK,The whole IPv4 address space
+10.254.36.142,IANA-BLK,The whole IPv4 address space
+10.254.36.170,IANA-BLK,The whole IPv4 address space
+10.254.36.186,IANA-BLK,The whole IPv4 address space
+10.254.36.190,IANA-BLK,The whole IPv4 address space
+10.255.49.54,IANA-BLK,The whole IPv4 address space
+10.50.153.130,IANA-BLK,The whole IPv4 address space
+10.50.153.134,IANA-BLK,The whole IPv4 address space
+100.64.192.1,IANA-BLK,The whole IPv4 address space
+100.64.192.159,IANA-BLK,The whole IPv4 address space
+100.64.192.205,IANA-BLK,The whole IPv4 address space
+100.64.192.25,IANA-BLK,The whole IPv4 address space
+100.64.192.54,IANA-BLK,The whole IPv4 address space
+100.64.193.116,IANA-BLK,The whole IPv4 address space
+100.64.193.22,IANA-BLK,The whole IPv4 address space
+100.64.193.49,IANA-BLK,The whole IPv4 address space
+100.64.193.54,IANA-BLK,The whole IPv4 address space
+100.64.194.26,IANA-BLK,The whole IPv4 address space
+100.66.0.139,IANA-BLK,The whole IPv4 address space
+100.66.1.177,IANA-BLK,The whole IPv4 address space
+100.99.0.0,IANA-BLK,The whole IPv4 address space
+100.99.0.20,IANA-BLK,The whole IPv4 address space
+100.99.0.212,IANA-BLK,The whole IPv4 address space
+100.99.0.215,IANA-BLK,The whole IPv4 address space
+100.99.0.216,IANA-BLK,The whole IPv4 address space
+100.99.0.227,IANA-BLK,The whole IPv4 address space
+100.99.0.228,IANA-BLK,The whole IPv4 address space
+100.99.0.230,IANA-BLK,The whole IPv4 address space
+100.99.0.87,IANA-BLK,The whole IPv4 address space
+100.99.1.110,IANA-BLK,The whole IPv4 address space
+100.99.3.1,IANA-BLK,The whole IPv4 address space
+102.130.68.139,ANGOLA-CABLES,Angola Cables
+102.130.69.1,RESVD_CUSTOMER_NETWORK_5,RESVD_CUSTOMER_NETWORK_5
+102.130.70.214,RESVD_CUSTOMER_NETWORK_6,RESVD_CUSTOMER_NETWORK_6
+102.134.22.242,WIOCC-KENYA,WIOCC-KENYA-102.134.22.0
+102.176.238.175,EdgeconnectInternal,EdgeconnectInternal
+102.176.238.46,EdgeconnectInternal,EdgeconnectInternal
+102.205.219.13,GridNetworks,GridNetworks
+102.206.164.233,Wofbit-Networks,Wofbit Networks
+102.212.60.5,lnx-cpt-core-network,LNX Cape Town core network ranges
+102.217.157.50,Wavex_Internet_Service_Provider_LTD,Wavex_Internet_Service_Provider_LTD
+102.89.17.205,MTNN-OJOTA-REGION-PREFIXES,MTNN-OJOTA-REGION-PREFIXES
+105.16.13.137,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.15.206,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.16.2,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.17.1,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.18.1,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.19.1,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.19.2,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.32.251,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.32.253,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.32.8,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.33.253,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.33.8,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.8.198,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.8.254,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.16.9.22,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.177.13.7,MTN-DOT-NET,MTN-DOT-NET
+105.177.9.72,MTN-DOT-NET,MTN-DOT-NET
+105.233.31.38,Cybersmart_Networks,Cybersmart Lightspeed loopbacks and networks
+105.25.162.170,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.162.62,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.162.66,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.162.70,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.162.78,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.162.82,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+105.25.163.17,SEACOM-ASSIGNMENTS-NETWORK,Assignment made to SEACOM Infrastructure.
+109.200.218.163,i3dnet-linknets-global-k135850,Infra Vlans k135850
+109.200.218.188,i3dnet-linknets-global-k135850,Infra Vlans k135850
+109.200.218.207,i3dnet-linknets-global-k135850,Infra Vlans k135850
+109.200.218.21,i3dnet-linknets-global-k135850,Infra Vlans k135850
+109.200.218.84,i3dnet-linknets-global-k135850,Infra Vlans k135850
+116.119.119.62,BHARTITELESONIC,BHARTI TELESONIC INFRASTRUCTURE
+116.51.17.138,NTT-GIN,NTT-GIN
+116.51.26.82,NTT-GIN,NTT-GIN
+116.51.27.26,NTT-GIN,NTT-GIN
+125.18.88.1,BTNL-MUM-DSL,Bharti Infotel Ltd. (BB&amp;TS) Mumbai
+125.18.88.2,BTNL-MUM-DSL,Bharti Infotel Ltd. (BB&amp;TS) Mumbai
+128.241.10.137,,
+129.250.2.177,,
+129.250.2.23,,
+129.250.2.242,,
+129.250.2.37,,
+129.250.2.66,,
+129.250.200.113,,
+129.250.3.120,,
+129.250.3.141,,
+129.250.3.191,,
+129.250.3.192,,
+129.250.3.214,,
+129.250.3.30,,
+129.250.3.39,,
+129.250.3.61,,
+129.250.3.76,,
+129.250.3.77,,
+129.250.4.133,,
+129.250.4.141,,
+129.250.4.174,,
+129.250.4.182,,
+129.250.4.188,,
+129.250.4.246,,
+129.250.4.43,,
+129.250.5.156,,
+129.250.5.2,,
+129.250.5.244,,
+129.250.5.32,,
+129.250.5.44,,
+129.250.5.57,,
+129.250.6.14,,
+129.250.6.2,,
+129.250.6.5,,
+129.250.6.51,,
+129.250.6.63,,
+129.250.6.65,,
+129.250.6.71,,
+129.250.6.74,,
+129.250.6.99,,
+129.250.7.11,,
+129.250.7.17,,
+129.250.7.21,,
+129.250.7.8,,
+129.250.8.46,,
+129.250.9.85,,
+130.117.15.34,,
+141.136.110.242,NACNET-EU,Tinet International Network
+141.136.111.174,NACNET-EU,Tinet International Network
+149.3.183.67,IT-SEABONE-20110722,
+149.38.12.49,,
+154.14.158.10,GTT-EU,GTT
+154.14.35.165,GTT-EU,GTT
+154.14.38.21,GTT-EU,GTT
+154.14.40.57,GTT-EU,GTT
+154.14.66.146,GTT-EU,GTT
+154.54.58.58,,
+154.54.61.181,,
+154.54.62.122,,
+154.54.62.141,,
+154.54.72.194,,
+154.54.72.46,,
+154.54.76.22,,
+154.54.76.30,,
+154.54.93.42,,
+154.66.247.123,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.130,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.131,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.133,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.143,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.161,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.176,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.198,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.208,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.215,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.220,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.236,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.81,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.82,WIOCC-v4-I,Lo &amp; p2p addresses
+154.66.247.92,WIOCC-v4-I,Lo &amp; p2p addresses
+154.71.24.122,Airbox-Service-2,Airbox Service FTTA
+154.71.24.246,Airbox-Service-2,Airbox Service FTTA
+155.232.1.148,UNINET-ZA,UNINET
+155.232.1.96,UNINET-ZA,UNINET
+155.232.128.76,UNINET-ZA,UNINET
+155.232.216.5,UNINET-ZA,UNINET
+156.154.78.254,,
+156.154.79.254,,
+168.209.1.166,NEDNET2,Dimension Data
+168.209.129.144,NEDNET2,Dimension Data
+168.209.132.133,NEDNET2,Dimension Data
+168.209.132.137,NEDNET2,Dimension Data
+168.209.132.138,NEDNET2,Dimension Data
+168.209.133.132,NEDNET2,Dimension Data
+168.209.133.134,NEDNET2,Dimension Data
+168.209.133.136,NEDNET2,Dimension Data
+168.209.135.131,NEDNET2,Dimension Data
+168.209.135.146,NEDNET2,Dimension Data
+168.209.136.136,NEDNET2,Dimension Data
+168.209.137.132,NEDNET2,Dimension Data
+168.209.139.131,NEDNET2,Dimension Data
+168.209.2.200,NEDNET2,Dimension Data
+168.209.90.109,NEDNET2,Dimension Data
+168.209.90.16,NEDNET2,Dimension Data
+168.209.90.20,NEDNET2,Dimension Data
+168.209.90.44,NEDNET2,Dimension Data
+168.209.90.67,NEDNET2,Dimension Data
+168.209.90.72,NEDNET2,Dimension Data
+168.209.90.74,NEDNET2,Dimension Data
+168.209.90.87,NEDNET2,Dimension Data
+168.209.90.91,NEDNET2,Dimension Data
+168.209.90.99,NEDNET2,Dimension Data
+170.238.233.5,,
+170.238.234.85,,
+170.39.8.31,,
+171.75.10.191,UK-LVLT-19940225,
+171.75.8.171,UK-LVLT-19940225,
+171.75.8.229,UK-LVLT-19940225,
+171.75.8.243,UK-LVLT-19940225,
+177.190.108.213,,
+177.190.108.29,,
+177.190.108.42,,
+180.87.149.2,TATA-COMMUNICATIONS-LTD,Tata Communications (CANADA) Ltd.
+180.87.149.4,TATA-COMMUNICATIONS-LTD,Tata Communications (CANADA) Ltd.
+180.87.149.6,TATA-COMMUNICATIONS-LTD,Tata Communications (CANADA) Ltd.
+180.87.180.153,JAP-TV2-TATAC,Customers access -30 and BB internal use
+184.104.188.209,,
+184.104.188.210,,
+184.104.189.30,,
+184.104.189.50,,
+184.104.192.52,,
+184.104.192.55,,
+184.104.193.174,,
+184.104.193.2,,
+184.104.193.4,,
+184.104.195.151,,
+184.104.199.69,,
+184.104.205.252,,
+184.105.222.166,,
+184.105.222.69,,
+184.105.64.202,,
+185.1.131.41,DE-CIX-LIS-IXP-IPv4,DE-CIX Lisbon IPv4 Peering LAN
+185.1.15.54,EMIX-EMIRNET,EMIX Internet Exchange Point
+185.1.160.171,Frys-IX-PEERINGLAN-IPV4,Frys-IX Peering LAN - check http://www.frys-ix.net
+185.1.192.20,DE-CIX-MAD-IXP-IPV4,
+185.1.222.228,Speed-IX,
+185.1.226.181,BG-NETIX-20211124,
+185.1.240.86,ERA-IX-AMSTERDAM,
+185.1.8.104,UAEIX-IXP-IPv4,UAE-IX IPv4 Peering LAN
+185.1.8.134,UAEIX-IXP-IPv4,UAE-IX IPv4 Peering LAN
+185.1.8.17,UAEIX-IXP-IPv4,UAE-IX IPv4 Peering LAN
+185.1.8.65,UAEIX-IXP-IPv4,UAE-IX IPv4 Peering LAN
+185.148.115.247,Angola_Cables_Brazil,
+185.179.202.1,i3Dnet-aedxb1-k135850-infra,
+185.34.2.114,US-NETACTUATE-20130827,
+185.34.2.223,US-NETACTUATE-20130827,
+188.172.255.32,ANX-NET-188172255025,powered by ANX
+190.103.185.186,,
+190.98.141.49,,
+193.109.190.112,PT-EDGOO,
+193.251.133.237,OPENTRANSIT-BACKBONE,Orange - OINIS
+193.251.133.64,OPENTRANSIT-BACKBONE,Orange - OINIS
+193.251.141.13,OPENTRANSIT-BACKBONE,Orange - OINIS
+193.251.141.214,OPENTRANSIT-BACKBONE,Orange - OINIS
+193.251.152.55,OPENTRANSIT-BACKBONE,Orange - OINIS
+193.251.241.157,OPENTRANSIT-BACKBONE,Orange - OINIS
+193.251.241.222,OPENTRANSIT-BACKBONE,Orange - OINIS
+193.251.249.252,OPENTRANSIT-BACKBONE,Orange - OINIS
+194.170.186.105,FALOIL-EMIRNET,FAL OIL COMPANY LTD.
+194.170.186.109,FALOIL-EMIRNET,FAL OIL COMPANY LTD.
+194.170.186.111,FALOIL-EMIRNET,FAL OIL COMPANY LTD.
+194.170.186.129,FALOIL-EMIRNET,FAL OIL COMPANY LTD.
+194.170.186.8,FALOIL-EMIRNET,FAL OIL COMPANY LTD.
+194.170.186.89,FALOIL-EMIRNET,FAL OIL COMPANY LTD.
+194.170.186.93,FALOIL-EMIRNET,FAL OIL COMPANY LTD.
+195.2.29.177,CW-CWINTERN-NET,Cable &amp; Wireless
+195.219.16.136,BARClays,"GB, London"
+195.219.175.66,LEGEND-TATAC,"FR, Marseille"
+195.219.185.30,PV9-VSNL,Customers access -30 and BB internal use
+195.219.214.18,PV9-CORE2-TATAC,Customers access /126 and BB internal use
+195.219.214.37,PV9-CORE2-TATAC,Customers access /126 and BB internal use
+195.219.214.49,PV9-CORE2-TATAC,Customers access /126 and BB internal use
+195.219.35.91,TATA-R-195-219-35-90-31,"GB, Highbridge"
+195.219.65.12,TATA-R-195-219-65-0-24,"FR, Paris"
+195.22.209.72,SEA-BONE,SEA-BONE Internal Network London POP
+195.229.11.134,AE-EMIRNET-971125,
+195.229.11.204,AE-EMIRNET-971125,
+195.229.2.122,AE-EMIRNET-971125,
+195.229.27.54,AE-EMIRNET-971125,
+195.229.29.82,AE-EMIRNET-971125,
+195.229.3.178,AE-EMIRNET-971125,
+195.229.3.40,AE-EMIRNET-971125,
+195.229.3.42,AE-EMIRNET-971125,
+195.229.3.44,AE-EMIRNET-971125,
+195.229.31.212,AE-EMIRNET-971125,
+195.66.224.159,LINX-PEER-LON1,London Internet Exchange (LINX)
+195.66.225.104,LINX-PEER-LON1,London Internet Exchange (LINX)
+195.66.225.161,LINX-PEER-LON1,London Internet Exchange (LINX)
+195.66.237.104,LINX-PEER-LON2,London Internet Exchange (LINX)
+196.10.141.126,NAPAFRICA-EXP,NAPAFRICA
+196.10.54.30,ISPA_SA,ISPA SA
+196.14.20.201,NET-ISNET-01,Dimension Data
+196.216.148.94,IXPN-IP,Internet Exchange of Nigeria Ltd
+196.223.21.89,KIXP-NBO-peering,Telecommunication Sevice  Providers Association of Kenya - TESPOK
+196.223.22.10,ISPA_SA_2,ISPA SA
+196.223.22.108,ISPA_SA_2,ISPA SA
+196.223.22.13,ISPA_SA_2,ISPA SA
+196.223.30.10,DINX,ISPA SA
+196.26.0.200,ISNET-03,Dimension Data
+196.60.70.126,NAPAfrica-CT1-v4,NAPAfrica
+196.60.71.67,NAPAfrica-CT1-v4,NAPAfrica
+196.60.8.126,NAPAFRICA-JB,NAPAFRICA Johannesburg
+196.60.8.152,NAPAFRICA-JB,NAPAFRICA Johannesburg
+196.60.96.10,JINX-Peering,JINX Peering
+196.60.96.13,JINX-Peering,JINX Peering
+197.103.42.43,TIS-20101130,Dimension Data
+197.155.0.33,Vanilla,Vanilla customers
+197.155.0.53,Vanilla,Vanilla customers
+197.155.88.81,Metro,Metro P2P
+197.155.94.247,LIQUID-OPS-EA-BBONE,East Africa Backbone P2P / Loopbacks
+197.155.94.47,LIQUID-OPS-EA-BBONE,East Africa Backbone P2P / Loopbacks
+197.155.94.8,LIQUID-OPS-EA-BBONE,East Africa Backbone P2P / Loopbacks
+197.155.94.82,LIQUID-OPS-EA-BBONE,East Africa Backbone P2P / Loopbacks
+197.155.94.89,LIQUID-OPS-EA-BBONE,East Africa Backbone P2P / Loopbacks
+197.157.77.178,A0-AGGR-LINKS,Area-0-Aggregation-Layer-Links
+205.177.136.225,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+206.126.237.210,,
+206.82.105.56,,
+207.45.219.136,,
+207.45.219.2,,
+208.116.131.237,,
+208.116.240.149,,
+209.120.222.193,,
+212.119.4.210,NTTEUROPE-IPENG-NTTE,NTTE LON2
+212.133.112.110,Colt_Technology_Services,FRANCE-CUSTOMER-LINKS
+212.133.115.86,Colt_Technology_Services,UK-CUSTOMER-LINKS
+212.133.39.169,Colt_Technology_Services,UK-CUSTOMER-LINKS
+212.133.44.37,Colt_Technology_Services,UK-CUSTOMER-LINKS
+212.187.143.61,LONDON-CUSTOMER-SERIAL-LINKS5,Level3 Communications International
+212.187.173.61,DOCKLANDS-CUSTOMER-SERIAL-LINKS,Level3 Communications International
+212.221.79.149,GTT-EU,GTT
+212.222.126.65,GTT-EU,GTT
+212.222.148.198,GTT-EU,GTT
+212.222.90.209,GTT-EU,GTT
+213.140.33.25,TDATANET,Telefonica International Wholesale Network
+213.144.170.115,SEA-BONE,Telecom Italia Sparkle Voice Services
+213.144.170.29,SEA-BONE,Telecom Italia Sparkle Voice Services
+213.144.176.141,SEA-BONE,TI Sparkle Seabone Marseille POP
+213.144.184.137,FUTURE-B,"Future-B Telecommunications, Crete"
+213.144.184.153,FUTURE-B,"Future-B Telecommunications, Crete"
+213.144.184.154,FUTURE-B,"Future-B Telecommunications, Crete"
+213.200.127.42,GTT-EU,GTT
+213.200.127.54,GTT-EU,GTT
+213.242.116.194,MARSEILLE-BAR-CUSTOMER-LINKS,Level (3) Communications
+213.39.14.41,DE-GTT-INTERFACES-NETS,Customer P2P interface addresses in DE
+213.39.26.149,GTT-GTT,GTT
+216.184.113.93,,
+216.6.87.9,,
+216.66.89.214,,
+217.163.113.146,UK-CUSTOMER-LINKS,
+217.170.0.251,NL-OPEN-PEERING,Open Peering
+223.118.18.169,CMI-INT-AS-AP,China Mobile International Limited
+223.118.21.138,CMI-INT-AS-AP,China Mobile International Limited
+223.118.21.237,CMI-INT-AS-AP,China Mobile International Limited
+223.118.3.253,CMI-INT-AS-AP,China Mobile International Limited
+223.118.4.9,CMI-INT-AS-AP,China Mobile International Limited
+27.111.228.17,EQUINIX-AP,Equinix Singapore
+27.111.228.92,EQUINIX-AP,Equinix Singapore
+37.252.245.94,ANX-NET-372522459230,powered by ANX
+37.49.232.70,FRANCEIX-MARSEILLE-PEERING,FranceIX Marseille Peering LAN
+37.49.236.178,FRANCEIX-PARIS-PEERING,FranceIX Paris Peering LAN
+37.49.236.9,FRANCEIX-PARIS-PEERING,FranceIX Paris Peering LAN
+4.68.110.41,,
+4.68.111.209,,
+4.68.63.217,,
+4.68.72.202,,
+41.173.241.168,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.115,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.142,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.156,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.157,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.158,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.178,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.189,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.190,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.210,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.220,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.230,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.239,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.222.244,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.223.147,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.223.183,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.175.247.124,Liquid-Telecommunications,Liquid Telecommunications Operations Limited
+41.181.105.130,MTNBS-CUST-41-181-104-0-22,MTN Business SA Customer
+41.181.105.162,MTNBS-CUST-41-181-104-0-22,MTN Business SA Customer
+41.181.190.132,MTNBS-CUST-41-181-176-0-20,MTN Business SA Customer
+41.181.190.197,MTNBS-CUST-41-181-176-0-20,MTN Business SA Customer
+41.181.190.198,MTNBS-CUST-41-181-176-0-20,MTN Business SA Customer
+41.181.244.118,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+41.181.244.163,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+41.181.244.166,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+41.181.244.169,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+41.181.244.179,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+41.181.244.232,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+41.181.244.234,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+41.181.245.143,MTNBS-CUST-41-181-244-0-22,MTN Business SA Customer
+41.216.206.133,rain,rain
+41.216.207.67,rain,rain
+41.220.224.98,LKE,LKE
+41.220.79.185,VCL1-20060410,MTN Nigeria
+41.220.79.190,VCL1-20060410,MTN Nigeria
+41.60.138.79,RTA1-20100513,Real Time Technologies Alliance - Africa
+41.60.139.43,RTA1-20100513,Real Time Technologies Alliance - Africa
+41.60.199.155,RTA1-20100513,Real Time Technologies Alliance - Africa
+41.60.199.91,RTA1-20100513,Real Time Technologies Alliance - Africa
+41.78.188.13,WOLCOMM-CR,Workonline Network Core
+41.78.188.132,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.136,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.148,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.151,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.153,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.156,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.157,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.17,WOLCOMM-CR,Workonline Network Core
+41.78.188.171,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.183,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.185,WOLCOMM-PPP-ENDPOINTS,CUSTOMER-ENDPOINTS
+41.78.188.206,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+41.78.188.214,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+41.78.188.228,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+41.78.188.23,WOLCOMM-CR,Workonline Network Core
+41.78.188.232,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+41.78.188.241,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+41.78.188.242,WOLCOMM-AC-CPT-METRO,Workonline AC-CPT-METRO
+41.78.188.40,WOLCOMM-CR,Workonline Network Core
+41.78.188.45,WOLCOMM-CR,Workonline Network Core
+41.78.188.5,WOLCOMM-CR,Workonline Network Core
+41.78.188.57,WOLCOMM-CR,Workonline Network Core
+41.78.188.7,WOLCOMM-CR,Workonline Network Core
+41.84.151.11,SOHO-POOL,SOHO-POOL
+41.84.151.24,SOHO-POOL,SOHO-POOL
+45.148.64.254,DIRECTCURSUS-45-148-64-254,Direct Cursus enterprise network
+46.33.84.21,NACNET-EU,Tinet International Network
+5.11.10.216,Liquid-London,Liquid Core London
+5.11.12.164,LIQUID-VSAT-ZW,Liquid Telecom VSAT ZW
+5.11.12.36,LIQUID-VSAT-ZW,Liquid Telecom VSAT ZW
+5.11.13.173,LIQUIDTELECOM,
+5.11.13.81,LIQUIDTELECOM,
+5.11.14.132,LIQUID-VSAT,Liquid Telecom VSAT Network
+5.11.14.133,LIQUID-VSAT,Liquid Telecom VSAT Network
+5.11.9.14,UK-ESS-20120502,
+5.154.154.154,CTE-NET,China Telecom (Europe) Ltd.
+5.195.70.161,AE-EMIRNET-20120822,
+5.57.80.128,LONAP-PEERING,
+5.57.81.25,LONAP-PEERING,
+62.115.122.138,EU-ARELION-20140617,Arelion Sweden AB
+62.115.122.180,EU-ARELION-20140617,Arelion Sweden AB
+62.115.124.118,EU-ARELION-20140617,Arelion Sweden AB
+62.115.124.56,EU-ARELION-20140617,Arelion Sweden AB
+62.115.125.167,EU-ARELION-20140617,Arelion Sweden AB
+62.115.125.171,EU-ARELION-20140617,Arelion Sweden AB
+62.115.126.36,EU-ARELION-20140617,Arelion Sweden AB
+62.115.133.239,EU-ARELION-20130924,Arelion Sweden AB
+62.115.136.120,EU-ARELION-20130924,Arelion Sweden AB
+62.115.136.145,EU-ARELION-20130924,Arelion Sweden AB
+62.115.136.181,EU-ARELION-20130924,Arelion Sweden AB
+62.115.137.235,EU-ARELION-20130924,Arelion Sweden AB
+62.115.137.253,EU-ARELION-20130924,Arelion Sweden AB
+62.115.149.248,EU-ARELION-20150914,Arelion Sweden AB
+62.115.152.102,EU-ARELION-20150914,Arelion Sweden AB
+62.115.180.237,EU-ARELION-20170914,Arelion Sweden AB
+62.115.187.84,EU-ARELION-20170914,Arelion Sweden AB
+62.115.190.4,EU-ARELION-20170914,Arelion Sweden AB
+62.115.201.57,SE-TWELVE99-20010809,
+62.216.148.26,PTCL-TRG-7170,FLAG Telecom Ltd
+63.218.12.34,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+63.218.80.158,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+63.220.194.71,PCCWG-INTERNAL,
+63.220.198.249,PCCWG-INTERNAL,
+63.220.201.166,PCCWG-INTERNAL,
+63.220.68.141,PCCWG-INTERNAL,
+63.222.248.5,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+63.223.13.114,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+63.223.23.62,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+63.223.23.98,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+63.223.51.58,PCCWG-APAC-AS-AP,PCCW Global (HK) Limited
+64.125.24.140,,
+64.125.25.158,,
+64.125.29.128,,
+64.125.31.104,,
+64.86.143.119,,
+64.86.252.33,,
+69.194.166.178,CTGI-HK,China Telecom Global Limited
+69.194.169.2,CTGI-HK,China Telecom Global Limited
+69.194.170.41,CTGI-HK,China Telecom Global Limited
+69.194.170.62,CTGI-HK,China Telecom Global Limited
+69.194.170.90,CTGI-HK,China Telecom Global Limited
+77.246.59.81,LIQUID-BW,Liquid Telecom Botswana
+77.67.80.189,GTT-EU,GTT
+77.67.98.53,GTT-EU,GTT
+79.127.192.210,CDN77-int,
+79.127.193.135,CDN77-P2P,
+79.140.90.24,SEA-BONE,TI Sparkle Seabone Bratislava (SK) POP
+80.231.76.127,LONDON-LDN-TATAC,Customers access -30 and BB internal use
+80.249.208.122,NL-AMSIX-PEERINGLAN1,
+80.249.208.162,NL-AMSIX-PEERINGLAN1,
+80.249.209.14,NL-AMSIX-PEERINGLAN1,
+80.249.209.89,NL-AMSIX-PEERINGLAN1,
+80.249.210.125,NL-AMSIX-PEERINGLAN1,
+80.81.193.10,DE-CIX-FRA-IXP,DE-CIX Frankfurt IPv4 Peering LAN
+80.81.194.198,DE-CIX-FRA-IXP,DE-CIX Frankfurt IPv4 Peering LAN
+80.84.16.46,BICS,Belgacom International Carrier Services
+81.10.87.211,All-16,TE Data
+81.19.101.30,VERIO-ES,Verio ES madrid facility
+81.25.197.182,VERIO-FR,Verio FR paris facility
+81.52.179.175,OPENTRANSIT-BACKBONE,Orange - OINIS
+82.150.153.201,NL-OPEN-PEERING,Open Peering
+84.16.15.69,ES-TDATACORP-20040625,PROVIDER Local Registry
+85.95.26.166,UK-FLAG-20050107,
+85.95.26.222,UK-FLAG-20050107,
+85.95.27.25,UK-FLAG-20050107,
+87.245.234.46,UK-RETN-20050824,
+89.149.130.234,NACNET-EU,Tinet International Network
+89.149.140.233,GTT-EU,GTT
+89.149.187.205,NACNET-EU,Tinet Spa
+94.142.118.184,TDATANET,Telefonica International Wholesale Network TIWS Infrastructure
+94.142.98.153,ES-TDATACORP-20081219,
+94.203.76.219,IC-PKG3-POP2-NET,IC-POP
+94.205.255.250,TECOMSiteC-Mosawi-NET,Emirates Integrated Telecommunications Company PJSC (EITC-DU)
+94.207.34.34,DATAMENA-NET-1,DataMENA IP transit platform
+94.207.42.34,DATAMENA-NET-1,DataMENA IP transit platform
+94.207.43.2,DATAMENA-NET-1,DataMENA IP transit platform

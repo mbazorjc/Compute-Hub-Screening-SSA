@@ -1,0 +1,274 @@
+day,city,gw,n_evidenced,nu_opt,nu_con
+2026-12-10,Abuja,AE_Dubai_AS15802,1,1,1
+2026-12-10,Abuja,AE_Dubai_AS42473,1,1,1
+2026-12-10,Abuja,PT_Lisbon,1,1,1
+2026-12-10,Accra,AE_Dubai,2,1,1
+2026-12-10,Accra,AE_Dubai_AS15802,2,2,2
+2026-12-10,Accra,AE_Dubai_AS215024,1,1,1
+2026-12-10,Accra,AE_Dubai_AS42473,2,1,1
+2026-12-10,Accra,AE_Dubai_AS57187,2,1,1
+2026-12-10,Accra,GB_Slough,1,1,1
+2026-12-10,Accra,NL_Amsterdam,2,1,1
+2026-12-10,Accra,PT_Lisbon,2,1,1
+2026-12-10,Arusha,AE_Dubai_AS15802,1,1,1
+2026-12-10,Arusha,AE_Dubai_AS42473,1,1,1
+2026-12-10,Arusha,GB_Slough,1,1,1
+2026-12-10,Arusha,PT_Lisbon,1,1,1
+2026-12-10,Cape Town,AE_Dubai,4,2,2
+2026-12-10,Cape Town,AE_Dubai_AS15802,5,2,2
+2026-12-10,Cape Town,AE_Dubai_AS215024,4,2,2
+2026-12-10,Cape Town,AE_Dubai_AS42473,7,3,3
+2026-12-10,Cape Town,AE_Dubai_AS57187,4,2,2
+2026-12-10,Cape Town,ES_Madrid,1,1,1
+2026-12-10,Cape Town,GB_Slough,4,2,1
+2026-12-10,Cape Town,NL_Amsterdam,5,3,2
+2026-12-10,Cape Town,PT_Lisbon,5,2,1
+2026-12-10,Cape Town,PT_Sines,2,1,1
+2026-12-10,Chuka,GB_Slough,1,1,1
+2026-12-10,Dar es Salaam,AE_Dubai_AS15802,1,1,1
+2026-12-10,Dar es Salaam,GB_Slough,1,1,1
+2026-12-10,Dar es Salaam,PT_Lisbon,1,1,1
+2026-12-10,Durban,AE_Dubai,2,1,1
+2026-12-10,Durban,AE_Dubai_AS15802,3,2,2
+2026-12-10,Durban,AE_Dubai_AS215024,3,1,1
+2026-12-10,Durban,AE_Dubai_AS42473,3,2,2
+2026-12-10,Durban,AE_Dubai_AS57187,2,1,1
+2026-12-10,Durban,GB_Slough,3,1,1
+2026-12-10,Durban,NL_Amsterdam,3,2,1
+2026-12-10,Durban,PT_Lisbon,3,2,2
+2026-12-10,Ebene,AE_Dubai,1,1,1
+2026-12-10,Ebene,FR_Paris,1,1,1
+2026-12-10,Ebene,GB_Slough,1,1,1
+2026-12-10,Ebene,NL_Amsterdam,1,1,1
+2026-12-10,Ebene,PT_Lisbon,1,1,1
+2026-12-10,Gqeberha,AE_Dubai,1,1,1
+2026-12-10,Gqeberha,AE_Dubai_AS15802,1,1,1
+2026-12-10,Gqeberha,AE_Dubai_AS42473,1,1,1
+2026-12-10,Gqeberha,AE_Dubai_AS57187,1,1,1
+2026-12-10,Gqeberha,NL_Amsterdam,1,1,1
+2026-12-10,Gqeberha,PT_Lisbon,1,1,1
+2026-12-10,Johannesburg,AE_Dubai,5,2,2
+2026-12-10,Johannesburg,AE_Dubai_AS15802,5,2,2
+2026-12-10,Johannesburg,AE_Dubai_AS215024,7,2,2
+2026-12-10,Johannesburg,AE_Dubai_AS42473,5,2,2
+2026-12-10,Johannesburg,AE_Dubai_AS57187,4,2,2
+2026-12-10,Johannesburg,GB_Slough,5,2,1
+2026-12-10,Johannesburg,NL_Amsterdam,8,3,2
+2026-12-10,Johannesburg,PT_Lisbon,6,2,1
+2026-12-10,Johannesburg,PT_Sines,4,1,1
+2026-12-10,Kampala,AE_Dubai,1,1,1
+2026-12-10,Kampala,AE_Dubai_AS15802,1,1,1
+2026-12-10,Kampala,AE_Dubai_AS42473,1,1,1
+2026-12-10,Kampala,ES_Madrid,1,1,1
+2026-12-10,Kampala,NL_Amsterdam,1,1,1
+2026-12-10,Kampala,PT_Lisbon,1,1,1
+2026-12-10,Lagos,AE_Dubai,1,1,1
+2026-12-10,Lagos,AE_Dubai_AS15802,2,2,2
+2026-12-10,Lagos,AE_Dubai_AS215024,1,1,1
+2026-12-10,Lagos,AE_Dubai_AS42473,1,1,1
+2026-12-10,Lagos,AE_Dubai_AS57187,1,1,1
+2026-12-10,Lagos,GB_Slough,2,1,1
+2026-12-10,Lagos,NL_Amsterdam,2,2,1
+2026-12-10,Lagos,PT_Lisbon,2,1,1
+2026-12-10,Nairobi,AE_Dubai,2,1,1
+2026-12-10,Nairobi,AE_Dubai_AS15802,3,2,2
+2026-12-10,Nairobi,AE_Dubai_AS215024,2,1,1
+2026-12-10,Nairobi,AE_Dubai_AS42473,3,1,1
+2026-12-10,Nairobi,AE_Dubai_AS57187,1,1,1
+2026-12-10,Nairobi,ES_Madrid,1,1,1
+2026-12-10,Nairobi,GB_Slough,1,1,1
+2026-12-10,Nairobi,NL_Amsterdam,2,1,1
+2026-12-10,Nairobi,PT_Lisbon,3,2,1
+2026-12-10,Pretoria,AE_Dubai,2,1,1
+2026-12-10,Pretoria,AE_Dubai_AS15802,1,1,1
+2026-12-10,Pretoria,AE_Dubai_AS215024,1,1,1
+2026-12-10,Pretoria,AE_Dubai_AS42473,1,1,1
+2026-12-10,Pretoria,AE_Dubai_AS57187,1,1,1
+2026-12-10,Quatre Bornes,AE_Dubai,1,1,1
+2026-12-10,Quatre Bornes,AE_Dubai_AS15802,1,1,1
+2026-12-10,Quatre Bornes,AE_Dubai_AS42473,1,1,1
+2026-12-10,Quatre Bornes,NL_Amsterdam,1,1,1
+2026-12-10,Quatre Bornes,PT_Lisbon,1,1,1
+2026-12-13,Abuja,AE_Dubai_AS15802,1,1,1
+2026-12-13,Abuja,AE_Dubai_AS42473,1,1,1
+2026-12-13,Accra,AE_Dubai,2,1,1
+2026-12-13,Accra,AE_Dubai_AS15802,1,1,1
+2026-12-13,Accra,AE_Dubai_AS215024,1,1,1
+2026-12-13,Accra,AE_Dubai_AS42473,2,1,1
+2026-12-13,Accra,AE_Dubai_AS57187,2,1,1
+2026-12-13,Accra,GB_Slough,1,1,1
+2026-12-13,Accra,NL_Amsterdam,2,1,1
+2026-12-13,Accra,PT_Lisbon,2,1,1
+2026-12-13,Arusha,AE_Dubai_AS15802,1,1,1
+2026-12-13,Arusha,AE_Dubai_AS42473,1,1,1
+2026-12-13,Arusha,GB_Slough,1,1,1
+2026-12-13,Arusha,PT_Lisbon,1,1,1
+2026-12-13,Cape Town,AE_Dubai,1,1,1
+2026-12-13,Cape Town,AE_Dubai_AS15802,5,2,2
+2026-12-13,Cape Town,AE_Dubai_AS215024,3,1,1
+2026-12-13,Cape Town,AE_Dubai_AS42473,5,2,2
+2026-12-13,Cape Town,AE_Dubai_AS57187,1,1,1
+2026-12-13,Cape Town,ES_Madrid,1,1,1
+2026-12-13,Cape Town,GB_Slough,3,1,1
+2026-12-13,Cape Town,NL_Amsterdam,5,3,2
+2026-12-13,Cape Town,PT_Lisbon,5,2,1
+2026-12-13,Cape Town,PT_Sines,2,1,1
+2026-12-13,Chuka,GB_Slough,1,1,1
+2026-12-13,Dar es Salaam,AE_Dubai_AS15802,1,1,1
+2026-12-13,Dar es Salaam,GB_Slough,1,1,1
+2026-12-13,Dar es Salaam,PT_Lisbon,1,1,1
+2026-12-13,Durban,AE_Dubai,2,1,1
+2026-12-13,Durban,AE_Dubai_AS15802,2,1,1
+2026-12-13,Durban,AE_Dubai_AS215024,3,1,1
+2026-12-13,Durban,AE_Dubai_AS42473,3,2,2
+2026-12-13,Durban,AE_Dubai_AS57187,2,1,1
+2026-12-13,Durban,GB_Slough,3,1,1
+2026-12-13,Durban,NL_Amsterdam,3,2,1
+2026-12-13,Durban,PT_Lisbon,3,2,2
+2026-12-13,Gqeberha,AE_Dubai,1,1,1
+2026-12-13,Gqeberha,AE_Dubai_AS15802,1,1,1
+2026-12-13,Gqeberha,AE_Dubai_AS42473,1,1,1
+2026-12-13,Gqeberha,AE_Dubai_AS57187,1,1,1
+2026-12-13,Gqeberha,NL_Amsterdam,1,1,1
+2026-12-13,Gqeberha,PT_Lisbon,1,1,1
+2026-12-13,Johannesburg,AE_Dubai,3,1,1
+2026-12-13,Johannesburg,AE_Dubai_AS15802,2,1,1
+2026-12-13,Johannesburg,AE_Dubai_AS215024,6,2,2
+2026-12-13,Johannesburg,AE_Dubai_AS42473,3,1,1
+2026-12-13,Johannesburg,AE_Dubai_AS57187,2,1,1
+2026-12-13,Johannesburg,GB_Slough,4,1,1
+2026-12-13,Johannesburg,NL_Amsterdam,8,3,2
+2026-12-13,Johannesburg,PT_Lisbon,6,2,1
+2026-12-13,Johannesburg,PT_Sines,4,1,1
+2026-12-13,Kampala,AE_Dubai,1,1,1
+2026-12-13,Kampala,AE_Dubai_AS15802,1,1,1
+2026-12-13,Kampala,AE_Dubai_AS42473,1,1,1
+2026-12-13,Kampala,ES_Madrid,1,1,1
+2026-12-13,Kampala,NL_Amsterdam,1,1,1
+2026-12-13,Kampala,PT_Lisbon,1,1,1
+2026-12-13,Kampala,PT_Sines,1,1,1
+2026-12-13,Lagos,AE_Dubai,1,1,1
+2026-12-13,Lagos,AE_Dubai_AS15802,1,1,1
+2026-12-13,Lagos,AE_Dubai_AS215024,1,1,1
+2026-12-13,Lagos,AE_Dubai_AS42473,1,1,1
+2026-12-13,Lagos,AE_Dubai_AS57187,1,1,1
+2026-12-13,Lagos,GB_Slough,2,1,1
+2026-12-13,Lagos,NL_Amsterdam,2,2,1
+2026-12-13,Lagos,PT_Lisbon,2,1,1
+2026-12-13,Nairobi,AE_Dubai,2,1,1
+2026-12-13,Nairobi,AE_Dubai_AS15802,2,1,1
+2026-12-13,Nairobi,AE_Dubai_AS215024,2,1,1
+2026-12-13,Nairobi,AE_Dubai_AS42473,3,1,1
+2026-12-13,Nairobi,AE_Dubai_AS57187,1,1,1
+2026-12-13,Nairobi,ES_Madrid,1,1,1
+2026-12-13,Nairobi,GB_Slough,2,1,1
+2026-12-13,Nairobi,NL_Amsterdam,2,1,1
+2026-12-13,Nairobi,PT_Lisbon,3,3,2
+2026-12-13,Nairobi,PT_Sines,1,1,1
+2026-12-13,Pretoria,AE_Dubai,1,1,1
+2026-12-13,Pretoria,AE_Dubai_AS15802,1,1,1
+2026-12-13,Pretoria,AE_Dubai_AS42473,1,1,1
+2026-12-13,Quatre Bornes,AE_Dubai,1,1,1
+2026-12-13,Quatre Bornes,AE_Dubai_AS15802,1,1,1
+2026-12-13,Quatre Bornes,AE_Dubai_AS42473,1,1,1
+2026-12-13,Quatre Bornes,AE_Dubai_AS57187,1,1,1
+2026-12-13,Quatre Bornes,NL_Amsterdam,1,1,1
+2026-12-13,Quatre Bornes,PT_Lisbon,1,1,1
+2026-12-16,Abuja,AE_Dubai_AS15802,1,1,1
+2026-12-16,Abuja,AE_Dubai_AS42473,1,1,1
+2026-12-16,Abuja,PT_Lisbon,1,1,1
+2026-12-16,Accra,AE_Dubai,2,1,1
+2026-12-16,Accra,AE_Dubai_AS15802,1,1,1
+2026-12-16,Accra,AE_Dubai_AS215024,1,1,1
+2026-12-16,Accra,AE_Dubai_AS42473,2,1,1
+2026-12-16,Accra,AE_Dubai_AS57187,2,1,1
+2026-12-16,Accra,GB_Slough,1,1,1
+2026-12-16,Accra,NL_Amsterdam,2,1,1
+2026-12-16,Accra,PT_Lisbon,2,1,1
+2026-12-16,Arusha,AE_Dubai_AS15802,1,1,1
+2026-12-16,Arusha,AE_Dubai_AS42473,1,1,1
+2026-12-16,Arusha,GB_Slough,1,1,1
+2026-12-16,Arusha,PT_Lisbon,1,1,1
+2026-12-16,Cape Town,AE_Dubai,1,1,1
+2026-12-16,Cape Town,AE_Dubai_AS15802,5,2,2
+2026-12-16,Cape Town,AE_Dubai_AS215024,3,1,1
+2026-12-16,Cape Town,AE_Dubai_AS42473,5,2,2
+2026-12-16,Cape Town,AE_Dubai_AS57187,1,1,1
+2026-12-16,Cape Town,ES_Madrid,1,1,1
+2026-12-16,Cape Town,GB_Slough,3,1,1
+2026-12-16,Cape Town,NL_Amsterdam,2,2,2
+2026-12-16,Cape Town,PT_Lisbon,5,2,1
+2026-12-16,Cape Town,PT_Sines,2,1,1
+2026-12-16,Chuka,GB_Slough,1,1,1
+2026-12-16,Dar es Salaam,AE_Dubai_AS15802,1,1,1
+2026-12-16,Dar es Salaam,GB_Slough,1,1,1
+2026-12-16,Dar es Salaam,PT_Lisbon,1,1,1
+2026-12-16,Durban,AE_Dubai,2,1,1
+2026-12-16,Durban,AE_Dubai_AS15802,2,1,1
+2026-12-16,Durban,AE_Dubai_AS215024,3,1,1
+2026-12-16,Durban,AE_Dubai_AS42473,3,2,2
+2026-12-16,Durban,AE_Dubai_AS57187,2,1,1
+2026-12-16,Durban,GB_Slough,3,1,1
+2026-12-16,Durban,NL_Amsterdam,2,2,1
+2026-12-16,Durban,PT_Lisbon,2,2,2
+2026-12-16,Ebene,AE_Dubai,1,1,1
+2026-12-16,Ebene,AE_Dubai_AS15802,1,1,1
+2026-12-16,Ebene,AE_Dubai_AS215024,1,1,1
+2026-12-16,Ebene,FR_Paris,1,1,1
+2026-12-16,Ebene,GB_Slough,1,1,1
+2026-12-16,Ebene,NL_Amsterdam,1,1,1
+2026-12-16,Ebene,PT_Lisbon,1,1,1
+2026-12-16,Ebene,PT_Sines,1,1,1
+2026-12-16,Gqeberha,AE_Dubai,1,1,1
+2026-12-16,Gqeberha,AE_Dubai_AS15802,1,1,1
+2026-12-16,Gqeberha,AE_Dubai_AS42473,1,1,1
+2026-12-16,Gqeberha,AE_Dubai_AS57187,1,1,1
+2026-12-16,Gqeberha,NL_Amsterdam,1,1,1
+2026-12-16,Gqeberha,PT_Lisbon,1,1,1
+2026-12-16,Johannesburg,AE_Dubai,3,1,1
+2026-12-16,Johannesburg,AE_Dubai_AS15802,3,2,2
+2026-12-16,Johannesburg,AE_Dubai_AS215024,4,1,1
+2026-12-16,Johannesburg,AE_Dubai_AS42473,3,1,1
+2026-12-16,Johannesburg,AE_Dubai_AS57187,2,1,1
+2026-12-16,Johannesburg,GB_Slough,4,1,1
+2026-12-16,Johannesburg,NL_Amsterdam,5,2,1
+2026-12-16,Johannesburg,PT_Lisbon,6,2,1
+2026-12-16,Johannesburg,PT_Sines,4,1,1
+2026-12-16,Kampala,AE_Dubai,1,1,1
+2026-12-16,Kampala,AE_Dubai_AS15802,1,1,1
+2026-12-16,Kampala,AE_Dubai_AS42473,1,1,1
+2026-12-16,Kampala,ES_Madrid,1,1,1
+2026-12-16,Kampala,NL_Amsterdam,1,1,1
+2026-12-16,Kampala,PT_Lisbon,1,1,1
+2026-12-16,Kampala,PT_Sines,1,1,1
+2026-12-16,Kano,AE_Dubai,1,1,1
+2026-12-16,Kano,AE_Dubai_AS15802,1,1,1
+2026-12-16,Kano,AE_Dubai_AS42473,1,1,1
+2026-12-16,Kano,ES_Madrid,1,1,1
+2026-12-16,Kano,NL_Amsterdam,1,1,1
+2026-12-16,Lagos,AE_Dubai,1,1,1
+2026-12-16,Lagos,AE_Dubai_AS15802,1,1,1
+2026-12-16,Lagos,AE_Dubai_AS215024,1,1,1
+2026-12-16,Lagos,AE_Dubai_AS42473,1,1,1
+2026-12-16,Lagos,AE_Dubai_AS57187,1,1,1
+2026-12-16,Lagos,GB_Slough,2,1,1
+2026-12-16,Lagos,NL_Amsterdam,2,2,1
+2026-12-16,Lagos,PT_Lisbon,2,1,1
+2026-12-16,Nairobi,AE_Dubai,2,1,1
+2026-12-16,Nairobi,AE_Dubai_AS15802,2,1,1
+2026-12-16,Nairobi,AE_Dubai_AS215024,1,1,1
+2026-12-16,Nairobi,AE_Dubai_AS42473,3,1,1
+2026-12-16,Nairobi,AE_Dubai_AS57187,1,1,1
+2026-12-16,Nairobi,ES_Madrid,1,1,1
+2026-12-16,Nairobi,GB_Slough,2,1,1
+2026-12-16,Nairobi,NL_Amsterdam,2,1,1
+2026-12-16,Nairobi,PT_Lisbon,3,3,2
+2026-12-16,Nairobi,PT_Sines,1,1,1
+2026-12-16,Pretoria,AE_Dubai,1,1,1
+2026-12-16,Pretoria,AE_Dubai_AS15802,1,1,1
+2026-12-16,Pretoria,AE_Dubai_AS42473,1,1,1
+2026-12-16,Quatre Bornes,AE_Dubai,1,1,1
+2026-12-16,Quatre Bornes,AE_Dubai_AS15802,1,1,1
+2026-12-16,Quatre Bornes,AE_Dubai_AS42473,1,1,1
+2026-12-16,Quatre Bornes,NL_Amsterdam,1,1,1
+2026-12-16,Quatre Bornes,PT_Lisbon,1,1,1

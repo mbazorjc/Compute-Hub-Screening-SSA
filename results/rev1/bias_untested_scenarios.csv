@@ -1,0 +1,4 @@
+untested_pairs,untested,counted_as_passing,two_paths_opt,two_paths_con
+fail (as reported),25,0,9,5
+"pass, all pairs",25,25,34,30
+"pass, outside Nigeria only",25,15,24,20

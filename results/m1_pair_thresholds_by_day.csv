@@ -1,0 +1,471 @@
+day,city,gw,n_evidenced,L_nu1,L_nu2_opt,L_nu2_con
+2026-12-02,Chuka,AE_Dubai,0,287.530805,inf,inf
+2026-12-02,Chuka,GB_Slough,0,129.303227,inf,inf
+2026-12-02,Chuka,NL_Amsterdam,0,133.002933,inf,inf
+2026-12-02,Chuka,PT_Lisbon,0,177.144457,inf,inf
+2026-12-02,Chuka,PT_Sines,0,180.4364,inf,inf
+2026-12-02,Nairobi,AE_Dubai,2,260.654494,inf,inf
+2026-12-02,Nairobi,GB_Slough,1,143.552011,inf,inf
+2026-12-02,Nairobi,NL_Amsterdam,1,131.472436,inf,inf
+2026-12-02,Nairobi,PT_Lisbon,3,168.313878,196.066897,196.801631
+2026-12-02,Nairobi,PT_Sines,1,174.24107,inf,inf
+2026-12-02,Abuja,AE_Dubai,0,214.203367,inf,inf
+2026-12-02,Abuja,GB_Slough,0,120.497996,inf,inf
+2026-12-02,Abuja,NL_Amsterdam,0,117.553077,inf,inf
+2026-12-02,Abuja,PT_Lisbon,1,86.088087,inf,inf
+2026-12-02,Abuja,PT_Sines,0,88.645518,inf,inf
+2026-12-02,Kano,AE_Dubai,0,233.883507,inf,inf
+2026-12-02,Kano,GB_Slough,0,113.544759,inf,inf
+2026-12-02,Kano,NL_Amsterdam,0,133.193294,inf,inf
+2026-12-02,Kano,PT_Lisbon,0,156.824548,inf,inf
+2026-12-02,Kano,PT_Sines,0,167.355441,inf,inf
+2026-12-02,Lagos,AE_Dubai,1,233.066251,inf,inf
+2026-12-02,Lagos,GB_Slough,2,104.530306,inf,inf
+2026-12-02,Lagos,NL_Amsterdam,2,110.77534,208.489121,inf
+2026-12-02,Lagos,PT_Lisbon,2,103.96728,inf,inf
+2026-12-02,Lagos,PT_Sines,0,110.864318,inf,inf
+2026-12-02,Cape Town,AE_Dubai,4,237.683783,269.432673,269.432673
+2026-12-02,Cape Town,GB_Slough,4,146.981025,153.769683,inf
+2026-12-02,Cape Town,NL_Amsterdam,5,140.23032,148.386388,149.502576
+2026-12-02,Cape Town,PT_Lisbon,4,112.5893,179.109881,inf
+2026-12-02,Cape Town,PT_Sines,2,116.299993,inf,inf
+2026-12-02,Durban,AE_Dubai,2,282.150142,inf,inf
+2026-12-02,Durban,GB_Slough,3,170.074826,inf,inf
+2026-12-02,Durban,NL_Amsterdam,3,168.187421,168.749972,inf
+2026-12-02,Durban,PT_Lisbon,2,196.135096,199.710801,199.710801
+2026-12-02,Durban,PT_Sines,0,204.195813,inf,inf
+2026-12-02,Gqeberha,AE_Dubai,1,280.858886,inf,inf
+2026-12-02,Gqeberha,GB_Slough,0,150.161291,inf,inf
+2026-12-02,Gqeberha,NL_Amsterdam,1,155.47537,inf,inf
+2026-12-02,Gqeberha,PT_Lisbon,1,185.010837,inf,inf
+2026-12-02,Gqeberha,PT_Sines,0,192.270317,inf,inf
+2026-12-02,Johannesburg,AE_Dubai,5,261.177034,288.168638,288.168638
+2026-12-02,Johannesburg,GB_Slough,6,150.947653,168.741927,inf
+2026-12-02,Johannesburg,NL_Amsterdam,8,163.920156,166.471848,166.471848
+2026-12-02,Johannesburg,PT_Lisbon,6,128.963688,160.73853,162.252412
+2026-12-02,Johannesburg,PT_Sines,4,130.915156,inf,inf
+2026-12-02,Pretoria,AE_Dubai,2,270.182005,inf,inf
+2026-12-02,Pretoria,GB_Slough,0,161.453223,inf,inf
+2026-12-02,Pretoria,NL_Amsterdam,0,172.330509,inf,inf
+2026-12-02,Pretoria,PT_Lisbon,0,129.860358,inf,inf
+2026-12-02,Pretoria,PT_Sines,0,134.957779,inf,inf
+2026-12-10,Abuja,AE_Dubai,0,212.30464,inf,inf
+2026-12-10,Abuja,AE_Dubai_AS15802,1,218.441481,inf,inf
+2026-12-10,Abuja,AE_Dubai_AS215024,0,219.36669,inf,inf
+2026-12-10,Abuja,AE_Dubai_AS3491,0,352.977466,inf,inf
+2026-12-10,Abuja,AE_Dubai_AS36236,0,204.697292,inf,inf
+2026-12-10,Abuja,AE_Dubai_AS42473,1,215.655298,inf,inf
+2026-12-10,Abuja,AE_Dubai_AS57187,0,215.805011,inf,inf
+2026-12-10,Abuja,DE_Frankfurt,0,116.991883,inf,inf
+2026-12-10,Abuja,ES_Madrid,0,93.015305,inf,inf
+2026-12-10,Abuja,FR_Paris,0,112.805627,inf,inf
+2026-12-10,Abuja,GB_Slough,0,120.377254,inf,inf
+2026-12-10,Abuja,NL_Amsterdam,0,112.101785,inf,inf
+2026-12-10,Abuja,PT_Lisbon,1,85.958358,inf,inf
+2026-12-10,Abuja,PT_Sines,0,88.843602,inf,inf
+2026-12-10,Cape Town,AE_Dubai,4,237.809329,268.354976,268.354976
+2026-12-10,Cape Town,AE_Dubai_AS15802,5,242.373761,256.532601,256.532601
+2026-12-10,Cape Town,AE_Dubai_AS215024,4,240.453963,260.862691,260.862691
+2026-12-10,Cape Town,AE_Dubai_AS3491,0,299.614977,inf,inf
+2026-12-10,Cape Town,AE_Dubai_AS36236,0,232.018097,inf,inf
+2026-12-10,Cape Town,AE_Dubai_AS42473,7,236.963176,243.773288,243.773288
+2026-12-10,Cape Town,AE_Dubai_AS57187,4,244.122463,263.257429,263.257429
+2026-12-10,Cape Town,DE_Frankfurt,0,151.217685,inf,inf
+2026-12-10,Cape Town,ES_Madrid,1,119.505234,inf,inf
+2026-12-10,Cape Town,FR_Paris,0,138.631982,inf,inf
+2026-12-10,Cape Town,GB_Slough,4,146.999611,153.437044,inf
+2026-12-10,Cape Town,NL_Amsterdam,5,139.915732,148.452791,150.662937
+2026-12-10,Cape Town,PT_Lisbon,5,112.487025,178.985073,inf
+2026-12-10,Cape Town,PT_Sines,2,115.446916,inf,inf
+2026-12-10,Chuka,AE_Dubai,0,281.452594,inf,inf
+2026-12-10,Chuka,AE_Dubai_AS15802,0,162.306086,inf,inf
+2026-12-10,Chuka,AE_Dubai_AS215024,0,243.294829,inf,inf
+2026-12-10,Chuka,AE_Dubai_AS3491,0,247.765092,inf,inf
+2026-12-10,Chuka,AE_Dubai_AS36236,0,168.621274,inf,inf
+2026-12-10,Chuka,AE_Dubai_AS42473,0,168.482467,inf,inf
+2026-12-10,Chuka,AE_Dubai_AS57187,0,210.299082,inf,inf
+2026-12-10,Chuka,DE_Frankfurt,0,127.974465,inf,inf
+2026-12-10,Chuka,ES_Madrid,0,172.800219,inf,inf
+2026-12-10,Chuka,FR_Paris,0,142.149984,inf,inf
+2026-12-10,Chuka,GB_Slough,1,130.591603,inf,inf
+2026-12-10,Chuka,NL_Amsterdam,0,133.070146,inf,inf
+2026-12-10,Chuka,PT_Lisbon,0,171.881179,inf,inf
+2026-12-10,Chuka,PT_Sines,0,174.601887,inf,inf
+2026-12-10,Durban,AE_Dubai,2,276.065614,inf,inf
+2026-12-10,Durban,AE_Dubai_AS15802,3,279.001505,400.105381,400.105381
+2026-12-10,Durban,AE_Dubai_AS215024,3,272.55983,inf,inf
+2026-12-10,Durban,AE_Dubai_AS3491,0,350.535301,inf,inf
+2026-12-10,Durban,AE_Dubai_AS36236,0,261.913849,inf,inf
+2026-12-10,Durban,AE_Dubai_AS42473,3,283.629481,289.855735,289.855735
+2026-12-10,Durban,AE_Dubai_AS57187,2,279.326682,inf,inf
+2026-12-10,Durban,DE_Frankfurt,0,174.132644,inf,inf
+2026-12-10,Durban,ES_Madrid,0,184.615838,inf,inf
+2026-12-10,Durban,FR_Paris,0,169.257453,inf,inf
+2026-12-10,Durban,GB_Slough,3,169.940649,inf,inf
+2026-12-10,Durban,NL_Amsterdam,3,168.827303,169.811807,inf
+2026-12-10,Durban,PT_Lisbon,3,199.633946,203.417951,203.417951
+2026-12-10,Durban,PT_Sines,0,197.059778,inf,inf
+2026-12-10,Gqeberha,AE_Dubai,1,279.695542,inf,inf
+2026-12-10,Gqeberha,AE_Dubai_AS15802,1,256.618977,inf,inf
+2026-12-10,Gqeberha,AE_Dubai_AS215024,0,339.782091,inf,inf
+2026-12-10,Gqeberha,AE_Dubai_AS3491,0,312.311705,inf,inf
+2026-12-10,Gqeberha,AE_Dubai_AS36236,0,252.919443,inf,inf
+2026-12-10,Gqeberha,AE_Dubai_AS42473,1,268.639681,inf,inf
+2026-12-10,Gqeberha,AE_Dubai_AS57187,1,276.470754,inf,inf
+2026-12-10,Gqeberha,DE_Frankfurt,0,161.695419,inf,inf
+2026-12-10,Gqeberha,ES_Madrid,0,201.55892,inf,inf
+2026-12-10,Gqeberha,FR_Paris,0,155.853763,inf,inf
+2026-12-10,Gqeberha,GB_Slough,0,150.077137,inf,inf
+2026-12-10,Gqeberha,NL_Amsterdam,1,156.452101,inf,inf
+2026-12-10,Gqeberha,PT_Lisbon,1,184.928913,inf,inf
+2026-12-10,Gqeberha,PT_Sines,0,197.976642,inf,inf
+2026-12-10,Johannesburg,AE_Dubai,5,260.523699,287.490722,287.490722
+2026-12-10,Johannesburg,AE_Dubai_AS15802,5,109.124897,294.999854,294.999854
+2026-12-10,Johannesburg,AE_Dubai_AS215024,7,199.798261,270.938576,270.938576
+2026-12-10,Johannesburg,AE_Dubai_AS3491,0,295.387423,inf,inf
+2026-12-10,Johannesburg,AE_Dubai_AS36236,0,248.085598,inf,inf
+2026-12-10,Johannesburg,AE_Dubai_AS42473,5,107.24053,303.197461,303.197461
+2026-12-10,Johannesburg,AE_Dubai_AS57187,4,107.107166,334.509564,334.509564
+2026-12-10,Johannesburg,DE_Frankfurt,0,168.397172,inf,inf
+2026-12-10,Johannesburg,ES_Madrid,0,153.807473,inf,inf
+2026-12-10,Johannesburg,FR_Paris,0,156.348409,inf,inf
+2026-12-10,Johannesburg,GB_Slough,5,153.839742,168.003633,inf
+2026-12-10,Johannesburg,NL_Amsterdam,8,165.209376,167.372856,195.554202
+2026-12-10,Johannesburg,PT_Lisbon,6,128.184519,154.222674,inf
+2026-12-10,Johannesburg,PT_Sines,4,130.96154,inf,inf
+2026-12-10,Kano,AE_Dubai,0,226.843678,inf,inf
+2026-12-10,Kano,AE_Dubai_AS15802,0,314.232787,inf,inf
+2026-12-10,Kano,AE_Dubai_AS215024,0,289.689769,inf,inf
+2026-12-10,Kano,AE_Dubai_AS3491,0,334.766156,inf,inf
+2026-12-10,Kano,AE_Dubai_AS36236,0,235.046922,inf,inf
+2026-12-10,Kano,AE_Dubai_AS42473,0,297.233953,inf,inf
+2026-12-10,Kano,AE_Dubai_AS57187,0,299.84688,inf,inf
+2026-12-10,Kano,DE_Frankfurt,0,138.456905,inf,inf
+2026-12-10,Kano,ES_Madrid,0,150.08399,inf,inf
+2026-12-10,Kano,FR_Paris,0,126.735873,inf,inf
+2026-12-10,Kano,GB_Slough,0,116.806078,inf,inf
+2026-12-10,Kano,NL_Amsterdam,0,140.020179,inf,inf
+2026-12-10,Kano,PT_Lisbon,0,154.802402,inf,inf
+2026-12-10,Kano,PT_Sines,0,165.088483,inf,inf
+2026-12-10,Lagos,AE_Dubai,1,231.999302,inf,inf
+2026-12-10,Lagos,AE_Dubai_AS15802,2,236.019104,287.331074,287.331074
+2026-12-10,Lagos,AE_Dubai_AS215024,1,210.648346,inf,inf
+2026-12-10,Lagos,AE_Dubai_AS3491,0,261.213197,inf,inf
+2026-12-10,Lagos,AE_Dubai_AS36236,0,210.54822,inf,inf
+2026-12-10,Lagos,AE_Dubai_AS42473,1,213.703453,inf,inf
+2026-12-10,Lagos,AE_Dubai_AS57187,1,215.112503,inf,inf
+2026-12-10,Lagos,DE_Frankfurt,0,113.605503,inf,inf
+2026-12-10,Lagos,ES_Madrid,0,124.109923,inf,inf
+2026-12-10,Lagos,FR_Paris,0,108.778521,inf,inf
+2026-12-10,Lagos,GB_Slough,2,104.40217,inf,inf
+2026-12-10,Lagos,NL_Amsterdam,2,110.761071,202.399971,inf
+2026-12-10,Lagos,PT_Lisbon,2,103.901474,inf,inf
+2026-12-10,Lagos,PT_Sines,0,110.802685,inf,inf
+2026-12-10,Nairobi,AE_Dubai,2,259.523581,inf,inf
+2026-12-10,Nairobi,AE_Dubai_AS15802,3,258.442693,390.495974,390.495974
+2026-12-10,Nairobi,AE_Dubai_AS215024,2,168.846362,inf,inf
+2026-12-10,Nairobi,AE_Dubai_AS3491,0,242.746146,inf,inf
+2026-12-10,Nairobi,AE_Dubai_AS36236,0,254.482762,inf,inf
+2026-12-10,Nairobi,AE_Dubai_AS42473,3,248.495948,inf,inf
+2026-12-10,Nairobi,AE_Dubai_AS57187,1,262.493768,inf,inf
+2026-12-10,Nairobi,DE_Frankfurt,0,158.357595,inf,inf
+2026-12-10,Nairobi,ES_Madrid,1,160.275467,inf,inf
+2026-12-10,Nairobi,FR_Paris,0,145.190977,inf,inf
+2026-12-10,Nairobi,GB_Slough,1,141.702578,inf,inf
+2026-12-10,Nairobi,NL_Amsterdam,2,131.441863,inf,inf
+2026-12-10,Nairobi,PT_Lisbon,3,167.539921,191.558241,inf
+2026-12-10,Nairobi,PT_Sines,0,173.871585,inf,inf
+2026-12-10,Pretoria,AE_Dubai,2,269.161488,inf,inf
+2026-12-10,Pretoria,AE_Dubai_AS15802,1,267.905857,inf,inf
+2026-12-10,Pretoria,AE_Dubai_AS215024,1,259.826291,inf,inf
+2026-12-10,Pretoria,AE_Dubai_AS3491,0,338.192107,inf,inf
+2026-12-10,Pretoria,AE_Dubai_AS36236,0,248.119536,inf,inf
+2026-12-10,Pretoria,AE_Dubai_AS42473,1,262.721006,inf,inf
+2026-12-10,Pretoria,AE_Dubai_AS57187,1,286.010587,inf,inf
+2026-12-10,Pretoria,DE_Frankfurt,0,199.049008,inf,inf
+2026-12-10,Pretoria,ES_Madrid,0,138.174509,inf,inf
+2026-12-10,Pretoria,FR_Paris,0,155.954304,inf,inf
+2026-12-10,Pretoria,GB_Slough,0,161.575951,inf,inf
+2026-12-10,Pretoria,NL_Amsterdam,0,171.95776,inf,inf
+2026-12-10,Pretoria,PT_Lisbon,0,129.121845,inf,inf
+2026-12-10,Pretoria,PT_Sines,0,134.248793,inf,inf
+2026-12-13,Abuja,AE_Dubai,0,212.889148,inf,inf
+2026-12-13,Abuja,AE_Dubai_AS15802,1,213.941698,inf,inf
+2026-12-13,Abuja,AE_Dubai_AS215024,0,220.327246,inf,inf
+2026-12-13,Abuja,AE_Dubai_AS3491,0,356.135155,inf,inf
+2026-12-13,Abuja,AE_Dubai_AS36236,0,206.31607,inf,inf
+2026-12-13,Abuja,AE_Dubai_AS42473,1,216.135226,inf,inf
+2026-12-13,Abuja,AE_Dubai_AS57187,0,217.53958,inf,inf
+2026-12-13,Abuja,DE_Frankfurt,0,116.945721,inf,inf
+2026-12-13,Abuja,ES_Madrid,0,93.056993,inf,inf
+2026-12-13,Abuja,FR_Paris,0,112.854076,inf,inf
+2026-12-13,Abuja,GB_Slough,0,120.397953,inf,inf
+2026-12-13,Abuja,NL_Amsterdam,0,112.242201,inf,inf
+2026-12-13,Abuja,PT_Lisbon,0,85.957694,inf,inf
+2026-12-13,Abuja,PT_Sines,0,88.856658,inf,inf
+2026-12-13,Cape Town,AE_Dubai,1,237.805144,inf,inf
+2026-12-13,Cape Town,AE_Dubai_AS15802,5,243.488292,334.870953,334.870953
+2026-12-13,Cape Town,AE_Dubai_AS215024,3,241.54571,inf,inf
+2026-12-13,Cape Town,AE_Dubai_AS3491,0,299.849382,inf,inf
+2026-12-13,Cape Town,AE_Dubai_AS36236,0,232.732157,inf,inf
+2026-12-13,Cape Town,AE_Dubai_AS42473,5,236.920382,243.547503,243.547503
+2026-12-13,Cape Town,AE_Dubai_AS57187,1,243.109845,inf,inf
+2026-12-13,Cape Town,DE_Frankfurt,0,143.535593,inf,inf
+2026-12-13,Cape Town,ES_Madrid,1,119.373192,inf,inf
+2026-12-13,Cape Town,FR_Paris,0,140.762083,inf,inf
+2026-12-13,Cape Town,GB_Slough,3,146.869139,inf,inf
+2026-12-13,Cape Town,NL_Amsterdam,5,139.951563,148.383128,150.753586
+2026-12-13,Cape Town,PT_Lisbon,5,112.416886,179.008195,inf
+2026-12-13,Cape Town,PT_Sines,2,115.450926,inf,inf
+2026-12-13,Chuka,AE_Dubai,0,281.82783,inf,inf
+2026-12-13,Chuka,AE_Dubai_AS15802,0,162.706269,inf,inf
+2026-12-13,Chuka,AE_Dubai_AS215024,0,244.335624,inf,inf
+2026-12-13,Chuka,AE_Dubai_AS3491,0,247.793358,inf,inf
+2026-12-13,Chuka,AE_Dubai_AS36236,0,168.234303,inf,inf
+2026-12-13,Chuka,AE_Dubai_AS42473,0,168.384367,inf,inf
+2026-12-13,Chuka,AE_Dubai_AS57187,0,168.237652,inf,inf
+2026-12-13,Chuka,DE_Frankfurt,0,126.812043,inf,inf
+2026-12-13,Chuka,ES_Madrid,0,160.047159,inf,inf
+2026-12-13,Chuka,FR_Paris,0,142.113833,inf,inf
+2026-12-13,Chuka,GB_Slough,1,130.639761,inf,inf
+2026-12-13,Chuka,NL_Amsterdam,0,133.079953,inf,inf
+2026-12-13,Chuka,PT_Lisbon,0,172.129997,inf,inf
+2026-12-13,Chuka,PT_Sines,0,174.428581,inf,inf
+2026-12-13,Durban,AE_Dubai,2,276.034814,inf,inf
+2026-12-13,Durban,AE_Dubai_AS15802,2,277.041497,inf,inf
+2026-12-13,Durban,AE_Dubai_AS215024,3,273.887739,inf,inf
+2026-12-13,Durban,AE_Dubai_AS3491,0,351.43922,inf,inf
+2026-12-13,Durban,AE_Dubai_AS36236,0,268.262984,inf,inf
+2026-12-13,Durban,AE_Dubai_AS42473,3,280.478191,286.209503,286.209503
+2026-12-13,Durban,AE_Dubai_AS57187,2,277.372884,inf,inf
+2026-12-13,Durban,DE_Frankfurt,0,174.021142,inf,inf
+2026-12-13,Durban,ES_Madrid,0,184.669904,inf,inf
+2026-12-13,Durban,FR_Paris,0,169.686084,inf,inf
+2026-12-13,Durban,GB_Slough,3,169.90682,inf,inf
+2026-12-13,Durban,NL_Amsterdam,3,168.884482,169.838478,inf
+2026-12-13,Durban,PT_Lisbon,3,199.774155,202.302526,202.302526
+2026-12-13,Durban,PT_Sines,0,197.034872,inf,inf
+2026-12-13,Gqeberha,AE_Dubai,1,279.725363,inf,inf
+2026-12-13,Gqeberha,AE_Dubai_AS15802,1,256.510705,inf,inf
+2026-12-13,Gqeberha,AE_Dubai_AS215024,0,335.692512,inf,inf
+2026-12-13,Gqeberha,AE_Dubai_AS3491,0,313.977064,inf,inf
+2026-12-13,Gqeberha,AE_Dubai_AS36236,0,284.170098,inf,inf
+2026-12-13,Gqeberha,AE_Dubai_AS42473,1,266.473034,inf,inf
+2026-12-13,Gqeberha,AE_Dubai_AS57187,1,269.698902,inf,inf
+2026-12-13,Gqeberha,DE_Frankfurt,0,161.687645,inf,inf
+2026-12-13,Gqeberha,ES_Madrid,0,200.553231,inf,inf
+2026-12-13,Gqeberha,FR_Paris,0,155.821063,inf,inf
+2026-12-13,Gqeberha,GB_Slough,0,150.012949,inf,inf
+2026-12-13,Gqeberha,NL_Amsterdam,1,156.437836,inf,inf
+2026-12-13,Gqeberha,PT_Lisbon,1,184.851084,inf,inf
+2026-12-13,Gqeberha,PT_Sines,0,192.159704,inf,inf
+2026-12-13,Johannesburg,AE_Dubai,3,260.460674,inf,inf
+2026-12-13,Johannesburg,AE_Dubai_AS15802,2,109.119727,inf,inf
+2026-12-13,Johannesburg,AE_Dubai_AS215024,6,253.587842,263.51953,263.51953
+2026-12-13,Johannesburg,AE_Dubai_AS3491,0,300.755969,inf,inf
+2026-12-13,Johannesburg,AE_Dubai_AS36236,0,252.2287,inf,inf
+2026-12-13,Johannesburg,AE_Dubai_AS42473,3,107.182701,inf,inf
+2026-12-13,Johannesburg,AE_Dubai_AS57187,2,107.076272,inf,inf
+2026-12-13,Johannesburg,DE_Frankfurt,0,161.144748,inf,inf
+2026-12-13,Johannesburg,ES_Madrid,0,153.793881,inf,inf
+2026-12-13,Johannesburg,FR_Paris,0,155.82092,inf,inf
+2026-12-13,Johannesburg,GB_Slough,4,153.847107,inf,inf
+2026-12-13,Johannesburg,NL_Amsterdam,8,163.876705,166.349654,197.013453
+2026-12-13,Johannesburg,PT_Lisbon,6,128.08407,154.149169,inf
+2026-12-13,Johannesburg,PT_Sines,4,131.025775,inf,inf
+2026-12-13,Kano,AE_Dubai,0,230.299587,inf,inf
+2026-12-13,Kano,AE_Dubai_AS15802,0,318.391316,inf,inf
+2026-12-13,Kano,AE_Dubai_AS215024,0,280.364175,inf,inf
+2026-12-13,Kano,AE_Dubai_AS3491,0,320.335823,inf,inf
+2026-12-13,Kano,AE_Dubai_AS36236,0,231.929611,inf,inf
+2026-12-13,Kano,AE_Dubai_AS42473,0,296.974355,inf,inf
+2026-12-13,Kano,AE_Dubai_AS57187,0,290.687762,inf,inf
+2026-12-13,Kano,DE_Frankfurt,0,131.893862,inf,inf
+2026-12-13,Kano,ES_Madrid,0,150.850423,inf,inf
+2026-12-13,Kano,FR_Paris,0,143.252711,inf,inf
+2026-12-13,Kano,GB_Slough,0,117.133534,inf,inf
+2026-12-13,Kano,NL_Amsterdam,0,131.979191,inf,inf
+2026-12-13,Kano,PT_Lisbon,0,156.327583,inf,inf
+2026-12-13,Kano,PT_Sines,0,166.163713,inf,inf
+2026-12-13,Lagos,AE_Dubai,1,232.008395,inf,inf
+2026-12-13,Lagos,AE_Dubai_AS15802,1,236.010745,inf,inf
+2026-12-13,Lagos,AE_Dubai_AS215024,1,210.541382,inf,inf
+2026-12-13,Lagos,AE_Dubai_AS3491,0,260.610103,inf,inf
+2026-12-13,Lagos,AE_Dubai_AS36236,0,214.688843,inf,inf
+2026-12-13,Lagos,AE_Dubai_AS42473,1,215.665389,inf,inf
+2026-12-13,Lagos,AE_Dubai_AS57187,1,214.973743,inf,inf
+2026-12-13,Lagos,DE_Frankfurt,0,114.496993,inf,inf
+2026-12-13,Lagos,ES_Madrid,0,124.062973,inf,inf
+2026-12-13,Lagos,FR_Paris,0,108.738091,inf,inf
+2026-12-13,Lagos,GB_Slough,2,104.423587,inf,inf
+2026-12-13,Lagos,NL_Amsterdam,2,110.749317,197.766409,inf
+2026-12-13,Lagos,PT_Lisbon,2,103.936258,inf,inf
+2026-12-13,Lagos,PT_Sines,0,110.813965,inf,inf
+2026-12-13,Nairobi,AE_Dubai,2,258.945202,inf,inf
+2026-12-13,Nairobi,AE_Dubai_AS15802,2,249.134177,inf,inf
+2026-12-13,Nairobi,AE_Dubai_AS215024,2,165.12324,inf,inf
+2026-12-13,Nairobi,AE_Dubai_AS3491,0,242.531837,inf,inf
+2026-12-13,Nairobi,AE_Dubai_AS36236,0,254.335349,inf,inf
+2026-12-13,Nairobi,AE_Dubai_AS42473,3,247.784064,inf,inf
+2026-12-13,Nairobi,AE_Dubai_AS57187,1,259.875709,inf,inf
+2026-12-13,Nairobi,DE_Frankfurt,0,147.405795,inf,inf
+2026-12-13,Nairobi,ES_Madrid,1,159.63544,inf,inf
+2026-12-13,Nairobi,FR_Paris,0,144.342107,inf,inf
+2026-12-13,Nairobi,GB_Slough,2,141.14776,inf,inf
+2026-12-13,Nairobi,NL_Amsterdam,2,131.186729,inf,inf
+2026-12-13,Nairobi,PT_Lisbon,3,167.041988,191.221502,192.198661
+2026-12-13,Nairobi,PT_Sines,1,173.526405,inf,inf
+2026-12-13,Pretoria,AE_Dubai,1,269.370061,inf,inf
+2026-12-13,Pretoria,AE_Dubai_AS15802,1,264.982158,inf,inf
+2026-12-13,Pretoria,AE_Dubai_AS215024,0,251.092539,inf,inf
+2026-12-13,Pretoria,AE_Dubai_AS3491,0,341.204745,inf,inf
+2026-12-13,Pretoria,AE_Dubai_AS36236,0,247.674833,inf,inf
+2026-12-13,Pretoria,AE_Dubai_AS42473,1,261.374476,inf,inf
+2026-12-13,Pretoria,AE_Dubai_AS57187,0,268.366619,inf,inf
+2026-12-13,Pretoria,DE_Frankfurt,0,182.896942,inf,inf
+2026-12-13,Pretoria,ES_Madrid,0,137.699297,inf,inf
+2026-12-13,Pretoria,FR_Paris,0,157.602882,inf,inf
+2026-12-13,Pretoria,GB_Slough,0,155.269753,inf,inf
+2026-12-13,Pretoria,NL_Amsterdam,0,176.307062,inf,inf
+2026-12-13,Pretoria,PT_Lisbon,0,128.927261,inf,inf
+2026-12-13,Pretoria,PT_Sines,0,134.124882,inf,inf
+2026-12-16,Abuja,AE_Dubai,0,212.897296,inf,inf
+2026-12-16,Abuja,AE_Dubai_AS15802,1,218.660327,inf,inf
+2026-12-16,Abuja,AE_Dubai_AS215024,0,208.57694,inf,inf
+2026-12-16,Abuja,AE_Dubai_AS3491,0,356.590961,inf,inf
+2026-12-16,Abuja,AE_Dubai_AS36236,0,204.408923,inf,inf
+2026-12-16,Abuja,AE_Dubai_AS42473,1,218.517362,inf,inf
+2026-12-16,Abuja,AE_Dubai_AS57187,0,219.107403,inf,inf
+2026-12-16,Abuja,DE_Frankfurt,0,117.053727,inf,inf
+2026-12-16,Abuja,ES_Madrid,0,93.163888,inf,inf
+2026-12-16,Abuja,FR_Paris,0,112.850071,inf,inf
+2026-12-16,Abuja,GB_Slough,0,117.86613,inf,inf
+2026-12-16,Abuja,NL_Amsterdam,0,114.410861,inf,inf
+2026-12-16,Abuja,PT_Lisbon,1,85.905728,inf,inf
+2026-12-16,Abuja,PT_Sines,0,88.795582,inf,inf
+2026-12-16,Cape Town,AE_Dubai,1,237.856061,inf,inf
+2026-12-16,Cape Town,AE_Dubai_AS15802,5,242.98939,334.016208,334.016208
+2026-12-16,Cape Town,AE_Dubai_AS215024,3,241.481019,inf,inf
+2026-12-16,Cape Town,AE_Dubai_AS3491,0,300.020808,inf,inf
+2026-12-16,Cape Town,AE_Dubai_AS36236,0,232.648534,inf,inf
+2026-12-16,Cape Town,AE_Dubai_AS42473,5,236.906642,243.769435,243.769435
+2026-12-16,Cape Town,AE_Dubai_AS57187,1,243.317,inf,inf
+2026-12-16,Cape Town,DE_Frankfurt,0,143.47735,inf,inf
+2026-12-16,Cape Town,ES_Madrid,1,119.519842,inf,inf
+2026-12-16,Cape Town,FR_Paris,0,140.753788,inf,inf
+2026-12-16,Cape Town,GB_Slough,3,146.993332,inf,inf
+2026-12-16,Cape Town,NL_Amsterdam,2,139.943801,150.757929,150.757929
+2026-12-16,Cape Town,PT_Lisbon,5,112.676936,178.999048,inf
+2026-12-16,Cape Town,PT_Sines,2,116.529252,inf,inf
+2026-12-16,Chuka,AE_Dubai,0,282.077159,inf,inf
+2026-12-16,Chuka,AE_Dubai_AS15802,0,210.704403,inf,inf
+2026-12-16,Chuka,AE_Dubai_AS215024,0,293.853475,inf,inf
+2026-12-16,Chuka,AE_Dubai_AS3491,0,245.561494,inf,inf
+2026-12-16,Chuka,AE_Dubai_AS36236,0,205.992357,inf,inf
+2026-12-16,Chuka,AE_Dubai_AS42473,0,206.027878,inf,inf
+2026-12-16,Chuka,AE_Dubai_AS57187,0,205.91601,inf,inf
+2026-12-16,Chuka,DE_Frankfurt,0,129.748679,inf,inf
+2026-12-16,Chuka,ES_Madrid,0,159.993361,inf,inf
+2026-12-16,Chuka,FR_Paris,0,142.135178,inf,inf
+2026-12-16,Chuka,GB_Slough,1,134.725004,inf,inf
+2026-12-16,Chuka,NL_Amsterdam,0,133.108335,inf,inf
+2026-12-16,Chuka,PT_Lisbon,0,174.150341,inf,inf
+2026-12-16,Chuka,PT_Sines,0,176.572257,inf,inf
+2026-12-16,Durban,AE_Dubai,2,276.107333,inf,inf
+2026-12-16,Durban,AE_Dubai_AS15802,2,276.819451,inf,inf
+2026-12-16,Durban,AE_Dubai_AS215024,3,273.303285,inf,inf
+2026-12-16,Durban,AE_Dubai_AS3491,0,351.692538,inf,inf
+2026-12-16,Durban,AE_Dubai_AS36236,0,264.252401,inf,inf
+2026-12-16,Durban,AE_Dubai_AS42473,3,280.459306,286.108276,286.108276
+2026-12-16,Durban,AE_Dubai_AS57187,2,277.280646,inf,inf
+2026-12-16,Durban,DE_Frankfurt,0,174.136274,inf,inf
+2026-12-16,Durban,ES_Madrid,0,184.464181,inf,inf
+2026-12-16,Durban,FR_Paris,0,169.109932,inf,inf
+2026-12-16,Durban,GB_Slough,3,169.887286,inf,inf
+2026-12-16,Durban,NL_Amsterdam,2,169.002057,169.800448,inf
+2026-12-16,Durban,PT_Lisbon,2,199.689033,202.187195,202.187195
+2026-12-16,Durban,PT_Sines,0,197.018098,inf,inf
+2026-12-16,Gqeberha,AE_Dubai,1,279.726325,inf,inf
+2026-12-16,Gqeberha,AE_Dubai_AS15802,1,256.197219,inf,inf
+2026-12-16,Gqeberha,AE_Dubai_AS215024,0,340.738712,inf,inf
+2026-12-16,Gqeberha,AE_Dubai_AS3491,0,313.98357,inf,inf
+2026-12-16,Gqeberha,AE_Dubai_AS36236,0,255.213794,inf,inf
+2026-12-16,Gqeberha,AE_Dubai_AS42473,1,264.703849,inf,inf
+2026-12-16,Gqeberha,AE_Dubai_AS57187,1,272.669849,inf,inf
+2026-12-16,Gqeberha,DE_Frankfurt,0,161.663414,inf,inf
+2026-12-16,Gqeberha,ES_Madrid,0,200.739716,inf,inf
+2026-12-16,Gqeberha,FR_Paris,0,155.74971,inf,inf
+2026-12-16,Gqeberha,GB_Slough,0,150.039262,inf,inf
+2026-12-16,Gqeberha,NL_Amsterdam,1,156.516035,inf,inf
+2026-12-16,Gqeberha,PT_Lisbon,1,184.880049,inf,inf
+2026-12-16,Gqeberha,PT_Sines,0,192.154873,inf,inf
+2026-12-16,Johannesburg,AE_Dubai,3,260.514391,inf,inf
+2026-12-16,Johannesburg,AE_Dubai_AS15802,3,109.258761,362.496665,362.496665
+2026-12-16,Johannesburg,AE_Dubai_AS215024,4,259.675418,inf,inf
+2026-12-16,Johannesburg,AE_Dubai_AS3491,0,300.748041,inf,inf
+2026-12-16,Johannesburg,AE_Dubai_AS36236,0,248.311845,inf,inf
+2026-12-16,Johannesburg,AE_Dubai_AS42473,3,107.329668,inf,inf
+2026-12-16,Johannesburg,AE_Dubai_AS57187,2,107.263718,inf,inf
+2026-12-16,Johannesburg,DE_Frankfurt,0,161.147096,inf,inf
+2026-12-16,Johannesburg,ES_Madrid,0,154.42643,inf,inf
+2026-12-16,Johannesburg,FR_Paris,0,156.284613,inf,inf
+2026-12-16,Johannesburg,GB_Slough,4,153.865912,inf,inf
+2026-12-16,Johannesburg,NL_Amsterdam,5,163.905214,178.047045,inf
+2026-12-16,Johannesburg,PT_Lisbon,6,128.267059,154.898437,inf
+2026-12-16,Johannesburg,PT_Sines,4,130.94634,inf,inf
+2026-12-16,Kano,AE_Dubai,1,227.684419,inf,inf
+2026-12-16,Kano,AE_Dubai_AS15802,1,307.563007,inf,inf
+2026-12-16,Kano,AE_Dubai_AS215024,0,278.308722,inf,inf
+2026-12-16,Kano,AE_Dubai_AS3491,0,319.492801,inf,inf
+2026-12-16,Kano,AE_Dubai_AS36236,0,230.977929,inf,inf
+2026-12-16,Kano,AE_Dubai_AS42473,1,310.090596,inf,inf
+2026-12-16,Kano,AE_Dubai_AS57187,0,291.850476,inf,inf
+2026-12-16,Kano,DE_Frankfurt,0,131.425177,inf,inf
+2026-12-16,Kano,ES_Madrid,1,151.565003,inf,inf
+2026-12-16,Kano,FR_Paris,0,135.234643,inf,inf
+2026-12-16,Kano,GB_Slough,0,118.449984,inf,inf
+2026-12-16,Kano,NL_Amsterdam,1,134.018075,inf,inf
+2026-12-16,Kano,PT_Lisbon,0,156.092055,inf,inf
+2026-12-16,Kano,PT_Sines,0,166.604667,inf,inf
+2026-12-16,Lagos,AE_Dubai,1,231.967373,inf,inf
+2026-12-16,Lagos,AE_Dubai_AS15802,1,235.985385,inf,inf
+2026-12-16,Lagos,AE_Dubai_AS215024,1,207.727714,inf,inf
+2026-12-16,Lagos,AE_Dubai_AS3491,0,260.82405,inf,inf
+2026-12-16,Lagos,AE_Dubai_AS36236,0,210.434704,inf,inf
+2026-12-16,Lagos,AE_Dubai_AS42473,1,213.744695,inf,inf
+2026-12-16,Lagos,AE_Dubai_AS57187,1,214.965942,inf,inf
+2026-12-16,Lagos,DE_Frankfurt,0,114.49781,inf,inf
+2026-12-16,Lagos,ES_Madrid,0,124.030184,inf,inf
+2026-12-16,Lagos,FR_Paris,0,108.712625,inf,inf
+2026-12-16,Lagos,GB_Slough,2,104.430308,inf,inf
+2026-12-16,Lagos,NL_Amsterdam,2,110.747352,202.400632,inf
+2026-12-16,Lagos,PT_Lisbon,2,103.884215,inf,inf
+2026-12-16,Lagos,PT_Sines,0,110.78335,inf,inf
+2026-12-16,Nairobi,AE_Dubai,2,258.907181,inf,inf
+2026-12-16,Nairobi,AE_Dubai_AS15802,2,257.706073,inf,inf
+2026-12-16,Nairobi,AE_Dubai_AS215024,1,169.911882,inf,inf
+2026-12-16,Nairobi,AE_Dubai_AS3491,0,243.041902,inf,inf
+2026-12-16,Nairobi,AE_Dubai_AS36236,0,253.121241,inf,inf
+2026-12-16,Nairobi,AE_Dubai_AS42473,3,248.042784,inf,inf
+2026-12-16,Nairobi,AE_Dubai_AS57187,1,257.538979,inf,inf
+2026-12-16,Nairobi,DE_Frankfurt,0,147.724189,inf,inf
+2026-12-16,Nairobi,ES_Madrid,1,159.749405,inf,inf
+2026-12-16,Nairobi,FR_Paris,0,144.37866,inf,inf
+2026-12-16,Nairobi,GB_Slough,2,143.969544,inf,inf
+2026-12-16,Nairobi,NL_Amsterdam,2,131.177953,inf,inf
+2026-12-16,Nairobi,PT_Lisbon,3,168.271902,191.397176,192.425969
+2026-12-16,Nairobi,PT_Sines,1,174.690144,inf,inf
+2026-12-16,Pretoria,AE_Dubai,1,269.615953,inf,inf
+2026-12-16,Pretoria,AE_Dubai_AS15802,1,267.707202,inf,inf
+2026-12-16,Pretoria,AE_Dubai_AS215024,0,247.53611,inf,inf
+2026-12-16,Pretoria,AE_Dubai_AS3491,0,339.040247,inf,inf
+2026-12-16,Pretoria,AE_Dubai_AS36236,0,247.644454,inf,inf
+2026-12-16,Pretoria,AE_Dubai_AS42473,1,263.124106,inf,inf
+2026-12-16,Pretoria,AE_Dubai_AS57187,0,268.446868,inf,inf
+2026-12-16,Pretoria,DE_Frankfurt,0,182.871994,inf,inf
+2026-12-16,Pretoria,ES_Madrid,0,137.779773,inf,inf
+2026-12-16,Pretoria,FR_Paris,0,157.574237,inf,inf
+2026-12-16,Pretoria,GB_Slough,0,162.131578,inf,inf
+2026-12-16,Pretoria,NL_Amsterdam,0,176.267719,inf,inf
+2026-12-16,Pretoria,PT_Lisbon,0,129.110381,inf,inf
+2026-12-16,Pretoria,PT_Sines,0,134.125277,inf,inf

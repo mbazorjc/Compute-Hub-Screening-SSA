@@ -1,0 +1,29 @@
+d_max_km,group,nodes,node_names,pairs_nu1_200ms,pairs_nu2_opt_200ms,pairs_nu2_con_200ms,it_mw,it_mw_low,it_mw_high
+25,reaching a cluster,3,Cape Town; Gqeberha; Lagos,12,3,1,125.328,106.728,198.198
+25,2Africa at every reachable cluster,3,Cape Town; Gqeberha; Lagos,12,3,1,125.328,106.728,198.198
+25,2Africa the only system,1,Gqeberha,4,0,0,1.0,1.0,1.0
+25,one reachable cluster,3,Cape Town; Gqeberha; Lagos,12,3,1,125.328,106.728,198.198
+50,reaching a cluster,4,Cape Town; Durban; Gqeberha; Lagos,15,5,2,132.418,112.928,209.288
+50,2Africa at every reachable cluster,4,Cape Town; Durban; Gqeberha; Lagos,15,5,2,132.418,112.928,209.288
+50,2Africa the only system,1,Gqeberha,4,0,0,1.0,1.0,1.0
+50,one reachable cluster,4,Cape Town; Durban; Gqeberha; Lagos,15,5,2,132.418,112.928,209.288
+100,reaching a cluster,4,Cape Town; Durban; Gqeberha; Lagos,15,5,2,132.418,112.928,209.288
+100,2Africa at every reachable cluster,4,Cape Town; Durban; Gqeberha; Lagos,15,5,2,132.418,112.928,209.288
+100,2Africa the only system,1,Gqeberha,4,0,0,1.0,1.0,1.0
+100,one reachable cluster,3,Durban; Gqeberha; Lagos,11,2,1,60.418,51.428,86.288
+250,reaching a cluster,4,Cape Town; Durban; Gqeberha; Lagos,15,5,2,132.418,112.928,209.288
+250,2Africa at every reachable cluster,3,Cape Town; Gqeberha; Lagos,12,3,1,125.328,106.728,198.198
+250,2Africa the only system,1,Gqeberha,4,0,0,1.0,1.0,1.0
+250,one reachable cluster,2,Gqeberha; Lagos,8,0,0,53.328,45.228,75.198
+500,reaching a cluster,8,Cape Town; Chuka; Durban; Gqeberha; Johannesburg; Lagos; Nairobi; Pretoria,31,9,5,409.503,344.183,615.318
+500,2Africa at every reachable cluster,5,Cape Town; Chuka; Gqeberha; Lagos; Nairobi,20,4,2,146.353,122.053,223.598
+500,2Africa the only system,1,Gqeberha,4,0,0,1.0,1.0,1.0
+500,one reachable cluster,6,Chuka; Gqeberha; Johannesburg; Lagos; Nairobi; Pretoria,24,4,3,330.413,276.483,481.228
+750,reaching a cluster,9,Abuja; Cape Town; Chuka; Durban; Gqeberha; Johannesburg; Lagos; Nairobi; Pretoria,35,9,5,410.328,345.008,616.143
+750,2Africa at every reachable cluster,6,Abuja; Cape Town; Chuka; Gqeberha; Lagos; Nairobi,24,4,2,147.178,122.878,224.423
+750,2Africa the only system,0,,0,0,0,0.0,0.0,0.0
+750,one reachable cluster,2,Chuka; Nairobi,8,1,1,21.025,15.325,25.4
+1000,reaching a cluster,10,Abuja; Cape Town; Chuka; Durban; Gqeberha; Johannesburg; Kano; Lagos; Nairobi; Pretoria,39,9,5,410.328,345.008,616.143
+1000,2Africa at every reachable cluster,6,Abuja; Cape Town; Chuka; Kano; Lagos; Nairobi,24,4,2,146.178,121.878,223.423
+1000,2Africa the only system,0,,0,0,0,0.0,0.0,0.0
+1000,one reachable cluster,2,Chuka; Nairobi,8,1,1,21.025,15.325,25.4

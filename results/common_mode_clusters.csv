@@ -1,0 +1,9 @@
+cc,cluster,n_cables,cables,has_2africa,only_2africa,systems_other_than_2africa
+KE,Mombasa / Nyali / Mtwapa,9,2Africa; Africa-1; Daraja; Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); Lower Indian Ocean Network 2 (LION2); PEACE Cable; SEACOM/Tata TGN-Eurasia; The East African Marine System (TEAMS),True,False,8
+NG,Kwa Ibo,1,2Africa,True,True,0
+NG,Lagos,8,2Africa; Africa Coast to Europe (ACE); Equiano; Glo-1; MainOne; Nigeria Cameroon Submarine Cable System (NCSCS); SAT-3/WASC; West Africa Cable System (WACS),True,False,7
+ZA,Duynefontein / Melkbosstrand / Cape Town,6,2Africa; Africa Coast to Europe (ACE); Equiano; Project Waterworth; SAFE; SAT-3/WASC,True,False,5
+ZA,Gqeberha,1,2Africa,True,True,0
+ZA,Mtunzini,5,Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); ReuNION; SAFE; SEACOM/Tata TGN-Eurasia,False,False,5
+ZA,Umbogintwini / Amanzimtoti,5,2Africa; Meltingpot Indianoceanic Submarine System (METISS); Project Waterworth; T3; Umoja,True,False,4
+ZA,Yzerfontein,2,2Africa; West Africa Cable System (WACS),True,False,1

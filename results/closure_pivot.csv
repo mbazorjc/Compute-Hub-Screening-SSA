@@ -1,0 +1,9 @@
+pivot,scope,pairs_not_destined_there,pairs_cut,pairs_degraded,cut
+DE,17 nodes,47,1,5,Quatre Bornes>PT_Lisbon
+DE,study countries,28,0,5,
+ES,17 nodes,47,0,1,
+ES,study countries,28,0,1,
+GB,17 nodes,38,14,7,Accra>AE_Dubai; Accra>NL_Amsterdam; Accra>PT_Lisbon; Dar es Salaam>PT_Lisbon; Durban>AE_Dubai; Gqeberha>AE_Dubai; Gqeberha>NL_Amsterdam; Gqeberha>PT_Lisbon; Kampala>AE_Dubai; Lagos>AE_Dubai; Lagos>PT_Lisbon; Nairobi>AE_Dubai; Pretoria>AE_Dubai; Quatre Bornes>AE_Dubai
+GB,study countries,23,8,7,Durban>AE_Dubai; Gqeberha>AE_Dubai; Gqeberha>NL_Amsterdam; Gqeberha>PT_Lisbon; Lagos>AE_Dubai; Lagos>PT_Lisbon; Nairobi>AE_Dubai; Pretoria>AE_Dubai
+NL,17 nodes,37,4,7,Arusha>PT_Lisbon; Ebene>AE_Dubai; Ebene>GB_Slough; Ebene>PT_Lisbon
+NL,study countries,22,0,7,

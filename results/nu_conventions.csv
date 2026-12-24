@@ -1,0 +1,48 @@
+cc,city,gw,n_evidenced,variants,nu_opt,nu_con,n_vantage
+NG,Abuja,PT_Lisbon,1,direct,1,1,2
+GH,Accra,AE_Dubai,2,GB,1,1,2
+GH,Accra,GB_Slough,1,direct,1,1,2
+GH,Accra,NL_Amsterdam,2,GB,1,1,2
+GH,Accra,PT_Lisbon,2,GB,1,1,2
+TZ,Arusha,GB_Slough,1,direct,1,1,1
+TZ,Arusha,PT_Lisbon,1,NL,1,1,1
+ZA,Cape Town,AE_Dubai,4,GB | NL,2,2,7
+ZA,Cape Town,GB_Slough,4,NL | direct,2,1,7
+ZA,Cape Town,NL_Amsterdam,5,DE | ES | GB | direct,4,3,7
+ZA,Cape Town,PT_Lisbon,4,NL | direct,2,1,7
+ZA,Cape Town,PT_Sines,2,direct,1,1,7
+TZ,Dar es Salaam,GB_Slough,1,direct,1,1,1
+TZ,Dar es Salaam,PT_Lisbon,1,GB,1,1,1
+ZA,Durban,AE_Dubai,2,GB,1,1,3
+ZA,Durban,GB_Slough,3,direct,1,1,3
+ZA,Durban,NL_Amsterdam,3,DE | direct,2,1,3
+ZA,Durban,PT_Lisbon,2,DE | NL,2,2,3
+MU,Ebene,AE_Dubai,1,NL,1,1,1
+MU,Ebene,GB_Slough,1,NL,1,1,1
+MU,Ebene,NL_Amsterdam,1,direct,1,1,1
+MU,Ebene,PT_Lisbon,1,NL,1,1,1
+ZA,Gqeberha,AE_Dubai,1,GB,1,1,1
+ZA,Gqeberha,NL_Amsterdam,1,GB,1,1,1
+ZA,Gqeberha,PT_Lisbon,1,GB,1,1,1
+ZA,Johannesburg,AE_Dubai,5,GB | NL,2,2,9
+ZA,Johannesburg,GB_Slough,6,NL | direct,2,1,9
+ZA,Johannesburg,NL_Amsterdam,8,DE | GB | direct,3,2,9
+ZA,Johannesburg,PT_Lisbon,6,DE | GB | direct,3,2,9
+ZA,Johannesburg,PT_Sines,4,direct,1,1,9
+UG,Kampala,AE_Dubai,1,GB,1,1,1
+UG,Kampala,NL_Amsterdam,1,direct,1,1,1
+UG,Kampala,PT_Lisbon,1,direct,1,1,1
+UG,Kampala,PT_Sines,1,direct,1,1,1
+NG,Lagos,AE_Dubai,1,GB,1,1,2
+NG,Lagos,GB_Slough,2,direct,1,1,2
+NG,Lagos,NL_Amsterdam,2,GB | direct,2,1,2
+NG,Lagos,PT_Lisbon,2,GB,1,1,2
+KE,Nairobi,AE_Dubai,2,GB,1,1,3
+KE,Nairobi,GB_Slough,1,direct,1,1,3
+KE,Nairobi,NL_Amsterdam,1,direct,1,1,3
+KE,Nairobi,PT_Lisbon,3,GB | NL | direct,3,2,3
+KE,Nairobi,PT_Sines,1,direct,1,1,3
+ZA,Pretoria,AE_Dubai,2,GB,1,1,2
+MU,Quatre Bornes,AE_Dubai,1,GB,1,1,1
+MU,Quatre Bornes,NL_Amsterdam,1,direct,1,1,1
+MU,Quatre Bornes,PT_Lisbon,1,DE,1,1,1

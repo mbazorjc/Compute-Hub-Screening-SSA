@@ -1,0 +1,51 @@
+cc,city,gw,n_vantage,n_evidenced,L_nu1,L_nu2_opt,L_nu3_opt,L_nu2_con,L_nu3_con
+KE,Chuka,AE_Dubai,1,0,287.530805,inf,inf,inf,inf
+KE,Chuka,GB_Slough,1,0,129.303227,inf,inf,inf,inf
+KE,Chuka,NL_Amsterdam,1,0,133.002933,inf,inf,inf,inf
+KE,Chuka,PT_Lisbon,1,0,177.144457,inf,inf,inf,inf
+KE,Chuka,PT_Sines,1,0,180.4364,inf,inf,inf,inf
+KE,Nairobi,AE_Dubai,3,2,260.654494,inf,inf,inf,inf
+KE,Nairobi,GB_Slough,3,1,143.552011,inf,inf,inf,inf
+KE,Nairobi,NL_Amsterdam,3,1,131.472436,inf,inf,inf,inf
+KE,Nairobi,PT_Lisbon,3,3,168.313878,196.066897,196.801631,196.801631,inf
+KE,Nairobi,PT_Sines,3,1,174.24107,inf,inf,inf,inf
+NG,Abuja,AE_Dubai,2,0,214.203367,inf,inf,inf,inf
+NG,Abuja,GB_Slough,2,0,120.497996,inf,inf,inf,inf
+NG,Abuja,NL_Amsterdam,1,0,117.553077,inf,inf,inf,inf
+NG,Abuja,PT_Lisbon,2,1,86.088087,inf,inf,inf,inf
+NG,Abuja,PT_Sines,2,0,88.645518,inf,inf,inf,inf
+NG,Kano,AE_Dubai,1,0,233.883507,inf,inf,inf,inf
+NG,Kano,GB_Slough,1,0,113.544759,inf,inf,inf,inf
+NG,Kano,NL_Amsterdam,1,0,133.193294,inf,inf,inf,inf
+NG,Kano,PT_Lisbon,1,0,156.824548,inf,inf,inf,inf
+NG,Kano,PT_Sines,1,0,167.355441,inf,inf,inf,inf
+NG,Lagos,AE_Dubai,2,1,233.066251,inf,inf,inf,inf
+NG,Lagos,GB_Slough,2,2,104.530306,inf,inf,inf,inf
+NG,Lagos,NL_Amsterdam,2,2,110.77534,208.489121,inf,inf,inf
+NG,Lagos,PT_Lisbon,2,2,103.96728,inf,inf,inf,inf
+NG,Lagos,PT_Sines,2,0,110.864318,inf,inf,inf,inf
+ZA,Cape Town,AE_Dubai,7,4,237.683783,269.432673,inf,269.432673,inf
+ZA,Cape Town,GB_Slough,7,4,146.981025,153.769683,inf,inf,inf
+ZA,Cape Town,NL_Amsterdam,7,5,140.23032,148.386388,149.502576,149.502576,149.774543
+ZA,Cape Town,PT_Lisbon,7,4,112.5893,179.109881,inf,inf,inf
+ZA,Cape Town,PT_Sines,7,2,116.299993,inf,inf,inf,inf
+ZA,Durban,AE_Dubai,3,2,282.150142,inf,inf,inf,inf
+ZA,Durban,GB_Slough,3,3,170.074826,inf,inf,inf,inf
+ZA,Durban,NL_Amsterdam,3,3,168.187421,168.749972,inf,inf,inf
+ZA,Durban,PT_Lisbon,3,2,196.135096,199.710801,inf,199.710801,inf
+ZA,Durban,PT_Sines,2,0,204.195813,inf,inf,inf,inf
+ZA,Gqeberha,AE_Dubai,1,1,280.858886,inf,inf,inf,inf
+ZA,Gqeberha,GB_Slough,1,0,150.161291,inf,inf,inf,inf
+ZA,Gqeberha,NL_Amsterdam,1,1,155.47537,inf,inf,inf,inf
+ZA,Gqeberha,PT_Lisbon,1,1,185.010837,inf,inf,inf,inf
+ZA,Gqeberha,PT_Sines,1,0,192.270317,inf,inf,inf,inf
+ZA,Johannesburg,AE_Dubai,9,5,261.177034,288.168638,inf,288.168638,inf
+ZA,Johannesburg,GB_Slough,9,6,150.947653,168.741927,inf,inf,inf
+ZA,Johannesburg,NL_Amsterdam,9,8,163.920156,166.471848,168.127843,166.471848,inf
+ZA,Johannesburg,PT_Lisbon,9,6,128.963688,160.73853,162.252412,162.252412,inf
+ZA,Johannesburg,PT_Sines,9,4,130.915156,inf,inf,inf,inf
+ZA,Pretoria,AE_Dubai,2,2,270.182005,inf,inf,inf,inf
+ZA,Pretoria,GB_Slough,2,0,161.453223,inf,inf,inf,inf
+ZA,Pretoria,NL_Amsterdam,2,0,172.330509,inf,inf,inf,inf
+ZA,Pretoria,PT_Lisbon,2,0,129.860358,inf,inf,inf,inf
+ZA,Pretoria,PT_Sines,2,0,134.957779,inf,inf,inf,inf

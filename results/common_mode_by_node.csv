@@ -1,0 +1,71 @@
+d_max_km,city,cc,n_clusters,clusters,n_systems,systems_at_every_cluster,twoafrica_at_every_cluster,twoafrica_sole_system,single_cluster,cable_nu_demonstrable,pairs_nu1,pairs_nu2_opt,pairs_nu2_con,it_mw,it_mw_low,it_mw_high
+25,Abuja,NG,0,,0,,False,False,False,0,4,0,0,0.825,0.825,0.825
+25,Cape Town,ZA,1,Duynefontein / Melkbosstrand / Cape Town,6,2Africa; Africa Coast to Europe (ACE); Equiano; Project Waterworth; SAFE; SAT-3/WASC,True,False,True,1,4,3,1,72.0,61.5,123.0
+25,Chuka,KE,0,,0,,False,False,False,0,4,0,0,,,
+25,Durban,ZA,0,,0,,False,False,False,0,3,2,1,7.09,6.2,11.09
+25,Gqeberha,ZA,1,Gqeberha,1,2Africa,True,True,True,1,4,0,0,1.0,1.0,1.0
+25,Johannesburg,ZA,0,,0,,False,False,False,0,4,3,2,220.26,187.03,318.93
+25,Kano,NG,0,,0,,False,False,False,0,4,0,0,,,
+25,Lagos,NG,1,Lagos,8,2Africa; Africa Coast to Europe (ACE); Equiano; Glo-1; MainOne; Nigeria Cameroon Submarine Cable System (NCSCS); SAT-3/WASC; West Africa Cable System (WACS),True,False,True,1,4,0,0,52.328,44.228,74.198
+25,Nairobi,KE,0,,0,,False,False,False,0,4,1,1,21.025,15.325,25.4
+25,Pretoria,ZA,0,,0,,False,False,False,0,4,0,0,35.8,28.9,61.7
+50,Abuja,NG,0,,0,,False,False,False,0,4,0,0,0.825,0.825,0.825
+50,Cape Town,ZA,1,Duynefontein / Melkbosstrand / Cape Town,6,2Africa; Africa Coast to Europe (ACE); Equiano; Project Waterworth; SAFE; SAT-3/WASC,True,False,True,1,4,3,1,72.0,61.5,123.0
+50,Chuka,KE,0,,0,,False,False,False,0,4,0,0,,,
+50,Durban,ZA,1,Umbogintwini / Amanzimtoti,5,2Africa; Meltingpot Indianoceanic Submarine System (METISS); Project Waterworth; T3; Umoja,True,False,True,1,3,2,1,7.09,6.2,11.09
+50,Gqeberha,ZA,1,Gqeberha,1,2Africa,True,True,True,1,4,0,0,1.0,1.0,1.0
+50,Johannesburg,ZA,0,,0,,False,False,False,0,4,3,2,220.26,187.03,318.93
+50,Kano,NG,0,,0,,False,False,False,0,4,0,0,,,
+50,Lagos,NG,1,Lagos,8,2Africa; Africa Coast to Europe (ACE); Equiano; Glo-1; MainOne; Nigeria Cameroon Submarine Cable System (NCSCS); SAT-3/WASC; West Africa Cable System (WACS),True,False,True,1,4,0,0,52.328,44.228,74.198
+50,Nairobi,KE,0,,0,,False,False,False,0,4,1,1,21.025,15.325,25.4
+50,Pretoria,ZA,0,,0,,False,False,False,0,4,0,0,35.8,28.9,61.7
+100,Abuja,NG,0,,0,,False,False,False,0,4,0,0,0.825,0.825,0.825
+100,Cape Town,ZA,2,Duynefontein / Melkbosstrand / Cape Town; Yzerfontein,7,2Africa,True,False,False,1,4,3,1,72.0,61.5,123.0
+100,Chuka,KE,0,,0,,False,False,False,0,4,0,0,,,
+100,Durban,ZA,1,Umbogintwini / Amanzimtoti,5,2Africa; Meltingpot Indianoceanic Submarine System (METISS); Project Waterworth; T3; Umoja,True,False,True,1,3,2,1,7.09,6.2,11.09
+100,Gqeberha,ZA,1,Gqeberha,1,2Africa,True,True,True,1,4,0,0,1.0,1.0,1.0
+100,Johannesburg,ZA,0,,0,,False,False,False,0,4,3,2,220.26,187.03,318.93
+100,Kano,NG,0,,0,,False,False,False,0,4,0,0,,,
+100,Lagos,NG,1,Lagos,8,2Africa; Africa Coast to Europe (ACE); Equiano; Glo-1; MainOne; Nigeria Cameroon Submarine Cable System (NCSCS); SAT-3/WASC; West Africa Cable System (WACS),True,False,True,1,4,0,0,52.328,44.228,74.198
+100,Nairobi,KE,0,,0,,False,False,False,0,4,1,1,21.025,15.325,25.4
+100,Pretoria,ZA,0,,0,,False,False,False,0,4,0,0,35.8,28.9,61.7
+250,Abuja,NG,0,,0,,False,False,False,0,4,0,0,0.825,0.825,0.825
+250,Cape Town,ZA,2,Duynefontein / Melkbosstrand / Cape Town; Yzerfontein,7,2Africa,True,False,False,1,4,3,1,72.0,61.5,123.0
+250,Chuka,KE,0,,0,,False,False,False,0,4,0,0,,,
+250,Durban,ZA,2,Mtunzini; Umbogintwini / Amanzimtoti,10,,False,False,False,1,3,2,1,7.09,6.2,11.09
+250,Gqeberha,ZA,1,Gqeberha,1,2Africa,True,True,True,1,4,0,0,1.0,1.0,1.0
+250,Johannesburg,ZA,0,,0,,False,False,False,0,4,3,2,220.26,187.03,318.93
+250,Kano,NG,0,,0,,False,False,False,0,4,0,0,,,
+250,Lagos,NG,1,Lagos,8,2Africa; Africa Coast to Europe (ACE); Equiano; Glo-1; MainOne; Nigeria Cameroon Submarine Cable System (NCSCS); SAT-3/WASC; West Africa Cable System (WACS),True,False,True,1,4,0,0,52.328,44.228,74.198
+250,Nairobi,KE,0,,0,,False,False,False,0,4,1,1,21.025,15.325,25.4
+250,Pretoria,ZA,0,,0,,False,False,False,0,4,0,0,35.8,28.9,61.7
+500,Abuja,NG,0,,0,,False,False,False,0,4,0,0,0.825,0.825,0.825
+500,Cape Town,ZA,2,Duynefontein / Melkbosstrand / Cape Town; Yzerfontein,7,2Africa,True,False,False,1,4,3,1,72.0,61.5,123.0
+500,Chuka,KE,1,Mombasa / Nyali / Mtwapa,9,2Africa; Africa-1; Daraja; Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); Lower Indian Ocean Network 2 (LION2); PEACE Cable; SEACOM/Tata TGN-Eurasia; The East African Marine System (TEAMS),True,False,True,1,4,0,0,,,
+500,Durban,ZA,2,Mtunzini; Umbogintwini / Amanzimtoti,10,,False,False,False,1,3,2,1,7.09,6.2,11.09
+500,Gqeberha,ZA,1,Gqeberha,1,2Africa,True,True,True,1,4,0,0,1.0,1.0,1.0
+500,Johannesburg,ZA,1,Mtunzini,5,Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); ReuNION; SAFE; SEACOM/Tata TGN-Eurasia,False,False,True,1,4,3,2,220.26,187.03,318.93
+500,Kano,NG,0,,0,,False,False,False,0,4,0,0,,,
+500,Lagos,NG,1,Lagos,8,2Africa; Africa Coast to Europe (ACE); Equiano; Glo-1; MainOne; Nigeria Cameroon Submarine Cable System (NCSCS); SAT-3/WASC; West Africa Cable System (WACS),True,False,True,1,4,0,0,52.328,44.228,74.198
+500,Nairobi,KE,1,Mombasa / Nyali / Mtwapa,9,2Africa; Africa-1; Daraja; Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); Lower Indian Ocean Network 2 (LION2); PEACE Cable; SEACOM/Tata TGN-Eurasia; The East African Marine System (TEAMS),True,False,True,1,4,1,1,21.025,15.325,25.4
+500,Pretoria,ZA,1,Mtunzini,5,Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); ReuNION; SAFE; SEACOM/Tata TGN-Eurasia,False,False,True,1,4,0,0,35.8,28.9,61.7
+750,Abuja,NG,2,Kwa Ibo; Lagos,8,2Africa,True,False,False,1,4,0,0,0.825,0.825,0.825
+750,Cape Town,ZA,3,Duynefontein / Melkbosstrand / Cape Town; Gqeberha; Yzerfontein,7,2Africa,True,False,False,1,4,3,1,72.0,61.5,123.0
+750,Chuka,KE,1,Mombasa / Nyali / Mtwapa,9,2Africa; Africa-1; Daraja; Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); Lower Indian Ocean Network 2 (LION2); PEACE Cable; SEACOM/Tata TGN-Eurasia; The East African Marine System (TEAMS),True,False,True,1,4,0,0,,,
+750,Durban,ZA,3,Gqeberha; Mtunzini; Umbogintwini / Amanzimtoti,10,,False,False,False,1,3,2,1,7.09,6.2,11.09
+750,Gqeberha,ZA,4,Duynefontein / Melkbosstrand / Cape Town; Gqeberha; Umbogintwini / Amanzimtoti; Yzerfontein,10,2Africa,True,False,False,1,4,0,0,1.0,1.0,1.0
+750,Johannesburg,ZA,2,Mtunzini; Umbogintwini / Amanzimtoti,10,,False,False,False,1,4,3,2,220.26,187.03,318.93
+750,Kano,NG,0,,0,,False,False,False,0,4,0,0,,,
+750,Lagos,NG,2,Kwa Ibo; Lagos,8,2Africa,True,False,False,1,4,0,0,52.328,44.228,74.198
+750,Nairobi,KE,1,Mombasa / Nyali / Mtwapa,9,2Africa; Africa-1; Daraja; Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); Lower Indian Ocean Network 2 (LION2); PEACE Cable; SEACOM/Tata TGN-Eurasia; The East African Marine System (TEAMS),True,False,True,1,4,1,1,21.025,15.325,25.4
+750,Pretoria,ZA,2,Mtunzini; Umbogintwini / Amanzimtoti,10,,False,False,False,1,4,0,0,35.8,28.9,61.7
+1000,Abuja,NG,2,Kwa Ibo; Lagos,8,2Africa,True,False,False,1,4,0,0,0.825,0.825,0.825
+1000,Cape Town,ZA,3,Duynefontein / Melkbosstrand / Cape Town; Gqeberha; Yzerfontein,7,2Africa,True,False,False,1,4,3,1,72.0,61.5,123.0
+1000,Chuka,KE,1,Mombasa / Nyali / Mtwapa,9,2Africa; Africa-1; Daraja; Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); Lower Indian Ocean Network 2 (LION2); PEACE Cable; SEACOM/Tata TGN-Eurasia; The East African Marine System (TEAMS),True,False,True,1,4,0,0,,,
+1000,Durban,ZA,3,Gqeberha; Mtunzini; Umbogintwini / Amanzimtoti,10,,False,False,False,1,3,2,1,7.09,6.2,11.09
+1000,Gqeberha,ZA,5,Duynefontein / Melkbosstrand / Cape Town; Gqeberha; Mtunzini; Umbogintwini / Amanzimtoti; Yzerfontein,14,,False,False,False,1,4,0,0,1.0,1.0,1.0
+1000,Johannesburg,ZA,3,Gqeberha; Mtunzini; Umbogintwini / Amanzimtoti,10,,False,False,False,1,4,3,2,220.26,187.03,318.93
+1000,Kano,NG,2,Kwa Ibo; Lagos,8,2Africa,True,False,False,1,4,0,0,,,
+1000,Lagos,NG,2,Kwa Ibo; Lagos,8,2Africa,True,False,False,1,4,0,0,52.328,44.228,74.198
+1000,Nairobi,KE,1,Mombasa / Nyali / Mtwapa,9,2Africa; Africa-1; Daraja; Djibouti Africa Regional Express 1 (DARE 1); Eastern Africa Submarine System (EASSy); Lower Indian Ocean Network 2 (LION2); PEACE Cable; SEACOM/Tata TGN-Eurasia; The East African Marine System (TEAMS),True,False,True,1,4,1,1,21.025,15.325,25.4
+1000,Pretoria,ZA,3,Gqeberha; Mtunzini; Umbogintwini / Amanzimtoti,10,,False,False,False,1,4,0,0,35.8,28.9,61.7

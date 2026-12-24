@@ -1,0 +1,17 @@
+ix_id,name,city,country,region_continent
+1,Equinix Ashburn,Ashburn,US,North America
+18,LINX LON1,London,GB,Europe
+26,AMS-IX,Amsterdam,NL,Europe
+31,DE-CIX Frankfurt,Frankfurt,DE,Europe
+53,LONAP,London,GB,Europe
+64,NL-ix,"Amsterdam, Rotterdam, Brussels, Luxembourg, Frankfurt, Düsseldorf, Berlin, Dublin, London, Copenhagen, Paris, Marseille",NL,Europe
+72,GigaPIX - LAN 1,Lisbon,PT,Europe
+321,LINX LON2,London,GB,Europe
+587,UAE-IX,Dubai,AE,Middle East
+804,DE-CIX New York,New York,US,North America
+866,SH-IX,Fujairah,AE,Middle East
+1277,DE-CIX Madrid,Madrid,ES,Europe
+1842,Speed-IX,Dronten,NL,Europe
+2531,DE-CIX Lisbon,Lisbon,PT,Europe
+3512,Frys-IX,Fryslân,NL,Europe
+3789,ERA-IX Amsterdam,Amsterdam,NL,Europe

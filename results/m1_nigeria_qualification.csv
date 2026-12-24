@@ -1,0 +1,225 @@
+gateway_set,day,estimator,lambda_ms,nigerian_nodes_two_paths,pairs,lagos_threshold_ms
+G5,2026-12-02,nu_opt,50,none,,208.489121
+G5,2026-12-02,nu_con,50,none,,inf
+G5,2026-12-02,nu_opt,100,none,,208.489121
+G5,2026-12-02,nu_con,100,none,,inf
+G5,2026-12-02,nu_opt,150,none,,208.489121
+G5,2026-12-02,nu_con,150,none,,inf
+G5,2026-12-02,nu_opt,200,none,,208.489121
+G5,2026-12-02,nu_con,200,none,,inf
+G5,2026-12-02,nu_opt,250,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5,2026-12-02,nu_con,250,none,,inf
+G5,2026-12-02,nu_opt,400,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5,2026-12-02,nu_con,400,none,,inf
+G5,2026-12-02,nu_opt,800,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5,2026-12-02,nu_con,800,none,,inf
+G5,2026-12-10,nu_opt,50,none,,202.399971
+G5,2026-12-10,nu_con,50,none,,inf
+G5,2026-12-10,nu_opt,100,none,,202.399971
+G5,2026-12-10,nu_con,100,none,,inf
+G5,2026-12-10,nu_opt,150,none,,202.399971
+G5,2026-12-10,nu_con,150,none,,inf
+G5,2026-12-10,nu_opt,200,none,,202.399971
+G5,2026-12-10,nu_con,200,none,,inf
+G5,2026-12-10,nu_opt,250,Lagos,Lagos>NL_Amsterdam (202.4),202.399971
+G5,2026-12-10,nu_con,250,none,,inf
+G5,2026-12-10,nu_opt,400,Lagos,Lagos>NL_Amsterdam (202.4),202.399971
+G5,2026-12-10,nu_con,400,none,,inf
+G5,2026-12-10,nu_opt,800,Lagos,Lagos>NL_Amsterdam (202.4),202.399971
+G5,2026-12-10,nu_con,800,none,,inf
+G5,2026-12-13,nu_opt,50,none,,197.766409
+G5,2026-12-13,nu_con,50,none,,inf
+G5,2026-12-13,nu_opt,100,none,,197.766409
+G5,2026-12-13,nu_con,100,none,,inf
+G5,2026-12-13,nu_opt,150,none,,197.766409
+G5,2026-12-13,nu_con,150,none,,inf
+G5,2026-12-13,nu_opt,200,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5,2026-12-13,nu_con,200,none,,inf
+G5,2026-12-13,nu_opt,250,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5,2026-12-13,nu_con,250,none,,inf
+G5,2026-12-13,nu_opt,400,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5,2026-12-13,nu_con,400,none,,inf
+G5,2026-12-13,nu_opt,800,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5,2026-12-13,nu_con,800,none,,inf
+G5,2026-12-16,nu_opt,50,none,,202.400632
+G5,2026-12-16,nu_con,50,none,,inf
+G5,2026-12-16,nu_opt,100,none,,202.400632
+G5,2026-12-16,nu_con,100,none,,inf
+G5,2026-12-16,nu_opt,150,none,,202.400632
+G5,2026-12-16,nu_con,150,none,,inf
+G5,2026-12-16,nu_opt,200,none,,202.400632
+G5,2026-12-16,nu_con,200,none,,inf
+G5,2026-12-16,nu_opt,250,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5,2026-12-16,nu_con,250,none,,inf
+G5,2026-12-16,nu_opt,400,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5,2026-12-16,nu_con,400,none,,inf
+G5,2026-12-16,nu_opt,800,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5,2026-12-16,nu_con,800,none,,inf
+G5+DubaiASN,2026-12-02,nu_opt,50,none,,208.489121
+G5+DubaiASN,2026-12-02,nu_con,50,none,,inf
+G5+DubaiASN,2026-12-02,nu_opt,100,none,,208.489121
+G5+DubaiASN,2026-12-02,nu_con,100,none,,inf
+G5+DubaiASN,2026-12-02,nu_opt,150,none,,208.489121
+G5+DubaiASN,2026-12-02,nu_con,150,none,,inf
+G5+DubaiASN,2026-12-02,nu_opt,200,none,,208.489121
+G5+DubaiASN,2026-12-02,nu_con,200,none,,inf
+G5+DubaiASN,2026-12-02,nu_opt,250,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5+DubaiASN,2026-12-02,nu_con,250,none,,inf
+G5+DubaiASN,2026-12-02,nu_opt,400,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5+DubaiASN,2026-12-02,nu_con,400,none,,inf
+G5+DubaiASN,2026-12-02,nu_opt,800,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5+DubaiASN,2026-12-02,nu_con,800,none,,inf
+G5+DubaiASN,2026-12-10,nu_opt,50,none,,202.399971
+G5+DubaiASN,2026-12-10,nu_con,50,none,,287.331074
+G5+DubaiASN,2026-12-10,nu_opt,100,none,,202.399971
+G5+DubaiASN,2026-12-10,nu_con,100,none,,287.331074
+G5+DubaiASN,2026-12-10,nu_opt,150,none,,202.399971
+G5+DubaiASN,2026-12-10,nu_con,150,none,,287.331074
+G5+DubaiASN,2026-12-10,nu_opt,200,none,,202.399971
+G5+DubaiASN,2026-12-10,nu_con,200,none,,287.331074
+G5+DubaiASN,2026-12-10,nu_opt,250,Lagos,Lagos>NL_Amsterdam (202.4),202.399971
+G5+DubaiASN,2026-12-10,nu_con,250,none,,287.331074
+G5+DubaiASN,2026-12-10,nu_opt,400,Lagos,Lagos>AE_Dubai_AS15802 (287.3); Lagos>NL_Amsterdam (202.4),202.399971
+G5+DubaiASN,2026-12-10,nu_con,400,Lagos,Lagos>AE_Dubai_AS15802 (287.3),287.331074
+G5+DubaiASN,2026-12-10,nu_opt,800,Lagos,Lagos>AE_Dubai_AS15802 (287.3); Lagos>NL_Amsterdam (202.4),202.399971
+G5+DubaiASN,2026-12-10,nu_con,800,Lagos,Lagos>AE_Dubai_AS15802 (287.3),287.331074
+G5+DubaiASN,2026-12-13,nu_opt,50,none,,197.766409
+G5+DubaiASN,2026-12-13,nu_con,50,none,,inf
+G5+DubaiASN,2026-12-13,nu_opt,100,none,,197.766409
+G5+DubaiASN,2026-12-13,nu_con,100,none,,inf
+G5+DubaiASN,2026-12-13,nu_opt,150,none,,197.766409
+G5+DubaiASN,2026-12-13,nu_con,150,none,,inf
+G5+DubaiASN,2026-12-13,nu_opt,200,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+DubaiASN,2026-12-13,nu_con,200,none,,inf
+G5+DubaiASN,2026-12-13,nu_opt,250,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+DubaiASN,2026-12-13,nu_con,250,none,,inf
+G5+DubaiASN,2026-12-13,nu_opt,400,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+DubaiASN,2026-12-13,nu_con,400,none,,inf
+G5+DubaiASN,2026-12-13,nu_opt,800,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+DubaiASN,2026-12-13,nu_con,800,none,,inf
+G5+DubaiASN,2026-12-16,nu_opt,50,none,,202.400632
+G5+DubaiASN,2026-12-16,nu_con,50,none,,inf
+G5+DubaiASN,2026-12-16,nu_opt,100,none,,202.400632
+G5+DubaiASN,2026-12-16,nu_con,100,none,,inf
+G5+DubaiASN,2026-12-16,nu_opt,150,none,,202.400632
+G5+DubaiASN,2026-12-16,nu_con,150,none,,inf
+G5+DubaiASN,2026-12-16,nu_opt,200,none,,202.400632
+G5+DubaiASN,2026-12-16,nu_con,200,none,,inf
+G5+DubaiASN,2026-12-16,nu_opt,250,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5+DubaiASN,2026-12-16,nu_con,250,none,,inf
+G5+DubaiASN,2026-12-16,nu_opt,400,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5+DubaiASN,2026-12-16,nu_con,400,none,,inf
+G5+DubaiASN,2026-12-16,nu_opt,800,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5+DubaiASN,2026-12-16,nu_con,800,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_opt,50,none,,208.489121
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_con,50,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_opt,100,none,,208.489121
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_con,100,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_opt,150,none,,208.489121
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_con,150,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_opt,200,none,,208.489121
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_con,200,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_opt,250,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_con,250,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_opt,400,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_con,400,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_opt,800,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5+DubaiASN+FR/PA/MA,2026-12-02,nu_con,800,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_opt,50,none,,202.399971
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_con,50,none,,287.331074
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_opt,100,none,,202.399971
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_con,100,none,,287.331074
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_opt,150,none,,202.399971
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_con,150,none,,287.331074
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_opt,200,none,,202.399971
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_con,200,none,,287.331074
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_opt,250,Lagos,Lagos>NL_Amsterdam (202.4),202.399971
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_con,250,none,,287.331074
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_opt,400,Lagos,Lagos>AE_Dubai_AS15802 (287.3); Lagos>NL_Amsterdam (202.4),202.399971
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_con,400,Lagos,Lagos>AE_Dubai_AS15802 (287.3),287.331074
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_opt,800,Lagos,Lagos>AE_Dubai_AS15802 (287.3); Lagos>NL_Amsterdam (202.4),202.399971
+G5+DubaiASN+FR/PA/MA,2026-12-10,nu_con,800,Lagos,Lagos>AE_Dubai_AS15802 (287.3),287.331074
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_opt,50,none,,197.766409
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_con,50,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_opt,100,none,,197.766409
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_con,100,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_opt,150,none,,197.766409
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_con,150,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_opt,200,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_con,200,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_opt,250,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_con,250,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_opt,400,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_con,400,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_opt,800,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+DubaiASN+FR/PA/MA,2026-12-13,nu_con,800,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_opt,50,none,,202.400632
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_con,50,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_opt,100,none,,202.400632
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_con,100,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_opt,150,none,,202.400632
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_con,150,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_opt,200,none,,202.400632
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_con,200,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_opt,250,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_con,250,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_opt,400,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_con,400,none,,inf
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_opt,800,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5+DubaiASN+FR/PA/MA,2026-12-16,nu_con,800,none,,inf
+G5+Dubai6,2026-12-02,nu_opt,50,none,,208.489121
+G5+Dubai6,2026-12-02,nu_con,50,none,,inf
+G5+Dubai6,2026-12-02,nu_opt,100,none,,208.489121
+G5+Dubai6,2026-12-02,nu_con,100,none,,inf
+G5+Dubai6,2026-12-02,nu_opt,150,none,,208.489121
+G5+Dubai6,2026-12-02,nu_con,150,none,,inf
+G5+Dubai6,2026-12-02,nu_opt,200,none,,208.489121
+G5+Dubai6,2026-12-02,nu_con,200,none,,inf
+G5+Dubai6,2026-12-02,nu_opt,250,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5+Dubai6,2026-12-02,nu_con,250,none,,inf
+G5+Dubai6,2026-12-02,nu_opt,400,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5+Dubai6,2026-12-02,nu_con,400,none,,inf
+G5+Dubai6,2026-12-02,nu_opt,800,Lagos,Lagos>NL_Amsterdam (208.5),208.489121
+G5+Dubai6,2026-12-02,nu_con,800,none,,inf
+G5+Dubai6,2026-12-10,nu_opt,50,none,,202.399971
+G5+Dubai6,2026-12-10,nu_con,50,none,,287.331074
+G5+Dubai6,2026-12-10,nu_opt,100,none,,202.399971
+G5+Dubai6,2026-12-10,nu_con,100,none,,287.331074
+G5+Dubai6,2026-12-10,nu_opt,150,none,,202.399971
+G5+Dubai6,2026-12-10,nu_con,150,none,,287.331074
+G5+Dubai6,2026-12-10,nu_opt,200,none,,202.399971
+G5+Dubai6,2026-12-10,nu_con,200,none,,287.331074
+G5+Dubai6,2026-12-10,nu_opt,250,Lagos,Lagos>NL_Amsterdam (202.4),202.399971
+G5+Dubai6,2026-12-10,nu_con,250,none,,287.331074
+G5+Dubai6,2026-12-10,nu_opt,400,Lagos,Lagos>AE_Dubai_AS15802 (287.3); Lagos>NL_Amsterdam (202.4),202.399971
+G5+Dubai6,2026-12-10,nu_con,400,Lagos,Lagos>AE_Dubai_AS15802 (287.3),287.331074
+G5+Dubai6,2026-12-10,nu_opt,800,Lagos,Lagos>AE_Dubai_AS15802 (287.3); Lagos>NL_Amsterdam (202.4),202.399971
+G5+Dubai6,2026-12-10,nu_con,800,Lagos,Lagos>AE_Dubai_AS15802 (287.3),287.331074
+G5+Dubai6,2026-12-13,nu_opt,50,none,,197.766409
+G5+Dubai6,2026-12-13,nu_con,50,none,,inf
+G5+Dubai6,2026-12-13,nu_opt,100,none,,197.766409
+G5+Dubai6,2026-12-13,nu_con,100,none,,inf
+G5+Dubai6,2026-12-13,nu_opt,150,none,,197.766409
+G5+Dubai6,2026-12-13,nu_con,150,none,,inf
+G5+Dubai6,2026-12-13,nu_opt,200,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+Dubai6,2026-12-13,nu_con,200,none,,inf
+G5+Dubai6,2026-12-13,nu_opt,250,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+Dubai6,2026-12-13,nu_con,250,none,,inf
+G5+Dubai6,2026-12-13,nu_opt,400,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+Dubai6,2026-12-13,nu_con,400,none,,inf
+G5+Dubai6,2026-12-13,nu_opt,800,Lagos,Lagos>NL_Amsterdam (197.8),197.766409
+G5+Dubai6,2026-12-13,nu_con,800,none,,inf
+G5+Dubai6,2026-12-16,nu_opt,50,none,,202.400632
+G5+Dubai6,2026-12-16,nu_con,50,none,,inf
+G5+Dubai6,2026-12-16,nu_opt,100,none,,202.400632
+G5+Dubai6,2026-12-16,nu_con,100,none,,inf
+G5+Dubai6,2026-12-16,nu_opt,150,none,,202.400632
+G5+Dubai6,2026-12-16,nu_con,150,none,,inf
+G5+Dubai6,2026-12-16,nu_opt,200,none,,202.400632
+G5+Dubai6,2026-12-16,nu_con,200,none,,inf
+G5+Dubai6,2026-12-16,nu_opt,250,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5+Dubai6,2026-12-16,nu_con,250,none,,inf
+G5+Dubai6,2026-12-16,nu_opt,400,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5+Dubai6,2026-12-16,nu_con,400,none,,inf
+G5+Dubai6,2026-12-16,nu_opt,800,Lagos,Lagos>NL_Amsterdam (202.4),202.400632
+G5+Dubai6,2026-12-16,nu_con,800,none,,inf

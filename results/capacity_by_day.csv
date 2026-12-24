@@ -1,0 +1,25 @@
+day,lambda_ms,estimator,pairs,nodes,n_nodes,it_mw,it_mw_low,it_mw_high,pair_list,share_of_built
+2026-12-02,150,nu_opt,1,Cape Town,1,72.0,61.5,123.0,,0.1755
+2026-12-02,150,nu_con,1,Cape Town,1,72.0,61.5,123.0,,0.1755
+2026-12-02,200,nu_opt,9,Cape Town; Durban; Johannesburg; Nairobi,4,320.375,270.055,478.42,,0.7808
+2026-12-02,200,nu_con,5,Cape Town; Durban; Johannesburg; Nairobi,4,320.375,270.055,478.42,,0.7808
+2026-12-02,250,nu_opt,10,Cape Town; Durban; Johannesburg; Lagos; Nairobi,5,372.703,314.283,552.618,,0.9083
+2026-12-02,250,nu_con,5,Cape Town; Durban; Johannesburg; Nairobi,4,320.375,270.055,478.42,,0.7808
+2026-12-10,150,nu_opt,1,Cape Town,1,72.0,61.5,123.0,Cape Town>NL_Amsterdam,0.1755
+2026-12-10,150,nu_con,0,,0,0.0,0.0,0.0,,0.0
+2026-12-10,200,nu_opt,8,Cape Town; Durban; Johannesburg; Nairobi,4,320.375,270.055,478.42,Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Nairobi>PT_Lisbon,0.7808
+2026-12-10,200,nu_con,2,Cape Town; Johannesburg,2,292.26,248.53,441.93,Cape Town>NL_Amsterdam; Johannesburg>NL_Amsterdam,0.7123
+2026-12-10,250,nu_opt,10,Cape Town; Durban; Johannesburg; Lagos; Nairobi,5,372.703,314.283,552.618,Cape Town>GB_Slough; Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>GB_Slough; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Lagos>NL_Amsterdam; Nairobi>PT_Lisbon,0.9083
+2026-12-10,250,nu_con,3,Cape Town; Durban; Johannesburg,3,299.35,254.73,453.02,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam,0.7295
+2026-12-13,150,nu_opt,1,Cape Town,1,72.0,61.5,123.0,Cape Town>NL_Amsterdam,0.1755
+2026-12-13,150,nu_con,0,,0,0.0,0.0,0.0,,0.0
+2026-12-13,200,nu_opt,7,Cape Town; Durban; Johannesburg; Lagos; Nairobi,5,372.703,314.283,552.618,Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Lagos>NL_Amsterdam; Nairobi>PT_Lisbon,0.9083
+2026-12-13,200,nu_con,3,Cape Town; Johannesburg; Nairobi,3,313.285,263.855,467.33,Cape Town>NL_Amsterdam; Johannesburg>NL_Amsterdam; Nairobi>PT_Lisbon,0.7635
+2026-12-13,250,nu_opt,8,Cape Town; Durban; Johannesburg; Lagos; Nairobi,5,372.703,314.283,552.618,Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Lagos>NL_Amsterdam; Nairobi>PT_Lisbon,0.9083
+2026-12-13,250,nu_con,4,Cape Town; Durban; Johannesburg; Nairobi,4,320.375,270.055,478.42,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Nairobi>PT_Lisbon,0.7808
+2026-12-16,150,nu_opt,0,,0,0.0,0.0,0.0,,0.0
+2026-12-16,150,nu_con,0,,0,0.0,0.0,0.0,,0.0
+2026-12-16,200,nu_opt,6,Cape Town; Durban; Johannesburg; Nairobi,4,320.375,270.055,478.42,Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Nairobi>PT_Lisbon,0.7808
+2026-12-16,200,nu_con,2,Cape Town; Nairobi,2,93.025,76.825,148.4,Cape Town>NL_Amsterdam; Nairobi>PT_Lisbon,0.2267
+2026-12-16,250,nu_opt,8,Cape Town; Durban; Johannesburg; Lagos; Nairobi,5,372.703,314.283,552.618,Cape Town>NL_Amsterdam; Cape Town>PT_Lisbon; Durban>NL_Amsterdam; Durban>PT_Lisbon; Johannesburg>NL_Amsterdam; Johannesburg>PT_Lisbon; Lagos>NL_Amsterdam; Nairobi>PT_Lisbon,0.9083
+2026-12-16,250,nu_con,3,Cape Town; Durban; Nairobi,3,100.115,83.025,159.49,Cape Town>NL_Amsterdam; Durban>PT_Lisbon; Nairobi>PT_Lisbon,0.244

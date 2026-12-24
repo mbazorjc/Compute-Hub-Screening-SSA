@@ -1,0 +1,12 @@
+model,n,r2,r2_adj,k,ci95_lo,ci95_hi
+gateway,193,0.621,0.613,5.0,,
+node,193,0.19,0.1164,17.0,,
+gateway + node,193,0.8139,0.7922,21.0,,
+gateway x node,193,0.8844,0.7944,85.0,,
+gateway x node + distance,193,0.8908,0.804,86.0,,
+distance,193,0.007,0.0018,2.0,0.0,0.2052
+gateway + distance,193,0.6764,0.6677,6.0,,
+"distance, Dubai excluded",154,0.2165,0.2113,2.0,0.0135,0.5465
+"gateway, Dubai excluded",154,0.0114,-0.0083,4.0,,
+"gateway + distance, Dubai excluded",154,0.2608,0.241,5.0,,
+"distance, share of within-gateway variance",193,0.1461,,,0.0053,0.4307

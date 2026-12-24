@@ -1,0 +1,28 @@
+city,publisher,mw,basis,as_of,url,used,note
+Lagos,Knight Frank Data Centre Atlas 2026,19.0,live IT,2026,https://www.knightfrank.co.uk/site-assets/research/report-pdfs/data-centres/data-centre-atlas-2026.pdf,1,
+Lagos,DC Atlas,54.0,live capacity,2026-12-01,https://dcatlas.io/en/data-centers/nigeria,1,
+Lagos,Structure Research,60.8,"critical IT, 2026 capacity",2026-08,https://datacentreresearch.com/markets/lagos,1,"46.8 MW operational in 2025, same publisher"
+Lagos,"Estate Intel, relayed",78.6,live capacity,2026-07,https://safeguard.sh/resources/blog/africa-data-centre-growth-2026-south-africa-nigeria-kenya-egypt,1,second-hand; original report not opened
+Lagos,Mordor Intelligence DCI,153.3,"tracker count of operating capacity, term not defined",2026-11-16,https://www.mordorintelligence.com/dci/africa-data-center-list,1,includes one 66.7 MW Ikeja record and LOS1 at its full design
+Lagos,Baxtel,40.0,"total MW, undated",n.d.,https://baxtel.com/data-center/lagos,0,"not stated as IT load, no date"
+Abuja,"Lineserve list, citing Galaxy Backbone",0.825,IT load of one facility,2026-09,https://www.lineserve.net/blog/datacenters-in-nigeria,1,floor: three other Abuja facilities publish no figure
+Abuja,Galaxy Backbone website,10.0,"power capacity, ""10 MW+""",2026-11,https://gbb.com.ng/data-center/,0,"power capacity, not IT load; conflicts with 0.825 MW"
+Kano,no published figure,,,,https://www.lineserve.net/blog/datacenters-in-nigeria,0,"one government site; racks published, IT load not"
+Nairobi,DC Market Insights,12.0,"operational, operator-stated",2026-12,https://www.dcmarketinsights.com/data/data-centers/kenya,1,Africa Data Centres 7.5 plus iXAfrica 4.5
+Nairobi,"Entelligencia, sum of four sites",15.325,"live or built, by site",2026-09-07,https://entelligencia.report/kenya-morocco-nigeria,1,6.4 + 0.825 + 4.5 + 3.6; summed here
+Nairobi,Knight Frank Data Centre Atlas 2026,16.0,live IT,2026,https://www.knightfrank.co.uk/site-assets/research/report-pdfs/data-centres/data-centre-atlas-2026.pdf,1,
+Nairobi,Mordor Intelligence DCI,20.5,"tracker count of operating capacity, term not defined",2026-11-16,https://www.mordorintelligence.com/dci/africa-data-center-list,1,
+Chuka,no published figure,,,,,0,no commercial data centre found; anchor is on a campus-scale network
+Johannesburg,Knight Frank Data Centre Atlas 2026,222.0,live IT,2026,https://www.knightfrank.co.uk/site-assets/research/report-pdfs/data-centres/data-centre-atlas-2026.pdf,1,market boundary not stated
+Johannesburg,Mordor Intelligence DCI,282.7,"tracker count of operating capacity, term not defined",2026-11,https://www.mordorintelligence.com/dci/south-africa-data-center-list,1,"excludes Centurion, Midrand, Ekurhuleni and Kempton Park"
+Johannesburg,DC Atlas,387.0,live capacity,2026-12,https://dcatlas.io/en/data-centers/south-africa,1,probably includes Centurion
+Cape Town,datacentres.com,65.0,operational,2026,https://www.datacentres.com/markets/cape-town,1,original source not stated in the text seen
+Cape Town,DC Market Insights,68.5,"operational, IT and total mixed",2026-12,https://www.dcmarketinsights.com/data/data-centers/south-africa,1,
+Cape Town,DC Atlas,73.0,live capacity,2026-12,https://dcatlas.io/en/data-centers/south-africa,1,
+Cape Town,Mordor Intelligence DCI,139.0,"tracker count of operating capacity, term not defined",2026-11,https://www.mordorintelligence.com/dci/south-africa-data-center-list,1,includes 50 MW estimated for AWS
+Durban,DC Market Insights,10.0,"operational, IT and total mixed",2026-12,https://www.dcmarketinsights.com/data/data-centers/south-africa,1,OADC 8 plus Teraco 2
+Durban,Mordor Intelligence DCI,10.7,"tracker count of operating capacity, term not defined",2026-11,https://www.mordorintelligence.com/dci/south-africa-data-center-list,1,includes Umhlanga
+Pretoria,DC Market Insights,35.0,"operational, operator-stated",2026-12,https://www.dcmarketinsights.com/data/data-centers/south-africa,1,Centurion; the operator describes 35 MW as load on completion
+Pretoria,Mordor Intelligence DCI,54.9,"tracker count of operating capacity, term not defined",2026-11,https://www.mordorintelligence.com/dci/south-africa-data-center-list,1,Centurion
+Gqeberha,DC Market Insights,1.0,"operational, total",2026-12,https://www.dcmarketinsights.com/data/data-centers/south-africa,1,OADC PLZ1
+Gqeberha,Mordor Intelligence DCI,1.3,"tracker count of operating capacity, term not defined",2026-11,https://www.mordorintelligence.com/dci/south-africa-data-center-list,1,

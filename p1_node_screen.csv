@@ -1,0 +1,281 @@
+day,node,cc,lambda_ms,n_gateways_nu1,n_gateways_nu2_opt,n_gateways_nu2_con,n_gateways_untested,eligible_nu1,eligible_nu2_opt,eligible_nu2_con,it_mw,it_mw_low,it_mw_high,clusters_500km,twoafrica_every_cluster_500km,single_cluster_500km,cable_disjoint_paths_demonstrable
+2026-12-02,Lagos,NG,50,0,0,0,0,False,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-02,Lagos,NG,100,0,0,0,0,False,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-02,Lagos,NG,150,4,0,0,1,True,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-02,Lagos,NG,200,4,0,0,1,True,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-02,Lagos,NG,250,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-02,Lagos,NG,400,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-02,Lagos,NG,800,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-02,Abuja,NG,50,0,0,0,0,False,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-02,Abuja,NG,100,2,0,0,2,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-02,Abuja,NG,150,4,0,0,4,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-02,Abuja,NG,200,4,0,0,4,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-02,Abuja,NG,250,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-02,Abuja,NG,400,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-02,Abuja,NG,800,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-02,Kano,NG,50,0,0,0,0,False,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-02,Kano,NG,100,0,0,0,0,False,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-02,Kano,NG,150,2,0,0,2,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-02,Kano,NG,200,4,0,0,4,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-02,Kano,NG,250,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-02,Kano,NG,400,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-02,Kano,NG,800,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-02,Nairobi,KE,50,0,0,0,0,False,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-02,Nairobi,KE,100,0,0,0,0,False,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-02,Nairobi,KE,150,2,0,0,2,True,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-02,Nairobi,KE,200,4,1,1,3,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-02,Nairobi,KE,250,4,1,1,3,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-02,Nairobi,KE,400,5,1,1,3,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-02,Nairobi,KE,800,5,1,1,3,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-02,Chuka,KE,50,0,0,0,0,False,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-02,Chuka,KE,100,0,0,0,0,False,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-02,Chuka,KE,150,2,0,0,2,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-02,Chuka,KE,200,4,0,0,4,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-02,Chuka,KE,250,4,0,0,4,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-02,Chuka,KE,400,5,0,0,5,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-02,Chuka,KE,800,5,0,0,5,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-02,Cape Town,ZA,50,0,0,0,0,False,False,False,72.0,61.5,123.0,2,True,False,1
+2026-12-02,Cape Town,ZA,100,0,0,0,0,False,False,False,72.0,61.5,123.0,2,True,False,1
+2026-12-02,Cape Town,ZA,150,4,1,1,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-02,Cape Town,ZA,200,4,3,1,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-02,Cape Town,ZA,250,5,3,1,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-02,Cape Town,ZA,400,5,4,2,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-02,Cape Town,ZA,800,5,4,2,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-02,Johannesburg,ZA,50,0,0,0,0,False,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-02,Johannesburg,ZA,100,0,0,0,0,False,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-02,Johannesburg,ZA,150,2,0,0,0,True,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-02,Johannesburg,ZA,200,4,3,2,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-02,Johannesburg,ZA,250,4,3,2,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-02,Johannesburg,ZA,400,5,4,3,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-02,Johannesburg,ZA,800,5,4,3,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-02,Durban,ZA,50,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-02,Durban,ZA,100,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-02,Durban,ZA,150,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-02,Durban,ZA,200,3,2,1,0,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-02,Durban,ZA,250,4,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-02,Durban,ZA,400,5,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-02,Durban,ZA,800,5,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-02,Pretoria,ZA,50,0,0,0,0,False,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-02,Pretoria,ZA,100,0,0,0,0,False,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-02,Pretoria,ZA,150,2,0,0,2,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-02,Pretoria,ZA,200,4,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-02,Pretoria,ZA,250,4,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-02,Pretoria,ZA,400,5,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-02,Pretoria,ZA,800,5,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-02,Gqeberha,ZA,50,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-02,Gqeberha,ZA,100,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-02,Gqeberha,ZA,150,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-02,Gqeberha,ZA,200,4,0,0,4,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-02,Gqeberha,ZA,250,4,0,0,4,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-02,Gqeberha,ZA,400,5,0,0,5,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-02,Gqeberha,ZA,800,5,0,0,5,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-10,Lagos,NG,50,0,0,0,0,False,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-10,Lagos,NG,100,0,0,0,0,False,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-10,Lagos,NG,150,4,0,0,1,True,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-10,Lagos,NG,200,4,0,0,1,True,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-10,Lagos,NG,250,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-10,Lagos,NG,400,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-10,Lagos,NG,800,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-10,Abuja,NG,50,0,0,0,0,False,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-10,Abuja,NG,100,2,0,0,2,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-10,Abuja,NG,150,4,0,0,4,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-10,Abuja,NG,200,4,0,0,4,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-10,Abuja,NG,250,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-10,Abuja,NG,400,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-10,Abuja,NG,800,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-10,Kano,NG,50,0,0,0,0,False,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-10,Kano,NG,100,0,0,0,0,False,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-10,Kano,NG,150,2,0,0,2,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-10,Kano,NG,200,4,0,0,4,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-10,Kano,NG,250,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-10,Kano,NG,400,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-10,Kano,NG,800,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-10,Nairobi,KE,50,0,0,0,0,False,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-10,Nairobi,KE,100,0,0,0,0,False,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-10,Nairobi,KE,150,2,0,0,1,True,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-10,Nairobi,KE,200,4,1,0,2,True,True,False,21.025,15.325,25.4,1,True,True,1
+2026-12-10,Nairobi,KE,250,4,1,0,2,True,True,False,21.025,15.325,25.4,1,True,True,1
+2026-12-10,Nairobi,KE,400,5,1,0,2,True,True,False,21.025,15.325,25.4,1,True,True,1
+2026-12-10,Nairobi,KE,800,5,1,0,2,True,True,False,21.025,15.325,25.4,1,True,True,1
+2026-12-10,Chuka,KE,50,0,0,0,0,False,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-10,Chuka,KE,100,0,0,0,0,False,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-10,Chuka,KE,150,2,0,0,2,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-10,Chuka,KE,200,4,0,0,4,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-10,Chuka,KE,250,4,0,0,4,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-10,Chuka,KE,400,5,0,0,5,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-10,Chuka,KE,800,5,0,0,5,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-10,Cape Town,ZA,50,0,0,0,0,False,False,False,72.0,61.5,123.0,2,True,False,1
+2026-12-10,Cape Town,ZA,100,0,0,0,0,False,False,False,72.0,61.5,123.0,2,True,False,1
+2026-12-10,Cape Town,ZA,150,4,1,0,0,True,True,False,72.0,61.5,123.0,2,True,False,1
+2026-12-10,Cape Town,ZA,200,4,3,1,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-10,Cape Town,ZA,250,5,3,1,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-10,Cape Town,ZA,400,5,4,2,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-10,Cape Town,ZA,800,5,4,2,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-10,Johannesburg,ZA,50,0,0,0,0,False,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-10,Johannesburg,ZA,100,0,0,0,0,False,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-10,Johannesburg,ZA,150,2,0,0,0,True,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-10,Johannesburg,ZA,200,4,3,1,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-10,Johannesburg,ZA,250,4,3,1,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-10,Johannesburg,ZA,400,5,4,2,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-10,Johannesburg,ZA,800,5,4,2,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-10,Durban,ZA,50,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-10,Durban,ZA,100,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-10,Durban,ZA,150,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-10,Durban,ZA,200,4,1,0,1,True,True,False,7.09,6.2,11.09,2,False,False,1
+2026-12-10,Durban,ZA,250,4,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-10,Durban,ZA,400,5,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-10,Durban,ZA,800,5,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-10,Pretoria,ZA,50,0,0,0,0,False,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-10,Pretoria,ZA,100,0,0,0,0,False,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-10,Pretoria,ZA,150,2,0,0,2,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-10,Pretoria,ZA,200,4,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-10,Pretoria,ZA,250,4,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-10,Pretoria,ZA,400,5,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-10,Pretoria,ZA,800,5,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-10,Gqeberha,ZA,50,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-10,Gqeberha,ZA,100,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-10,Gqeberha,ZA,150,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-10,Gqeberha,ZA,200,4,0,0,4,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-10,Gqeberha,ZA,250,4,0,0,4,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-10,Gqeberha,ZA,400,5,0,0,5,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-10,Gqeberha,ZA,800,5,0,0,5,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-13,Lagos,NG,50,0,0,0,0,False,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-13,Lagos,NG,100,0,0,0,0,False,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-13,Lagos,NG,150,4,0,0,1,True,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-13,Lagos,NG,200,4,1,0,1,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-13,Lagos,NG,250,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-13,Lagos,NG,400,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-13,Lagos,NG,800,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-13,Abuja,NG,50,0,0,0,0,False,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-13,Abuja,NG,100,2,0,0,2,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-13,Abuja,NG,150,4,0,0,4,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-13,Abuja,NG,200,4,0,0,4,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-13,Abuja,NG,250,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-13,Abuja,NG,400,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-13,Abuja,NG,800,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-13,Kano,NG,50,0,0,0,0,False,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-13,Kano,NG,100,0,0,0,0,False,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-13,Kano,NG,150,2,0,0,2,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-13,Kano,NG,200,4,0,0,4,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-13,Kano,NG,250,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-13,Kano,NG,400,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-13,Kano,NG,800,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-13,Nairobi,KE,50,0,0,0,0,False,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-13,Nairobi,KE,100,0,0,0,0,False,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-13,Nairobi,KE,150,2,0,0,0,True,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-13,Nairobi,KE,200,4,1,1,1,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-13,Nairobi,KE,250,4,1,1,1,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-13,Nairobi,KE,400,5,1,1,1,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-13,Nairobi,KE,800,5,1,1,1,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-13,Chuka,KE,50,0,0,0,0,False,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-13,Chuka,KE,100,0,0,0,0,False,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-13,Chuka,KE,150,2,0,0,2,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-13,Chuka,KE,200,4,0,0,4,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-13,Chuka,KE,250,4,0,0,4,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-13,Chuka,KE,400,5,0,0,5,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-13,Chuka,KE,800,5,0,0,5,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-13,Cape Town,ZA,50,0,0,0,0,False,False,False,72.0,61.5,123.0,2,True,False,1
+2026-12-13,Cape Town,ZA,100,0,0,0,0,False,False,False,72.0,61.5,123.0,2,True,False,1
+2026-12-13,Cape Town,ZA,150,4,1,0,0,True,True,False,72.0,61.5,123.0,2,True,False,1
+2026-12-13,Cape Town,ZA,200,4,2,1,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-13,Cape Town,ZA,250,5,2,1,1,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-13,Cape Town,ZA,400,5,2,1,1,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-13,Cape Town,ZA,800,5,2,1,1,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-13,Johannesburg,ZA,50,0,0,0,0,False,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-13,Johannesburg,ZA,100,0,0,0,0,False,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-13,Johannesburg,ZA,150,2,0,0,0,True,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-13,Johannesburg,ZA,200,4,2,1,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-13,Johannesburg,ZA,250,4,2,1,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-13,Johannesburg,ZA,400,5,2,1,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-13,Johannesburg,ZA,800,5,2,1,0,True,True,True,220.26,187.03,318.93,1,False,True,1
+2026-12-13,Durban,ZA,50,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-13,Durban,ZA,100,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-13,Durban,ZA,150,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-13,Durban,ZA,200,4,1,0,1,True,True,False,7.09,6.2,11.09,2,False,False,1
+2026-12-13,Durban,ZA,250,4,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-13,Durban,ZA,400,5,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-13,Durban,ZA,800,5,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-13,Pretoria,ZA,50,0,0,0,0,False,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-13,Pretoria,ZA,100,0,0,0,0,False,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-13,Pretoria,ZA,150,2,0,0,2,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-13,Pretoria,ZA,200,4,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-13,Pretoria,ZA,250,4,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-13,Pretoria,ZA,400,5,0,0,5,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-13,Pretoria,ZA,800,5,0,0,5,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-13,Gqeberha,ZA,50,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-13,Gqeberha,ZA,100,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-13,Gqeberha,ZA,150,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-13,Gqeberha,ZA,200,4,0,0,4,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-13,Gqeberha,ZA,250,4,0,0,4,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-13,Gqeberha,ZA,400,5,0,0,5,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-13,Gqeberha,ZA,800,5,0,0,5,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-16,Lagos,NG,50,0,0,0,0,False,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-16,Lagos,NG,100,0,0,0,0,False,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-16,Lagos,NG,150,4,0,0,1,True,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-16,Lagos,NG,200,4,0,0,1,True,False,False,52.328,44.228,74.198,1,True,True,1
+2026-12-16,Lagos,NG,250,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-16,Lagos,NG,400,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-16,Lagos,NG,800,5,1,0,2,True,True,False,52.328,44.228,74.198,1,True,True,1
+2026-12-16,Abuja,NG,50,0,0,0,0,False,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-16,Abuja,NG,100,2,0,0,2,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-16,Abuja,NG,150,4,0,0,4,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-16,Abuja,NG,200,4,0,0,4,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-16,Abuja,NG,250,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-16,Abuja,NG,400,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-16,Abuja,NG,800,5,0,0,5,True,False,False,0.825,0.825,0.825,0,False,False,0
+2026-12-16,Kano,NG,50,0,0,0,0,False,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-16,Kano,NG,100,0,0,0,0,False,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-16,Kano,NG,150,2,0,0,2,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-16,Kano,NG,200,4,0,0,4,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-16,Kano,NG,250,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-16,Kano,NG,400,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-16,Kano,NG,800,5,0,0,5,True,False,False,0.0,0.0,0.0,0,False,False,0
+2026-12-16,Nairobi,KE,50,0,0,0,0,False,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-16,Nairobi,KE,100,0,0,0,0,False,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-16,Nairobi,KE,150,2,0,0,0,True,False,False,21.025,15.325,25.4,1,True,True,1
+2026-12-16,Nairobi,KE,200,4,1,1,1,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-16,Nairobi,KE,250,4,1,1,1,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-16,Nairobi,KE,400,5,1,1,1,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-16,Nairobi,KE,800,5,1,1,1,True,True,True,21.025,15.325,25.4,1,True,True,1
+2026-12-16,Chuka,KE,50,0,0,0,0,False,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-16,Chuka,KE,100,0,0,0,0,False,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-16,Chuka,KE,150,2,0,0,2,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-16,Chuka,KE,200,4,0,0,4,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-16,Chuka,KE,250,4,0,0,4,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-16,Chuka,KE,400,5,0,0,5,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-16,Chuka,KE,800,5,0,0,5,True,False,False,0.0,0.0,0.0,1,True,True,1
+2026-12-16,Cape Town,ZA,50,0,0,0,0,False,False,False,72.0,61.5,123.0,2,True,False,1
+2026-12-16,Cape Town,ZA,100,0,0,0,0,False,False,False,72.0,61.5,123.0,2,True,False,1
+2026-12-16,Cape Town,ZA,150,4,0,0,0,True,False,False,72.0,61.5,123.0,2,True,False,1
+2026-12-16,Cape Town,ZA,200,4,2,1,0,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-16,Cape Town,ZA,250,5,2,1,1,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-16,Cape Town,ZA,400,5,2,1,1,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-16,Cape Town,ZA,800,5,2,1,1,True,True,True,72.0,61.5,123.0,2,True,False,1
+2026-12-16,Johannesburg,ZA,50,0,0,0,0,False,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-16,Johannesburg,ZA,100,0,0,0,0,False,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-16,Johannesburg,ZA,150,2,0,0,0,True,False,False,220.26,187.03,318.93,1,False,True,1
+2026-12-16,Johannesburg,ZA,200,4,2,0,0,True,True,False,220.26,187.03,318.93,1,False,True,1
+2026-12-16,Johannesburg,ZA,250,4,2,0,0,True,True,False,220.26,187.03,318.93,1,False,True,1
+2026-12-16,Johannesburg,ZA,400,5,2,0,0,True,True,False,220.26,187.03,318.93,1,False,True,1
+2026-12-16,Johannesburg,ZA,800,5,2,0,0,True,True,False,220.26,187.03,318.93,1,False,True,1
+2026-12-16,Durban,ZA,50,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-16,Durban,ZA,100,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-16,Durban,ZA,150,0,0,0,0,False,False,False,7.09,6.2,11.09,2,False,False,1
+2026-12-16,Durban,ZA,200,4,1,0,1,True,True,False,7.09,6.2,11.09,2,False,False,1
+2026-12-16,Durban,ZA,250,4,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-16,Durban,ZA,400,5,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-16,Durban,ZA,800,5,2,1,1,True,True,True,7.09,6.2,11.09,2,False,False,1
+2026-12-16,Pretoria,ZA,50,0,0,0,0,False,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-16,Pretoria,ZA,100,0,0,0,0,False,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-16,Pretoria,ZA,150,2,0,0,2,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-16,Pretoria,ZA,200,4,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-16,Pretoria,ZA,250,4,0,0,4,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-16,Pretoria,ZA,400,5,0,0,5,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-16,Pretoria,ZA,800,5,0,0,5,True,False,False,35.8,28.9,61.7,1,False,True,1
+2026-12-16,Gqeberha,ZA,50,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-16,Gqeberha,ZA,100,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-16,Gqeberha,ZA,150,0,0,0,0,False,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-16,Gqeberha,ZA,200,4,0,0,4,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-16,Gqeberha,ZA,250,4,0,0,4,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-16,Gqeberha,ZA,400,5,0,0,5,True,False,False,1.0,1.0,1.0,1,True,True,1
+2026-12-16,Gqeberha,ZA,800,5,0,0,5,True,False,False,1.0,1.0,1.0,1,True,True,1

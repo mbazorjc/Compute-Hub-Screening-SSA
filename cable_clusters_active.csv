@@ -1,0 +1,9 @@
+cc,cluster,n_cables,n_active,active_has_2africa,active_only_2africa,planned
+KE,Mombasa / Nyali / Mtwapa,9,7,True,False,"['Africa-1', 'Daraja']"
+NG,Kwa Ibo,1,1,True,True,[]
+NG,Lagos,8,8,True,False,[]
+ZA,Duynefontein / Melkbosstrand / Cape Town,6,5,True,False,['Project Waterworth']
+ZA,Gqeberha,1,1,True,True,[]
+ZA,Mtunzini,5,4,False,False,['ReuNION']
+ZA,Umbogintwini / Amanzimtoti,5,3,True,False,"['Project Waterworth', 'Umoja']"
+ZA,Yzerfontein,2,2,True,False,[]

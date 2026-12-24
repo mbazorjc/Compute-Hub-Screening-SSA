@@ -1,0 +1,9 @@
+measure,value,percent_1dp
+"pair-average, nu_opt",0.4445151196116278,44.5
+"pair-average, nu_con",0.26351357938039816,26.4
+"any-gateway node share, nu_opt",0.7807778167709735,78.1
+"buyer tied to PT_Sines, nu_opt",0.0,0.0
+"buyer tied to PT_Lisbon, nu_opt",0.7807778167709735,78.1
+"buyer tied to GB_Slough, nu_opt",0.7122594607241036,71.2
+"buyer tied to NL_Amsterdam, nu_opt",0.7295383205630619,73.0
+"buyer tied to AE_Dubai, nu_opt",0.0,0.0

@@ -1,0 +1,9 @@
+rule,day,pairs,in_budget,insufficient,testable,opt_pass,opt_fail,con_pass,con_fail
+original,2026-12-02,50,39,24,15,9,6,5,10
+original,2026-12-10,50,40,24,16,8,8,2,14
+original,2026-12-13,50,40,23,17,7,10,3,14
+original,2026-12-16,50,40,23,17,6,11,2,15
+within_budget,2026-12-02,50,39,25,14,9,5,5,9
+within_budget,2026-12-10,50,40,26,14,8,6,2,12
+within_budget,2026-12-13,50,40,24,16,7,9,3,13
+within_budget,2026-12-16,50,40,25,15,6,9,2,13

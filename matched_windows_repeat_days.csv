@@ -1,0 +1,22 @@
+day,city,gw,pooled_nu_opt,pooled_nu_con,matched_windows,windows_both_qualify_opt,windows_both_qualify_con
+2026-12-10,Cape Town,GB_Slough,2,1,3,3,0
+2026-12-10,Cape Town,NL_Amsterdam,3,2,3,3,3
+2026-12-10,Cape Town,PT_Lisbon,2,1,3,3,0
+2026-12-10,Durban,NL_Amsterdam,2,1,3,3,0
+2026-12-10,Johannesburg,GB_Slough,2,1,3,3,0
+2026-12-10,Johannesburg,NL_Amsterdam,3,2,3,3,3
+2026-12-10,Johannesburg,PT_Lisbon,2,1,3,3,0
+2026-12-10,Nairobi,PT_Lisbon,2,1,3,3,1
+2026-12-13,Cape Town,NL_Amsterdam,3,2,3,3,3
+2026-12-13,Cape Town,PT_Lisbon,2,1,3,2,0
+2026-12-13,Durban,NL_Amsterdam,2,1,3,3,0
+2026-12-13,Johannesburg,NL_Amsterdam,3,2,3,3,3
+2026-12-13,Johannesburg,PT_Lisbon,2,1,3,3,0
+2026-12-13,Lagos,NL_Amsterdam,2,1,3,2,0
+2026-12-13,Nairobi,PT_Lisbon,3,2,3,3,3
+2026-12-16,Cape Town,NL_Amsterdam,2,2,3,3,3
+2026-12-16,Cape Town,PT_Lisbon,2,1,3,1,0
+2026-12-16,Durban,NL_Amsterdam,2,1,3,3,0
+2026-12-16,Johannesburg,NL_Amsterdam,2,1,3,3,0
+2026-12-16,Johannesburg,PT_Lisbon,2,1,3,3,0
+2026-12-16,Nairobi,PT_Lisbon,3,2,3,3,3

@@ -1,0 +1,5 @@
+rule,city_days,correct_include,correct_exclude,false_inclusion,false_exclusion,unknown
+"screen (2 Dec, nu_opt>=2 at 200 ms)",30,12,0,0,1,17
+landing within 25 km,30,4,0,0,9,17
+landing within 50 km,30,7,0,0,6,17
+landing within 100 km,30,7,0,0,6,17

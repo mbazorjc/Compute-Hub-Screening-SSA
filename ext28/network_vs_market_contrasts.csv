@@ -1,0 +1,6 @@
+contrast,what_varies,what_is_fixed,n_probe_windows,median_ms,p25_ms,p75_ms,p95_ms,max_ms
+dubai_5_networks,destination network (5),market (Dubai) and source anchor,4267,109.0,71.3,144.6,236.8,554.5
+dubai_AS15412_minus_best,destination network,market (Dubai) and source anchor,4267,12.2,0.0,33.3,186.2,554.5
+AS12008_3_markets,market (Paris/Madrid/Frankfurt),destination network (AS12008) and source anchor,4267,18.7,15.3,31.8,71.2,232.9
+portugal_sines_vs_lisbon,network and city within one country,country and source anchor,4160,7.2,3.7,12.5,38.0,1033.0
+europe_7_gateways,market and network,source anchor,3807,45.7,36.7,62.7,128.8,1082.4

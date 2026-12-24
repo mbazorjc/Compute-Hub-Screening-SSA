@@ -1,0 +1,11 @@
+city,as15412_ms,as15412_evidenced,best_network,best_ms,best_evidenced,passes_200_as15412,passes_200_any,testable_original_rule,testable_within_budget_rule
+Abuja,214.2,0,AS15412,214.2,0,False,False,False,False
+Cape Town,237.7,4,AS15412,237.7,4,False,False,False,False
+Chuka,287.5,0,AS15802,162.6,0,False,True,False,False
+Durban,282.2,2,AS15412,282.2,2,False,False,False,False
+Gqeberha,280.9,1,AS15802,258.5,0,False,False,False,False
+Johannesburg,261.2,5,AS42473,106.8,0,False,True,True,False
+Kano,233.9,0,AS15412,233.9,0,False,False,False,False
+Lagos,233.1,1,AS42473,214.0,0,False,False,False,False
+Nairobi,260.7,2,AS3491,249.9,0,False,False,False,False
+Pretoria,270.2,2,AS42473,263.8,0,False,False,False,False

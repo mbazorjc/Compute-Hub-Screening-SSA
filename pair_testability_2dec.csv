@@ -1,0 +1,51 @@
+cc,city,gw,L_ev2,L_nu1,L_nu2_opt,L_nu2_con
+NG,Abuja,AE_Dubai,inf,214.203367,inf,inf
+NG,Abuja,GB_Slough,inf,120.497996,inf,inf
+NG,Abuja,NL_Amsterdam,inf,117.553077,inf,inf
+NG,Abuja,PT_Lisbon,inf,86.088087,inf,inf
+NG,Abuja,PT_Sines,inf,88.645518,inf,inf
+ZA,Cape Town,AE_Dubai,269.432673,237.683783,269.432673,269.432673
+ZA,Cape Town,GB_Slough,147.57505,146.981025,153.769683,inf
+ZA,Cape Town,NL_Amsterdam,148.386388,140.23032,148.386388,149.502576
+ZA,Cape Town,PT_Lisbon,113.63356,112.5893,179.109881,inf
+ZA,Cape Town,PT_Sines,137.714053,116.299993,inf,inf
+KE,Chuka,AE_Dubai,inf,287.530805,inf,inf
+KE,Chuka,GB_Slough,inf,129.303227,inf,inf
+KE,Chuka,NL_Amsterdam,inf,133.002933,inf,inf
+KE,Chuka,PT_Lisbon,inf,177.144457,inf,inf
+KE,Chuka,PT_Sines,inf,180.4364,inf,inf
+ZA,Durban,AE_Dubai,293.477751,282.150142,inf,inf
+ZA,Durban,GB_Slough,172.448651,170.074826,inf,inf
+ZA,Durban,NL_Amsterdam,168.749972,168.187421,168.749972,inf
+ZA,Durban,PT_Lisbon,199.710801,196.135096,199.710801,199.710801
+ZA,Durban,PT_Sines,inf,204.195813,inf,inf
+ZA,Gqeberha,AE_Dubai,inf,280.858886,inf,inf
+ZA,Gqeberha,GB_Slough,inf,150.161291,inf,inf
+ZA,Gqeberha,NL_Amsterdam,inf,155.47537,inf,inf
+ZA,Gqeberha,PT_Lisbon,inf,185.010837,inf,inf
+ZA,Gqeberha,PT_Sines,inf,192.270317,inf,inf
+ZA,Johannesburg,AE_Dubai,283.952703,261.177034,288.168638,288.168638
+ZA,Johannesburg,GB_Slough,160.631004,150.947653,168.741927,inf
+ZA,Johannesburg,NL_Amsterdam,166.471848,163.920156,166.471848,166.471848
+ZA,Johannesburg,PT_Lisbon,129.070211,128.963688,160.73853,162.252412
+ZA,Johannesburg,PT_Sines,131.463746,130.915156,inf,inf
+NG,Kano,AE_Dubai,inf,233.883507,inf,inf
+NG,Kano,GB_Slough,inf,113.544759,inf,inf
+NG,Kano,NL_Amsterdam,inf,133.193294,inf,inf
+NG,Kano,PT_Lisbon,inf,156.824548,inf,inf
+NG,Kano,PT_Sines,inf,167.355441,inf,inf
+NG,Lagos,AE_Dubai,inf,233.066251,inf,inf
+NG,Lagos,GB_Slough,109.438547,104.530306,inf,inf
+NG,Lagos,NL_Amsterdam,208.489121,110.77534,208.489121,inf
+NG,Lagos,PT_Lisbon,141.462271,103.96728,inf,inf
+NG,Lagos,PT_Sines,inf,110.864318,inf,inf
+KE,Nairobi,AE_Dubai,273.345793,260.654494,inf,inf
+KE,Nairobi,GB_Slough,inf,143.552011,inf,inf
+KE,Nairobi,NL_Amsterdam,inf,131.472436,inf,inf
+KE,Nairobi,PT_Lisbon,196.066897,168.313878,196.066897,196.801631
+KE,Nairobi,PT_Sines,inf,174.24107,inf,inf
+ZA,Pretoria,AE_Dubai,299.341872,270.182005,inf,inf
+ZA,Pretoria,GB_Slough,inf,161.453223,inf,inf
+ZA,Pretoria,NL_Amsterdam,inf,172.330509,inf,inf
+ZA,Pretoria,PT_Lisbon,inf,129.860358,inf,inf
+ZA,Pretoria,PT_Sines,inf,134.957779,inf,inf

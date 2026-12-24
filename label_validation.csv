@@ -1,0 +1,42 @@
+ip,netname,descr,asn,ix_id,ix_name,ix_cities,ix_country,registry_country,peeringdb_confirms_exchange,country_agrees,ambiguous,note
+185.1.131.29,DE-CIX-LIS-IXP-IPv4,DE-CIX Lisbon IPv4 Peering LAN,214213.0,2531.0,DE-CIX Lisbon,1.0,PT,PT,True,True,False,
+195.66.236.146,LINX-PEER-LON2,London Internet Exchange (LINX),15412.0,321.0,LINX LON2,1.0,GB,GB,True,True,False,
+195.66.224.21,LINX-PEER-LON1,London Internet Exchange (LINX),6939.0,18.0,LINX LON1,1.0,GB,GB,True,True,False,
+195.66.224.146,LINX-PEER-LON1,London Internet Exchange (LINX),15412.0,18.0,LINX LON1,1.0,GB,GB,True,True,False,
+80.249.208.72,NL-AMSIX-PEERINGLAN1,,15412.0,26.0,AMS-IX,1.0,NL,NL,True,True,False,
+82.150.153.202,NL-OPEN-PEERING,Open Peering,,,,,,NL,False,False,True,prefix not in PeeringDB; country from RIPE registration only
+217.170.0.241,NL-OPEN-PEERING,Open Peering,,,,,,NL,False,False,True,prefix not in PeeringDB; country from RIPE registration only
+195.66.224.193,LINX-PEER-LON1,London Internet Exchange (LINX),9002.0,18.0,LINX LON1,1.0,GB,GB,True,True,False,
+80.249.209.216,NL-AMSIX-PEERINGLAN1,,9002.0,26.0,AMS-IX,1.0,NL,NL,True,True,False,
+195.66.225.234,LINX-PEER-LON1,London Internet Exchange (LINX),5607.0,18.0,LINX LON1,1.0,GB,GB,True,True,False,
+217.170.0.250,NL-OPEN-PEERING,Open Peering,,,,,,NL,False,False,True,prefix not in PeeringDB; country from RIPE registration only
+5.57.81.128,LONAP-PEERING,,5607.0,53.0,LONAP,1.0,GB,GB,True,True,False,
+185.1.131.36,DE-CIX-LIS-IXP-IPv4,DE-CIX Lisbon IPv4 Peering LAN,62416.0,2531.0,DE-CIX Lisbon,1.0,PT,PT,True,True,False,
+195.66.224.76,LINX-PEER-LON1,London Internet Exchange (LINX),6461.0,18.0,LINX LON1,1.0,GB,GB,True,True,False,
+5.57.80.201,LONAP-PEERING,,6461.0,53.0,LONAP,1.0,GB,GB,True,True,False,
+80.81.194.26,DE-CIX-FRA-IXP,DE-CIX Frankfurt IPv4 Peering LAN,6461.0,31.0,DE-CIX Frankfurt,1.0,DE,DE,True,True,False,
+193.239.119.37,NL-ix,,6424.0,64.0,NL-ix,12.0,NL,NL,True,True,True,PeeringDB lists NL-ix in 12 cities in several countries; country uncertain
+80.81.196.28,DE-CIX-FRA-IXP,DE-CIX Frankfurt IPv4 Peering LAN,6424.0,31.0,DE-CIX Frankfurt,1.0,DE,DE,True,True,False,
+185.1.160.26,Frys-IX-PEERINGLAN-IPV4,Frys-IX Peering LAN - check http://www.frys-ix.net,6424.0,3512.0,Frys-IX,1.0,NL,NL,True,True,False,
+193.136.250.75,PTSERVIDOR-AT-GIGAPIX-1,PTServidor,62416.0,72.0,GigaPIX - LAN 1,1.0,PT,PT,True,True,False,
+80.249.210.65,NL-AMSIX-PEERINGLAN1,,1101.0,26.0,AMS-IX,1.0,NL,NL,True,True,False,
+195.66.225.146,LINX-PEER-LON1,London Internet Exchange (LINX),49544.0,18.0,LINX LON1,1.0,GB,GB,True,True,False,
+80.81.194.107,DE-CIX-FRA-IXP,DE-CIX Frankfurt IPv4 Peering LAN,49544.0,31.0,DE-CIX Frankfurt,1.0,DE,DE,True,True,False,
+193.239.119.114,NL-ix,,1101.0,64.0,NL-ix,12.0,NL,NL,True,True,True,PeeringDB lists NL-ix in 12 cities in several countries; country uncertain
+185.1.160.169,Frys-IX-PEERINGLAN-IPV4,Frys-IX Peering LAN - check http://www.frys-ix.net,1101.0,3512.0,Frys-IX,1.0,NL,NL,True,True,False,
+185.1.192.213,DE-CIX-MAD-IXP-IPV4,,49544.0,1277.0,DE-CIX Madrid,1.0,ES,ES,True,True,False,
+80.249.208.122,NL-AMSIX-PEERINGLAN1,,6461.0,26.0,AMS-IX,1.0,NL,NL,True,True,False,
+5.57.81.25,LONAP-PEERING,,49544.0,53.0,LONAP,1.0,GB,GB,True,True,False,
+80.249.208.162,NL-AMSIX-PEERINGLAN1,,49544.0,26.0,AMS-IX,1.0,NL,NL,True,True,False,
+5.57.80.128,LONAP-PEERING,,6939.0,53.0,LONAP,1.0,GB,GB,True,True,False,
+217.170.0.251,NL-OPEN-PEERING,Open Peering,,,,,,NL,False,False,True,prefix not in PeeringDB; country from RIPE registration only
+185.1.192.20,DE-CIX-MAD-IXP-IPV4,,16552.0,1277.0,DE-CIX Madrid,1.0,ES,ES,True,True,False,
+195.66.237.104,LINX-PEER-LON2,London Internet Exchange (LINX),15802.0,321.0,LINX LON2,1.0,GB,GB,True,True,False,
+195.66.225.104,LINX-PEER-LON1,London Internet Exchange (LINX),15802.0,18.0,LINX LON1,1.0,GB,GB,True,True,False,
+80.249.210.125,NL-AMSIX-PEERINGLAN1,,15802.0,26.0,AMS-IX,1.0,NL,NL,True,True,False,
+82.150.153.201,NL-OPEN-PEERING,Open Peering,,,,,,NL,False,False,True,prefix not in PeeringDB; country from RIPE registration only
+80.249.209.89,NL-AMSIX-PEERINGLAN1,,8966.0,26.0,AMS-IX,1.0,NL,NL,True,True,False,
+195.66.224.159,LINX-PEER-LON1,London Internet Exchange (LINX),8966.0,18.0,LINX LON1,1.0,GB,GB,True,True,False,
+185.1.160.171,Frys-IX-PEERINGLAN-IPV4,Frys-IX Peering LAN - check http://www.frys-ix.net,49544.0,3512.0,Frys-IX,1.0,NL,NL,True,True,False,
+80.81.194.198,DE-CIX-FRA-IXP,DE-CIX Frankfurt IPv4 Peering LAN,15802.0,31.0,DE-CIX Frankfurt,1.0,DE,DE,True,True,False,
+80.81.193.47,,,16552.0,31.0,DE-CIX Frankfurt,1.0,DE,,True,False,False,unnamed in RIPEstat; PeeringDB member port

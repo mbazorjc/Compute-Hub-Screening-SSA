@@ -1,0 +1,102 @@
+day,node,vantage_probe,gateway,dest_country,exchange_countries,transit_countries,n_transit_countries,serial,status
+2026-12-02,Abuja,7859,PT_Lisbon,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Accra,6380,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Accra,6380,NL_Amsterdam,NL,GB,GB,1,False,via
+2026-12-02,Accra,6380,PT_Lisbon,PT,GB,GB,1,False,via
+2026-12-02,Accra,7799,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Accra,7799,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Accra,7799,NL_Amsterdam,NL,GB,GB,1,False,via
+2026-12-02,Accra,7799,PT_Lisbon,PT,GB,GB,1,False,via
+2026-12-02,Arusha,7820,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Arusha,7820,PT_Lisbon,PT,NL,NL,1,False,via
+2026-12-02,Cape Town,7328,AE_Dubai,AE,NL,NL,1,False,via
+2026-12-02,Cape Town,7328,GB_Slough,GB,NL,NL,1,False,via
+2026-12-02,Cape Town,7328,PT_Lisbon,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Cape Town,7328,PT_Sines,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Cape Town,7462,AE_Dubai,AE,NL,NL,1,False,via
+2026-12-02,Cape Town,7463,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Cape Town,7463,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Cape Town,7463,NL_Amsterdam,NL,DE,DE,1,False,via
+2026-12-02,Cape Town,7463,PT_Lisbon,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Cape Town,7463,PT_Sines,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Cape Town,7467,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Cape Town,7467,NL_Amsterdam,NL,GB,GB,1,False,via
+2026-12-02,Cape Town,7540,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Cape Town,7540,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Cape Town,7540,PT_Lisbon,PT,NL,NL,1,False,via
+2026-12-02,Cape Town,7746,NL_Amsterdam,NL,ES,ES,1,False,via
+2026-12-02,Cape Town,7746,PT_Lisbon,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Cape Town,7781,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Cape Town,7781,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Dar es Salaam,7401,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Dar es Salaam,7401,PT_Lisbon,PT,GB,GB,1,False,via
+2026-12-02,Durban,7404,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Durban,7404,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Durban,7404,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Durban,7404,PT_Lisbon,PT,NL,NL,1,False,via
+2026-12-02,Durban,7782,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Durban,7782,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Durban,7800,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Durban,7800,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Durban,7800,NL_Amsterdam,NL,DE,DE,1,False,via
+2026-12-02,Durban,7800,PT_Lisbon,PT,DE,DE,1,False,via
+2026-12-02,Ebene,7526,AE_Dubai,AE,NL,NL,1,False,via
+2026-12-02,Ebene,7526,GB_Slough,GB,NL>GB,NL,1,False,via
+2026-12-02,Ebene,7526,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Ebene,7526,PT_Lisbon,PT,NL,NL,1,False,via
+2026-12-02,Gqeberha,7814,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Gqeberha,7814,NL_Amsterdam,NL,GB,GB,1,False,via
+2026-12-02,Gqeberha,7814,PT_Lisbon,PT,GB,GB,1,False,via
+2026-12-02,Johannesburg,6569,AE_Dubai,AE,NL,NL,1,False,via
+2026-12-02,Johannesburg,6569,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,6569,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,6569,PT_Lisbon,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,6569,PT_Sines,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,6935,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,6935,PT_Sines,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,6993,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Johannesburg,6993,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,6993,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,6993,PT_Lisbon,PT,GB,GB,1,False,via
+2026-12-02,Johannesburg,7222,AE_Dubai,AE,NL,NL,1,False,via
+2026-12-02,Johannesburg,7222,GB_Slough,GB,NL,NL,1,False,via
+2026-12-02,Johannesburg,7222,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,7222,PT_Lisbon,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,7222,PT_Sines,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,7362,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,7362,NL_Amsterdam,NL,DE,DE,1,False,via
+2026-12-02,Johannesburg,7362,PT_Sines,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,7753,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Johannesburg,7753,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,7753,NL_Amsterdam,NL,DE,DE,1,False,via
+2026-12-02,Johannesburg,7753,PT_Lisbon,PT,DE,DE,1,False,via
+2026-12-02,Johannesburg,7776,NL_Amsterdam,NL,GB,GB,1,False,via
+2026-12-02,Johannesburg,7776,PT_Lisbon,PT,GB,GB,1,False,via
+2026-12-02,Johannesburg,7797,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Johannesburg,7797,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Johannesburg,7797,NL_Amsterdam,NL,DE,DE,1,False,via
+2026-12-02,Johannesburg,7797,PT_Lisbon,PT,DE,DE,1,False,via
+2026-12-02,Kampala,6358,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Kampala,6358,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Kampala,6358,PT_Lisbon,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Kampala,6358,PT_Sines,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Lagos,7623,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Lagos,7623,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Lagos,7623,PT_Lisbon,PT,GB,GB,1,False,via
+2026-12-02,Lagos,7805,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Lagos,7805,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Lagos,7805,NL_Amsterdam,NL,GB,GB,1,False,via
+2026-12-02,Lagos,7805,PT_Lisbon,PT,GB,GB,1,False,via
+2026-12-02,Nairobi,6882,PT_Lisbon,PT,NL,NL,1,False,via
+2026-12-02,Nairobi,7369,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Nairobi,7369,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Nairobi,7369,PT_Lisbon,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Nairobi,7369,PT_Sines,PT,PT,,0,False,direct_or_opaque
+2026-12-02,Nairobi,7798,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Nairobi,7798,GB_Slough,GB,GB,,0,False,direct_or_opaque
+2026-12-02,Nairobi,7798,PT_Lisbon,PT,GB,GB,1,False,via
+2026-12-02,Pretoria,7587,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Pretoria,7828,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Quatre Bornes,7207,AE_Dubai,AE,GB,GB,1,False,via
+2026-12-02,Quatre Bornes,7207,NL_Amsterdam,NL,NL,,0,False,direct_or_opaque
+2026-12-02,Quatre Bornes,7207,PT_Lisbon,PT,DE,DE,1,False,via

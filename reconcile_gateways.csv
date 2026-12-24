@@ -1,0 +1,15 @@
+gw,ip,ping,traceroute,in_table_gateways,in_dubai_control_5,in_asn_sensitivity_any_network,note
+PT_Sines,204.27.68.152,91695155,91695154,True,False,False,
+PT_Lisbon,185.32.189.249,10590227,10590226,True,False,False,
+GB_Slough,90.223.193.3,15556036,15556035,True,False,False,
+NL_Amsterdam,145.220.0.55,130457252,130457251,True,False,False,
+AE_Dubai,80.77.4.60,34466562,34466561,True,True,True,
+FR_Paris,156.154.78.254,29706273,29706272,True,False,False,
+ES_Madrid,156.154.79.254,29691816,29691815,True,False,False,
+AE_Dubai_AS15802,94.203.76.219,29535586,29535585,True,True,True,
+AE_Dubai_AS215024,45.148.64.254,82189855,82189854,False,False,True,registered 7 km from the other Dubai anchors
+AE_Dubai_AS3491,63.222.248.5,51454782,51454781,True,True,True,
+AE_Dubai_AS36236,185.34.2.114,25492369,25492368,False,False,True,registered 91 km away
+AE_Dubai_AS42473,37.252.245.94,15872959,15872958,True,True,True,
+AE_Dubai_AS57187,94.207.43.2,89460888,89460887,True,True,True,
+DE_Frankfurt,156.154.76.254,29656930,29656929,True,False,False,

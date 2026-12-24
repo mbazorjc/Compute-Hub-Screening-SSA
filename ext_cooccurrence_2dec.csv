@@ -1,0 +1,10 @@
+city,gateway,labelled_traces_in_ping_span,slots,slots_two_labelled_together,slots_all_labelled_together
+Cape Town,GB_Slough,6;6,6,6,6
+Cape Town,NL_Amsterdam,9;9;9;9,10,9,8
+Cape Town,PT_Lisbon,10;1,10,1,1
+Durban,NL_Amsterdam,9;9,10,8,8
+Durban,PT_Lisbon,10;2,10,2,2
+Johannesburg,GB_Slough,6;6,6,6,6
+Johannesburg,NL_Amsterdam,10;10;9,10,10,9
+Johannesburg,PT_Lisbon,10;10;10,10,10,10
+Nairobi,PT_Lisbon,10;5;10,10,10,5

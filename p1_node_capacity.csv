@@ -1,0 +1,11 @@
+node,it_mw,it_mw_low,it_mw_high,sites_without_figure,source
+Johannesburg,220.26,187.03,318.93,14,"ADC_reconciled.csv, facility by facility"
+Cape Town,72.0,61.5,123.0,3,"ADC_reconciled.csv, facility by facility"
+Lagos,52.328,44.228,74.198,2,"ADC_reconciled.csv, facility by facility"
+Pretoria,35.8,28.9,61.7,2,"ADC_reconciled.csv, facility by facility"
+Nairobi,21.025,15.325,25.4,4,"ADC_reconciled.csv, facility by facility"
+Durban,7.09,6.2,11.09,1,"ADC_reconciled.csv, facility by facility"
+Gqeberha,1.0,1.0,1.0,0,"ADC_reconciled.csv, facility by facility"
+Abuja,0.825,0.825,0.825,2,"ADC_reconciled.csv, facility by facility"
+Kano,,,,1,no published figure
+Chuka,,,,0,no published figure
